@@ -1,6 +1,6 @@
 # 每日 Agent 视频
 
-生成时间：2026-11-29 07:56 UTC  ·  共 19 条（近 7 天，已去 Shorts、按视频 ID 去重）
+生成时间：2026-11-30 08:59 UTC  ·  共 20 条（近 7 天，已去 Shorts、按视频 ID 去重）
 
 专注频道全收，泛 AI 频道只留标题或简介命中关键词的。关键词在 `videos.config.json`。
 
@@ -102,35 +102,42 @@ If you are still the human IN the loop every time your system needs an update, Y
 
 Build your freelance career with me: https://go.datalumina.com/wqcMeEY 🎙️ Get one free month of Glaido Pro: https://get.glaido.com/dave ⏱️ Timestamps 00:00 Intro 00:58 Integration first 01:28 Support agents 03:30 Data portals 06:19 Automation hubs 08:35 Free masterclass 09:33…
 
-## 15. This NEW Claude Update Literally Changed Everything
+## 15. 17 Github Repos That Feel Illegal to Use in 2027
+
+- 频道：Nick Saraev  ·  分数：3  ·  命中：agent, claude, workflow
+- 链接：https://www.youtube.com/watch?v=YGg5bBlA5bE
+
+🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/17-insane-github 💎 Get all course resources 100% free: https://go.nicksaraev.com/github-repos ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for…
+
+## 16. This NEW Claude Update Literally Changed Everything
 
 - 频道：Nick Saraev  ·  分数：2  ·  命中：claude, workflow
 - 链接：https://www.youtube.com/watch?v=F7QcpCl0Lg4
 
 🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/claude-artifacts-now 💎 Get all course resources 100% free: https://go.nicksaraev.com/claude-artifacts-now-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency.…
 
-## 16. How your dot can keep work moving while you’re away
+## 17. How your dot can keep work moving while you’re away
 
 - 频道：OpenAI  ·  分数：2  ·  命中：codex, workflow
 - 链接：https://www.youtube.com/watch?v=A4UNP-axGHU
 
 Even when you step away for the holidays, work doesn’t always stop. Your dot can help. Raymond walks through how his dot keeps an eye on ongoing projects, flags what needs his attention, and helps move work forward so he can review and approve next steps on the go. Steal…
 
-## 17. The CIA Hack Was a Test Run.. You're Next.
+## 18. The CIA Hack Was a Test Run.. You're Next.
 
 - 频道：Nick Saraev  ·  分数：2  ·  命中：claude, workflow
 - 链接：https://www.youtube.com/watch?v=pdRDp3iULGk
 
 🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/cia-hacked 💎 Get all course resources 100% free: https://go.nicksaraev.com/cia-hacked-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for…
 
-## 18. Experiment with SVG & 3D Design with the Codex Plugin
+## 19. Experiment with SVG & 3D Design with the Codex Plugin
 
 - 频道：OpenAI  ·  分数：2  ·  命中：codex, cursor
 - 链接：https://www.youtube.com/watch?v=1u0hTd86_HU
 
 Craig Dennis had never drawn an SVG by hand or used Blender. With the SVG & 3D Design plugin for Codex, he shows how to turn a reference image into an editable graphic or 3D model, then ask for changes in plain language. See how a small change in SVG code can make a character’s…
 
-## 19. How to Search for Exoplanets
+## 20. How to Search for Exoplanets
 
 - 频道：OpenAI  ·  分数：1  ·  命中：codex
 - 链接：https://www.youtube.com/watch?v=p8lvQQebvpg
