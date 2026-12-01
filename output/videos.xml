@@ -5,7 +5,35 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:59:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:37:46 +0000</lastBuildDate>
+    <item>
+      <title>The Safety Net Behind the Conversation: LangSmith for Mental Health AI</title>
+      <link>https://www.youtube.com/watch?v=egFi8ZWG3Sc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=egFi8ZWG3Sc</guid>
+      <pubDate>Tue, 01 Dec 2026 14:33:31 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, agentic, langchain&lt;/p&gt;&lt;p&gt;Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don&amp;#x27;t agree on the right response. She walks through their system: experts define rubrics and test sets and give feedback in LangSmith annotation queues, prompt-level edge cases run as LangSmith experiments on datasets with custom evaluators t&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to Build and Deploy with Managed Agents | Lesson 1 | LangChain Academy</title>
+      <link>https://www.youtube.com/watch?v=BZt_s9OpsB0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=BZt_s9OpsB0</guid>
+      <pubDate>Mon, 30 Nov 2026 19:24:36 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, langchain, harness&lt;/p&gt;&lt;p&gt;Lesson 1 of Building and Deploying Managed Agents, a free LangChain Academy course. Libraries like Deep Agents get you from an idea to a working agent quickly, and the harder questions start when that agent has to run in production for real users. This overview splits a production agent into three parts and shows which two of them Managed Deep Agents handles for you. You write the business logic, the part that makes the agent yours, such as its instructions and tools. The Deep Agents harness and&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)</title>
+      <link>https://www.youtube.com/watch?v=I2uKGtp57r8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=I2uKGtp57r8</guid>
+      <pubDate>Mon, 30 Nov 2026 16:34:02 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, claude code, claude, coding agent&lt;/p&gt;&lt;p&gt;Open a Revolut Business account and get a $200 welcome bonus: https://get.revolut.com/Kjth/nn8ax572 Anthropic just showed how they used Claude Code and their own AI software factory to migrate the most critical part of their infrastructure from Python to Rust. I break down why they needed a factory in the first place, how it works, and the lessons they learned, which apply no matter what you&amp;#x27;re building with coding agents! ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Build your own AI software factory with me L&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My 2027 PLAN to Become KING of AGENTIC Engineering</title>
+      <link>https://www.youtube.com/watch?v=qZ2tkItN5Us</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=qZ2tkItN5Us</guid>
+      <pubDate>Mon, 30 Nov 2026 14:00:24 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;IndyDevDan&lt;/b&gt; · score 6 · hits agent, agents, agentic, workflow, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Engineers... who wants to be KING? 👑 Not the kings of AI. We know who they are. I&amp;#x27;m talking about the king of agentic engineering, the single best engineer on the planet. 😲 Oh... Btw, Infinite Agentic Engineering Is OFFICIALLY Here... https://agenticengineer.com/infinite-agentic-engineering?y=qZ2tkItN5Us 2026 was the year of trust. 2027 is the year of SCALE. Anyone can sit in a terminal and prompt an agent. The real question: are your agents running for you, without you, right now? 🎥 VIDEO REFER&lt;/p&gt;</description>
+    </item>
     <item>
       <title>What Are Subagents? Explained in 4 Minutes</title>
       <link>https://www.youtube.com/watch?v=AekKS44xBhI</link>
@@ -35,46 +63,11 @@
       <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, langgraph, langchain&lt;/p&gt;&lt;p&gt;Allie Laabs, Founding Developer Advocate at TypeSafe AI, explains why the company calls its model Jev a System One model, after Daniel Kahneman&amp;#x27;s term for the quick, intuitive judgments a knowledgeable person makes in seconds. With a customer support routing example, she shows how putting a whole decision into one Jev question leads to prompt gymnastics. Her alternative is to ask Jev only the small, fuzzy questions and let code handle the math and business logic. The result is a system where you&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Inside LangChain’s GTM agent: one agent, 47 use cases</title>
-      <link>https://www.youtube.com/watch?v=ID6SE3eY3PY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ID6SE3eY3PY</guid>
-      <pubDate>Tue, 24 Nov 2026 15:00:10 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, claude, codex, skill, langchain, harness&lt;/p&gt;&lt;p&gt;Danny Lambert, who leads GTM engineering at LangChain, talks with Julia Schottenstein about the GTM agent his team built on Deep Agents. It started by drafting personalized emails for inbound leads and is now one central agent with 47 graphs that half the company uses every week. Danny walks through how requests are routed by role before they reach the harness, and how LangSmith Engine found a change that made the contact enrichment flow about 40% cheaper. The agent now drives about 46 meetings &lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Building Agent Harnesses with Jev: Where Decision Models Fit</title>
-      <link>https://www.youtube.com/watch?v=qquIt--ANqI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=qquIt--ANqI</guid>
-      <pubDate>Tue, 24 Nov 2026 12:47:44 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, skill, langchain, harness&lt;/p&gt;&lt;p&gt;Sydney Runkle, Product Manager on LangChain&amp;#x27;s open source team, walks through where decision models like TypeSafe AI&amp;#x27;s Jev fit in an agent harness, the layer around the core agent loop where much of the logic runs on extra LLM calls that slow the application down. In one LangChain A/B test, routed threads took much longer than unrouted ones because of the routing LLM call itself, which she only figured out after swapping in Jev. She closes on starting cheap by default and moving to a frontier mo&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude Code Can&#x27;t See These Bugs. Fiddler MCP Can</title>
-      <link>https://www.youtube.com/watch?v=P4JSc8TYo4I</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=P4JSc8TYo4I</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:14 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agentic, claude code, claude, mcp, coding agent&lt;/p&gt;&lt;p&gt;⚡ Give your coding agent the full picture with Fiddler MCP. Try Fiddler Everywhere free for 10 days, with every feature included: https://www.telerik.com/fiddler/fiddler-everywhere/mcp Claude Code debugging with Fiddler MCP, so your agent can see what your app sends and gets back. 🚀 My exclusive AI engineering courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://skool.com/agentic-labs 🎁 Free RAMP course + all the resources from my videos: https://skool.com/leonvanzyl Your app works on your machin&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>We Open Sourced Our Design Brain</title>
-      <link>https://www.youtube.com/watch?v=emId9_O2sU8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=emId9_O2sU8</guid>
-      <pubDate>Mon, 23 Nov 2026 18:17:47 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, skill, langchain, harness&lt;/p&gt;&lt;p&gt;Content Studio is the design agent LangChain runs in Slack, and it&amp;#x27;s now open source. It has made over 3,000 assets for us, including work for some of our biggest launches. Every graphic it makes is an HTML page and every video is an animation timeline, so the work stays editable and on-brand. We walk through how it&amp;#x27;s built, then deploy it to a Slack workspace in three steps. Once it&amp;#x27;s live, we hand it our brand book, save the brand to its memory, and ask for a launch card in three sizes. Then i&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)</title>
-      <link>https://www.youtube.com/watch?v=0q0UbO4oqgQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=0q0UbO4oqgQ</guid>
-      <pubDate>Mon, 23 Nov 2026 15:23:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude, skill, coding agent&lt;/p&gt;&lt;p&gt;Attackers are using AI to find and exploit vulnerabilities faster than ever, and a lot of those attacks now go straight through our coding agents. In this video I cover real attacks from the last few weeks, the basics you can do right now to lock down your setup, and a free skill I built that audits your whole agent configuration for you! ~~~~~~~~~~~~~~~~~~~~~~~~~~ Blacksmith: run your GitHub Actions faster and search the logs from every CI job, with 3,000 free minutes a month: https://www.black&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Jev Explained: How TypeSafe&#x27;s System One Model Fits into Your Agents</title>
-      <link>https://www.youtube.com/watch?v=0vz5slHWAp8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=0vz5slHWAp8</guid>
-      <pubDate>Mon, 23 Nov 2026 14:25:33 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, langchain, harness&lt;/p&gt;&lt;p&gt;Sydney Runkle, product manager for open source at LangChain, talks with Sasha Sheng, co-founder of TypeSafe AI, whose team builds the training data behind Jev. Sasha explains why TypeSafe built a model that returns typed answers with a confidence score rather than generated text, and how to break a fuzzy problem into small questions that Jev answers in parallel. They also get into where Jev fits inside a LangChain agent, such as choosing which model or tools a step needs, and why Jev as a judge &lt;/p&gt;</description>
+      <title>Gamma 5 Makes AI Slides That Don’t Look Like AI</title>
+      <link>https://www.youtube.com/watch?v=Ihp9ncEE19I</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Ihp9ncEE19I</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 5 · hits agent, agentic, claude&lt;/p&gt;&lt;p&gt;⚡ Turn your ideas, Slack chats, and AI conversations into stunning presentations with Gamma 5: https://gam.link/LEONVANZYL This video is sponsored by @meetgamma. Gamma 5 tutorial: turn one rough idea into a presentation that doesn&amp;#x27;t look AI-made. 🎁 Free RAMP course + the resources from my other videos, in my free community: https://www.skool.com/leonvanzyl 🚀 Agentic Labs — exclusive AI coding courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://skool.com/agentic-labs You can spot an AI-made slide&lt;/p&gt;</description>
     </item>
     <item>
       <title>n8n Nod Tutorial: Set Up Your Own 24/7 AI Assistant</title>
@@ -91,21 +84,7 @@
       <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 5 · hits agent, agents, skill&lt;/p&gt;&lt;p&gt;Get started with Eney: https://bit.ly/Eney_ColeMedin Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ Attackers are using AI to find and exploit bugs faster than ever, so I used the same approach on one of my own projects before anyone else could. In this video I cover the quick checks attacker agents run first, a free open-source security audit ski&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The Meta Software Factory: Advanced Agentic Engineering</title>
-      <link>https://www.youtube.com/watch?v=PuHDu3Kn8sQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=PuHDu3Kn8sQ</guid>
-      <pubDate>Mon, 23 Nov 2026 14:00:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;IndyDevDan&lt;/b&gt; · score 5 · hits agent, agents, agentic&lt;/p&gt;&lt;p&gt;If you are still the human IN the loop every time your system needs an update, YOU are the bottleneck. 🔥 In the age of agents, the winning software is liquid software that adapts at the speed of agents. With a meta factory, you stop building one-off solutions and build the system that builds your tiny software factories. 💡 Join To Get Your Tiny Software Factory: https://agenticengineer.com/infinite-agentic-engineering?y=PuHDu3Kn8sQ 🚀 In this Level 4 finale of Tiny Software Factories, IndyDevDan &lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>6 Boring But In Demand AI Projects That Pay Really Well</title>
-      <link>https://www.youtube.com/watch?v=ayPHxPGLjVc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ayPHxPGLjVc</guid>
-      <pubDate>Mon, 23 Nov 2026 15:04:58 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Dave Ebbelaar&lt;/b&gt; · score 4 · hits agent, agents&lt;/p&gt;&lt;p&gt;Build your freelance career with me: https://go.datalumina.com/wqcMeEY 🎙️ Get one free month of Glaido Pro: https://get.glaido.com/dave ⏱️ Timestamps 00:00 Intro 00:58 Integration first 01:28 Support agents 03:30 Data portals 06:19 Automation hubs 08:35 Free masterclass 09:33 Marketing and sales 12:30 Document intelligence 14:58 Replace the app 18:23 Where things are going 📌 Description Most AI projects that companies pay for right now are not chatbots. They connect systems that don&amp;#x27;t talk to ea&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>17 Github Repos That Feel Illegal to Use in 2027</title>
+      <title>17 Github Repos That Feel Illegal to Know in 2027</title>
       <link>https://www.youtube.com/watch?v=YGg5bBlA5bE</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=YGg5bBlA5bE</guid>
       <pubDate>Sun, 29 Nov 2026 19:37:38 +0000</pubDate>
