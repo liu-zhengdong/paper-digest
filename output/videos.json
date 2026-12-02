@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-01T16:37:46.265614+00:00",
-  "count": 17,
+  "generated_at": "2026-12-02T22:00:20.866550+00:00",
+  "count": 15,
   "videos": [
+    {
+      "id": "SkMIF2PeIGI",
+      "title": "Hermes Agent: Everything You Need to Know (Full Guide)",
+      "summary": "🔥 Host Hermes Agent on Hostinger: https://hostinger.com/leonhermes - use code LEON for an extra 10% off Set up Hermes Agent, Nous Research's free, open-source AI agent, on a VPS so it runs 24/7. Connect your ChatGPT or Claude subscription, chat from Telegram, link Gmail and Google Calendar, teach it skills, schedule jobs, build a small team of bots, and run a second Hermes on your own PC with a free local model. 🚀 My exclusive AI engineering courses, live Q&As, workshops & deep dives: https://sk",
+      "published": "2026-12-02T12:00:38+00:00",
+      "channel": "Leon van Zyl",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agentic",
+        "claude code",
+        "claude",
+        "skill"
+      ],
+      "url": "https://www.youtube.com/watch?v=SkMIF2PeIGI",
+      "score": 6
+    },
+    {
+      "id": "lpfenT47boI",
+      "title": "Context Retrieval and Memory for Agents",
+      "summary": "A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file, so the agent keeps its context window for the work. Chapters: ",
+      "published": "2026-12-01T17:01:29+00:00",
+      "channel": "LangChain",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "subagent",
+        "langchain",
+        "harness"
+      ],
+      "url": "https://www.youtube.com/watch?v=lpfenT47boI",
+      "score": 6
+    },
     {
       "id": "egFi8ZWG3Sc",
       "title": "The Safety Net Behind the Conversation: LangSmith for Mental Health AI",
@@ -88,54 +122,6 @@
       "score": 6
     },
     {
-      "id": "PY5d-_fycso",
-      "title": "Deep Agents Tutorial: Learn It by Playing an Escape Room",
-      "summary": "Jess Weng from LangChain Academy plays an escape room video game that teaches Deep Agents, LangChain's open-source agent harness, as you go. Polly, a deep agent, helps her find the password to a haunted manor where every room is a folder and every object is a file, and each clue turns on something the harness does, from grep keeping the context window clear to asking a human before opening a risky trunk. In the second half, Jess walks through each concept from the game and how it works in Deep A",
-      "published": "2026-11-25T19:30:32+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "langchain",
-        "harness"
-      ],
-      "url": "https://www.youtube.com/watch?v=PY5d-_fycso",
-      "score": 6
-    },
-    {
-      "id": "9mNnoPdT0q0",
-      "title": "How We Tested Jev as an Agent Eval Judge with LangSmith + Deep Agents",
-      "summary": "Seán Roche, Education Engineer at LangChain, walks through how he and Daniel Shea tested TypeSafe AI's Jev as a judge for agent evals, in this talk from the LangChain SF Meetup with TypeSafe AI. They stored five frozen traces from a Deep Agents weather agent in LangSmith and scored them 100 times with Jev and three LLM judges (GPT-5.6 Luna, GPT-5.6 Terra, and Claude Sonnet 4.6). On a continuous 0 to 1 score, the LLM judges' mean variance was 92 to 913 times Jev's, and Jev was also the quickest a",
-      "published": "2026-11-25T14:26:25+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "claude",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=9mNnoPdT0q0",
-      "score": 6
-    },
-    {
-      "id": "T5ULj8VEJZo",
-      "title": "Don't Call It a Decision Model: Allie Laabs on Jev and System One",
-      "summary": "Allie Laabs, Founding Developer Advocate at TypeSafe AI, explains why the company calls its model Jev a System One model, after Daniel Kahneman's term for the quick, intuitive judgments a knowledgeable person makes in seconds. With a customer support routing example, she shows how putting a whole decision into one Jev question leads to prompt gymnastics. Her alternative is to ask Jev only the small, fuzzy questions and let code handle the math and business logic. The result is a system where you",
-      "published": "2026-11-24T19:34:55+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "langgraph",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=T5ULj8VEJZo",
-      "score": 6
-    },
-    {
       "id": "Ihp9ncEE19I",
       "title": "Gamma 5 Makes AI Slides That Don’t Look Like AI",
       "summary": "⚡ Turn your ideas, Slack chats, and AI conversations into stunning presentations with Gamma 5: https://gam.link/LEONVANZYL This video is sponsored by @meetgamma. Gamma 5 tutorial: turn one rough idea into a presentation that doesn't look AI-made. 🎁 Free RAMP course + the resources from my other videos, in my free community: https://www.skool.com/leonvanzyl 🚀 Agentic Labs — exclusive AI coding courses, live Q&As, workshops & deep dives: https://skool.com/agentic-labs You can spot an AI-made slide",
@@ -181,6 +167,22 @@
       "score": 5
     },
     {
+      "id": "gNIYsfPpNNA",
+      "title": "How Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "Jeff Barg, Head of AI at Clay, explains how Clay builds agents that research accounts and qualify leads. Through the Responses API, Clay uses GPT-6 Sol as its primary model for multistep go-to-market workflows, GPT-6 Astra for harder tasks, and GPT-6 Luna for cost-sensitive work. In this Behind the Build interview from OpenAI DevDay, Jeff also shares how sales teams build and run workflows in Codex and use Clay’s account research in ChatGPT to prepare for a pitch. Read the full story: https://op",
+      "published": "2026-12-02T18:10:30+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "agent",
+        "agents",
+        "codex",
+        "workflow"
+      ],
+      "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
+      "score": 4
+    },
+    {
       "id": "YGg5bBlA5bE",
       "title": "17 Github Repos That Feel Illegal to Know in 2027",
       "summary": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/17-insane-github 💎 Get all course resources 100% free: https://go.nicksaraev.com/github-repos ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models",
@@ -196,72 +198,42 @@
       "score": 3
     },
     {
-      "id": "F7QcpCl0Lg4",
-      "title": "This NEW Claude Update Literally Changed Everything",
-      "summary": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/claude-artifacts-now 💎 Get all course resources 100% free: https://go.nicksaraev.com/claude-artifacts-now-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mos",
-      "published": "2026-11-25T18:27:23+00:00",
-      "channel": "Nick Saraev",
-      "mode": "keyword",
-      "hits": [
-        "claude",
-        "workflow"
-      ],
-      "url": "https://www.youtube.com/watch?v=F7QcpCl0Lg4",
-      "score": 2
-    },
-    {
-      "id": "A4UNP-axGHU",
-      "title": "How your dot can keep work moving while you’re away",
-      "summary": "Even when you step away for the holidays, work doesn’t always stop. Your dot can help. Raymond walks through how his dot keeps an eye on ongoing projects, flags what needs his attention, and helps move work forward so he can review and approve next steps on the go. Steal Raymond’s workflow. Try these prompts with your dot and make them your own: \"I’m stepping away until [time + time zone]. Watch [insert slack channel] and [#on-call-[insert channel]]. Group related feedback in existing Linear tic",
-      "published": "2026-11-25T18:21:11+00:00",
-      "channel": "OpenAI",
-      "mode": "keyword",
-      "hits": [
-        "codex",
-        "workflow"
-      ],
-      "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
-      "score": 2
-    },
-    {
-      "id": "pdRDp3iULGk",
-      "title": "The CIA Hack Was a Test Run.. You're Next.",
-      "summary": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/cia-hacked 💎 Get all course resources 100% free: https://go.nicksaraev.com/cia-hacked-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI mod",
-      "published": "2026-11-24T22:00:43+00:00",
-      "channel": "Nick Saraev",
-      "mode": "keyword",
-      "hits": [
-        "claude",
-        "workflow"
-      ],
-      "url": "https://www.youtube.com/watch?v=pdRDp3iULGk",
-      "score": 2
-    },
-    {
-      "id": "1u0hTd86_HU",
-      "title": "Experiment with SVG & 3D Design with the Codex Plugin",
-      "summary": "Craig Dennis had never drawn an SVG by hand or used Blender. With the SVG & 3D Design plugin for Codex, he shows how to turn a reference image into an editable graphic or 3D model, then ask for changes in plain language. See how a small change in SVG code can make a character’s eyes follow your cursor, and how Codex uses Blender to check a model from another angle. Enable SVG & 3D Design in Codex and tell us what you build! Learn more: SVG & 3D Design Plugin: https://chatgpt.com/plugins/Plugin_1",
-      "published": "2026-11-24T21:32:42+00:00",
-      "channel": "OpenAI",
-      "mode": "keyword",
-      "hits": [
-        "codex",
-        "cursor"
-      ],
-      "url": "https://www.youtube.com/watch?v=1u0hTd86_HU",
-      "score": 2
-    },
-    {
-      "id": "p8lvQQebvpg",
-      "title": "How to Search for Exoplanets",
-      "summary": "Two amateur astronomers, Kevin Bond and Ethan Byrd, independently found signals that could point to planets around distant stars. They knew you didn't need your own telescope for this kind of hunt. Kevin used Codex and Ethan used Astra to search public telescope data for tiny, recurring dips in starlight that an orbiting planet can cause. Both found signals worth a second look. https://openai.com/index/searching-for-distant-planets-with-astra/",
-      "published": "2026-11-24T20:00:45+00:00",
+      "id": "NXDwvNO4_HI",
+      "title": "Unleash your creativity with Codex",
+      "summary": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.",
+      "published": "2026-12-02T20:42:54+00:00",
       "channel": "OpenAI",
       "mode": "keyword",
       "hits": [
         "codex"
       ],
-      "url": "https://www.youtube.com/watch?v=p8lvQQebvpg",
+      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+      "score": 1
+    },
+    {
+      "id": "LmvFi7__9fc",
+      "title": "Codex Cloud Updates",
+      "summary": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.",
+      "published": "2026-12-01T21:29:07+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "codex"
+      ],
+      "url": "https://www.youtube.com/watch?v=LmvFi7__9fc",
+      "score": 1
+    },
+    {
+      "id": "JlOGuapN_5k",
+      "title": "Cooking with Codex: Ep. 2",
+      "summary": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot arm as it paints a portrait of the grilled cheese. Plus, a showcase of community hardware projects, fro",
+      "published": "2026-12-01T19:24:18+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "codex"
+      ],
+      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
       "score": 1
     }
   ]
