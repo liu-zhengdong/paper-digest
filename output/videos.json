@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-02T22:00:20.866550+00:00",
-  "count": 15,
+  "generated_at": "2026-12-04T01:27:36.870272+00:00",
+  "count": 18,
   "videos": [
+    {
+      "id": "KNaiEGPfzhc",
+      "title": "Your AI Prompts Should Feel a Little Delusional (Apparently)",
+      "summary": "Get started with Eney: https://bit.ly/Eney_ColeMedin2 Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Your prompts should feel a little delusional.\" That's what a lot of people are saying about coding agents right now, and it's half right, which is kind of crazy on its own! Asking an agent to make something 100x faster or delete half your codebase",
+      "published": "2026-12-03T01:00:10+00:00",
+      "channel": "Cole Medin",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "skill",
+        "harness",
+        "coding agent"
+      ],
+      "url": "https://www.youtube.com/watch?v=KNaiEGPfzhc",
+      "score": 6
+    },
     {
       "id": "SkMIF2PeIGI",
       "title": "Hermes Agent: Everything You Need to Know (Full Guide)",
@@ -105,21 +122,34 @@
       "score": 6
     },
     {
-      "id": "AekKS44xBhI",
-      "title": "What Are Subagents? Explained in 4 Minutes",
-      "summary": "Jess Weng, Education Engineer at LangChain, explains subagents in Deep Agents, LangChain's open-source agent harness. A subagent takes one task from the main agent, does the messy work in its own fresh context window, and sends back only the result, so the main agent's context stays focused on the big picture. She also shows how subagents run in parallel or in the background, and how offloading and summarization keep each subagent's own context lean. Chapters: 0:00 Why long tasks overload an age",
-      "published": "2026-11-26T00:30:09+00:00",
+      "id": "vajWLt7JWyc",
+      "title": "LangChain Academy New Course: Improving Agents with Evals",
+      "summary": "Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith. You'll start with the parts every eval is built from, then write code-based evaluators fo",
+      "published": "2026-12-03T22:30:10+00:00",
       "channel": "LangChain",
       "mode": "all",
       "hits": [
         "agent",
         "agents",
-        "subagent",
-        "langchain",
-        "harness"
+        "langchain"
       ],
-      "url": "https://www.youtube.com/watch?v=AekKS44xBhI",
-      "score": 6
+      "url": "https://www.youtube.com/watch?v=vajWLt7JWyc",
+      "score": 5
+    },
+    {
+      "id": "jQdwBmKmsqo",
+      "title": "Engine Goals: Improve Agents Based on Your Priorities",
+      "summary": "Ben Tannyhill, Product Manager for LangSmith Engine, introduces Engine Goals. You tell Engine the outcome you want from your agent, and Engine uses that goal to decide which traces to investigate and which improvements to recommend. In the demo, Ben works on an example go-to-market agent whose drafted sales emails need a lot of edits before reps send them. He asks Engine to make the emails better, and Engine turns that request into a metric it can track, the share of emails reps send without edi",
+      "published": "2026-12-03T18:21:11+00:00",
+      "channel": "LangChain",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "langchain"
+      ],
+      "url": "https://www.youtube.com/watch?v=jQdwBmKmsqo",
+      "score": 5
     },
     {
       "id": "Ihp9ncEE19I",
@@ -134,36 +164,6 @@
         "claude"
       ],
       "url": "https://www.youtube.com/watch?v=Ihp9ncEE19I",
-      "score": 5
-    },
-    {
-      "id": "vy_NCzx_hAE",
-      "title": "n8n Nod Tutorial: Set Up Your Own 24/7 AI Assistant",
-      "summary": "⚡ Run Nod 24/7 on Hostinger and get an extra 10% OFF with code LEON: https://hostinger.com/leonnod Nod AI assistant full setup guide: run your own free, open source AI assistant 24/7. 🚀 My exclusive AI engineering courses, live Q&As, workshops & deep dives: https://skool.com/agentic-labs 🎁 Free RAMP course + all the resources from my videos: https://skool.com/leonvanzyl Most AI chatbots tell you how to do something. Nod, the free and open source assistant from the n8n team, actually does it for ",
-      "published": "2026-11-26T12:01:28+00:00",
-      "channel": "Leon van Zyl",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agentic",
-        "workflow"
-      ],
-      "url": "https://www.youtube.com/watch?v=vy_NCzx_hAE",
-      "score": 5
-    },
-    {
-      "id": "f1gAilgILeI",
-      "title": "The Best Defense Against This Wave of AI Attacks: Hack Yourself First (Try This Now)",
-      "summary": "Get started with Eney: https://bit.ly/Eney_ColeMedin Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ Attackers are using AI to find and exploit bugs faster than ever, so I used the same approach on one of my own projects before anyone else could. In this video I cover the quick checks attacker agents run first, a free open-source security audit ski",
-      "published": "2026-11-26T01:00:06+00:00",
-      "channel": "Cole Medin",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "skill"
-      ],
-      "url": "https://www.youtube.com/watch?v=f1gAilgILeI",
       "score": 5
     },
     {
@@ -196,6 +196,46 @@
       ],
       "url": "https://www.youtube.com/watch?v=YGg5bBlA5bE",
       "score": 3
+    },
+    {
+      "id": "oAZtaKR4Ws4",
+      "title": "Inside Quadrillion’s “research lab in a box”",
+      "summary": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
+      "published": "2026-12-02T23:49:37+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "agent",
+        "agents"
+      ],
+      "url": "https://www.youtube.com/watch?v=oAZtaKR4Ws4",
+      "score": 2
+    },
+    {
+      "id": "hAIsY_z8Z28",
+      "title": "How Intuit uses OpenAI to investigate security gaps with NightFalcon",
+      "summary": "87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed. NightFalcon is an AI-powered security-review system built by Intuit and OpenAI. It combines Intuit’s business context with OpenAI models available through Daybreak Blue and Daybreak Red to automate investigations and guide remediation across complex workflows. Hear from Erick Lee, Vice President of Cybersecurity at Intuit, about the team’s work with OpenAI and what it means for security review. Read the full story: h",
+      "published": "2026-12-03T14:01:35+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "workflow"
+      ],
+      "url": "https://www.youtube.com/watch?v=hAIsY_z8Z28",
+      "score": 1
+    },
+    {
+      "id": "RF7Tv4AF4tU",
+      "title": "Building Pico Cam with Codex",
+      "summary": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch. Sarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/ Soon’s post: https://x.com/soontiago/status/2115511010794823936 Chapters 00:00 Meet Soon, the creator of Pico Cam 00:25 Take ",
+      "published": "2026-12-03T01:06:40+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "codex"
+      ],
+      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
+      "score": 1
     },
     {
       "id": "NXDwvNO4_HI",

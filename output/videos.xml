@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:27:36 +0000</lastBuildDate>
+    <item>
+      <title>Your AI Prompts Should Feel a Little Delusional (Apparently)</title>
+      <link>https://www.youtube.com/watch?v=KNaiEGPfzhc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=KNaiEGPfzhc</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Get started with Eney: https://bit.ly/Eney_ColeMedin2 Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ &amp;quot;Your prompts should feel a little delusional.&amp;quot; That&amp;#x27;s what a lot of people are saying about coding agents right now, and it&amp;#x27;s half right, which is kind of crazy on its own! Asking an agent to make something 100x faster or delete half your codebase&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hermes Agent: Everything You Need to Know (Full Guide)</title>
       <link>https://www.youtube.com/watch?v=SkMIF2PeIGI</link>
@@ -49,11 +56,18 @@
       <description>&lt;p&gt;&lt;b&gt;IndyDevDan&lt;/b&gt; · score 6 · hits agent, agents, agentic, workflow, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Engineers... who wants to be KING? 👑 Not the kings of AI. We know who they are. I&amp;#x27;m talking about the king of agentic engineering, the single best engineer on the planet. 😲 Oh... Btw, Infinite Agentic Engineering Is OFFICIALLY Here... https://agenticengineer.com/infinite-agentic-engineering?y=qZ2tkItN5Us 2026 was the year of trust. 2027 is the year of SCALE. Anyone can sit in a terminal and prompt an agent. The real question: are your agents running for you, without you, right now? 🎥 VIDEO REFER&lt;/p&gt;</description>
     </item>
     <item>
-      <title>What Are Subagents? Explained in 4 Minutes</title>
-      <link>https://www.youtube.com/watch?v=AekKS44xBhI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=AekKS44xBhI</guid>
-      <pubDate>Thu, 26 Nov 2026 00:30:09 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, subagent, langchain, harness&lt;/p&gt;&lt;p&gt;Jess Weng, Education Engineer at LangChain, explains subagents in Deep Agents, LangChain&amp;#x27;s open-source agent harness. A subagent takes one task from the main agent, does the messy work in its own fresh context window, and sends back only the result, so the main agent&amp;#x27;s context stays focused on the big picture. She also shows how subagents run in parallel or in the background, and how offloading and summarization keep each subagent&amp;#x27;s own context lean. Chapters: 0:00 Why long tasks overload an age&lt;/p&gt;</description>
+      <title>LangChain Academy New Course: Improving Agents with Evals</title>
+      <link>https://www.youtube.com/watch?v=vajWLt7JWyc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=vajWLt7JWyc</guid>
+      <pubDate>Thu, 03 Dec 2026 22:30:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith. You&amp;#x27;ll start with the parts every eval is built from, then write code-based evaluators fo&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Engine Goals: Improve Agents Based on Your Priorities</title>
+      <link>https://www.youtube.com/watch?v=jQdwBmKmsqo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=jQdwBmKmsqo</guid>
+      <pubDate>Thu, 03 Dec 2026 18:21:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Ben Tannyhill, Product Manager for LangSmith Engine, introduces Engine Goals. You tell Engine the outcome you want from your agent, and Engine uses that goal to decide which traces to investigate and which improvements to recommend. In the demo, Ben works on an example go-to-market agent whose drafted sales emails need a lot of edits before reps send them. He asks Engine to make the emails better, and Engine turns that request into a metric it can track, the share of emails reps send without edi&lt;/p&gt;</description>
     </item>
     <item>
       <title>Gamma 5 Makes AI Slides That Don’t Look Like AI</title>
@@ -61,20 +75,6 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=Ihp9ncEE19I</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:11 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 5 · hits agent, agentic, claude&lt;/p&gt;&lt;p&gt;⚡ Turn your ideas, Slack chats, and AI conversations into stunning presentations with Gamma 5: https://gam.link/LEONVANZYL This video is sponsored by @meetgamma. Gamma 5 tutorial: turn one rough idea into a presentation that doesn&amp;#x27;t look AI-made. 🎁 Free RAMP course + the resources from my other videos, in my free community: https://www.skool.com/leonvanzyl 🚀 Agentic Labs — exclusive AI coding courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://skool.com/agentic-labs You can spot an AI-made slide&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>n8n Nod Tutorial: Set Up Your Own 24/7 AI Assistant</title>
-      <link>https://www.youtube.com/watch?v=vy_NCzx_hAE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=vy_NCzx_hAE</guid>
-      <pubDate>Thu, 26 Nov 2026 12:01:28 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 5 · hits agent, agentic, workflow&lt;/p&gt;&lt;p&gt;⚡ Run Nod 24/7 on Hostinger and get an extra 10% OFF with code LEON: https://hostinger.com/leonnod Nod AI assistant full setup guide: run your own free, open source AI assistant 24/7. 🚀 My exclusive AI engineering courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://skool.com/agentic-labs 🎁 Free RAMP course + all the resources from my videos: https://skool.com/leonvanzyl Most AI chatbots tell you how to do something. Nod, the free and open source assistant from the n8n team, actually does it for &lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Best Defense Against This Wave of AI Attacks: Hack Yourself First (Try This Now)</title>
-      <link>https://www.youtube.com/watch?v=f1gAilgILeI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=f1gAilgILeI</guid>
-      <pubDate>Thu, 26 Nov 2026 01:00:06 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 5 · hits agent, agents, skill&lt;/p&gt;&lt;p&gt;Get started with Eney: https://bit.ly/Eney_ColeMedin Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ Attackers are using AI to find and exploit bugs faster than ever, so I used the same approach on one of my own projects before anyone else could. In this video I cover the quick checks attacker agents run first, a free open-source security audit ski&lt;/p&gt;</description>
     </item>
     <item>
       <title>How Clay helps sales teams win with Codex and ChatGPT</title>
@@ -89,6 +89,27 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=YGg5bBlA5bE</guid>
       <pubDate>Sun, 29 Nov 2026 19:37:38 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 3 · hits agent, claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/17-insane-github 💎 Get all course resources 100% free: https://go.nicksaraev.com/github-repos ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Inside Quadrillion’s “research lab in a box”</title>
+      <link>https://www.youtube.com/watch?v=oAZtaKR4Ws4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=oAZtaKR4Ws4</guid>
+      <pubDate>Wed, 02 Dec 2026 23:49:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 2 · hits agent, agents&lt;/p&gt;&lt;p&gt;Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Intuit uses OpenAI to investigate security gaps with NightFalcon</title>
+      <link>https://www.youtube.com/watch?v=hAIsY_z8Z28</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=hAIsY_z8Z28</guid>
+      <pubDate>Thu, 03 Dec 2026 14:01:35 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits workflow&lt;/p&gt;&lt;p&gt;87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed. NightFalcon is an AI-powered security-review system built by Intuit and OpenAI. It combines Intuit’s business context with OpenAI models available through Daybreak Blue and Daybreak Red to automate investigations and guide remediation across complex workflows. Hear from Erick Lee, Vice President of Cybersecurity at Intuit, about the team’s work with OpenAI and what it means for security review. Read the full story: h&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Building Pico Cam with Codex</title>
+      <link>https://www.youtube.com/watch?v=RF7Tv4AF4tU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=RF7Tv4AF4tU</guid>
+      <pubDate>Thu, 03 Dec 2026 01:06:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch. Sarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/ Soon’s post: https://x.com/soontiago/status/2115511010794823936 Chapters 00:00 Meet Soon, the creator of Pico Cam 00:25 Take &lt;/p&gt;</description>
     </item>
     <item>
       <title>Unleash your creativity with Codex</title>
