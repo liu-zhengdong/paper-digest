@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:25:13 +0000</lastBuildDate>
+    <item>
+      <title>You Need to Start Using Claude Code Like This</title>
+      <link>https://www.youtube.com/watch?v=LqgvLRF5O4k</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=LqgvLRF5O4k</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:14 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, codex, workflow, skill, cursor, opencode&lt;/p&gt;&lt;p&gt;See what Claude Code is doing while it works, and catch unfinished work before Claude says it&amp;#x27;s done. It&amp;#x27;s free and open source: https://codenotary.com/agentmon-live In this Claude Code tutorial, you&amp;#x27;ll build and ship a real web app, a Secret Santa app with a database and Google sign-in, using the workflow experienced AI engineers use: Git, GitHub issues and pull requests, feature branches, automated tests as CI checks, and every change deployed to Vercel. The same setup works with Codex, Cursor&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Your AI Prompts Should Feel a Little Delusional (Apparently)</title>
       <link>https://www.youtube.com/watch?v=KNaiEGPfzhc</link>
@@ -14,7 +21,7 @@
       <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Get started with Eney: https://bit.ly/Eney_ColeMedin2 Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ &amp;quot;Your prompts should feel a little delusional.&amp;quot; That&amp;#x27;s what a lot of people are saying about coding agents right now, and it&amp;#x27;s half right, which is kind of crazy on its own! Asking an agent to make something 100x faster or delete half your codebase&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Hermes Agent: Everything You Need to Know (Full Guide)</title>
+      <title>Most People Use Hermes Agent Wrong (Full Setup Guide)</title>
       <link>https://www.youtube.com/watch?v=SkMIF2PeIGI</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=SkMIF2PeIGI</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:38 +0000</pubDate>
@@ -77,11 +84,18 @@
       <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 5 · hits agent, agentic, claude&lt;/p&gt;&lt;p&gt;⚡ Turn your ideas, Slack chats, and AI conversations into stunning presentations with Gamma 5: https://gam.link/LEONVANZYL This video is sponsored by @meetgamma. Gamma 5 tutorial: turn one rough idea into a presentation that doesn&amp;#x27;t look AI-made. 🎁 Free RAMP course + the resources from my other videos, in my free community: https://www.skool.com/leonvanzyl 🚀 Agentic Labs — exclusive AI coding courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://skool.com/agentic-labs You can spot an AI-made slide&lt;/p&gt;</description>
     </item>
     <item>
-      <title>How Clay helps sales teams win with Codex and ChatGPT</title>
-      <link>https://www.youtube.com/watch?v=gNIYsfPpNNA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=gNIYsfPpNNA</guid>
-      <pubDate>Wed, 02 Dec 2026 18:10:30 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 4 · hits agent, agents, codex, workflow&lt;/p&gt;&lt;p&gt;Jeff Barg, Head of AI at Clay, explains how Clay builds agents that research accounts and qualify leads. Through the Responses API, Clay uses GPT-6 Sol as its primary model for multistep go-to-market workflows, GPT-6 Astra for harder tasks, and GPT-6 Luna for cost-sensitive work. In this Behind the Build interview from OpenAI DevDay, Jeff also shares how sales teams build and run workflows in Codex and use Clay’s account research in ChatGPT to prepare for a pitch. Read the full story: https://op&lt;/p&gt;</description>
+      <title>Best platform for production RAG across documents, tables, and images</title>
+      <link>https://www.youtube.com/watch?v=JyM5PgNwF2o</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=JyM5PgNwF2o</guid>
+      <pubDate>Fri, 04 Dec 2026 22:56:13 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 4 · hits agent, agentic&lt;/p&gt;&lt;p&gt;Best platform for production RAG across documents, tables, and images! #Ad #DellCollab @DellTechnologies The best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first. You start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstations running NVIDIA&amp;#x27;s AI software, backed by Dell Professional Services. You build and prove the whole&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI News: Did AI Just Break The Entire Internet?</title>
+      <link>https://www.youtube.com/watch?v=vWbrjkqwXkQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=vWbrjkqwXkQ</guid>
+      <pubDate>Fri, 04 Dec 2026 20:20:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Matt Wolfe&lt;/b&gt; · score 3 · hits agent, claude, cursor&lt;/p&gt;&lt;p&gt;Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1 Did AI just put internet security at risk? The NSA issues an urgent encryption warning, Bitcoin plunges, and major tech companies rush to respond. Plus, Jensen Huang returns as NVIDIA CEO and faces a Senate hearing, I test Google&amp;#x27;s new Gemini 4 Live voice model, and try out Google&amp;#x27;s Pillowfort AI game maker. We&amp;#x27;ve also got new AI models from Amazon, Z.ai, and MiniMax, along with a rapid-fire ro&lt;/p&gt;</description>
     </item>
     <item>
       <title>17 Github Repos That Feel Illegal to Know in 2027</title>
@@ -91,46 +105,18 @@
       <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 3 · hits agent, claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/17-insane-github 💎 Get all course resources 100% free: https://go.nicksaraev.com/github-repos ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Inside Quadrillion’s “research lab in a box”</title>
-      <link>https://www.youtube.com/watch?v=oAZtaKR4Ws4</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=oAZtaKR4Ws4</guid>
-      <pubDate>Wed, 02 Dec 2026 23:49:37 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 2 · hits agent, agents&lt;/p&gt;&lt;p&gt;Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.&lt;/p&gt;</description>
+      <title>Evolution of voice agents</title>
+      <link>https://www.youtube.com/watch?v=iuVLXY4x9ic</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=iuVLXY4x9ic</guid>
+      <pubDate>Fri, 04 Dec 2026 02:50:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 2 · hits agent, agents&lt;/p&gt;&lt;p&gt;In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/2-evolution-of-voice-agents&lt;/p&gt;</description>
     </item>
     <item>
-      <title>How Intuit uses OpenAI to investigate security gaps with NightFalcon</title>
-      <link>https://www.youtube.com/watch?v=hAIsY_z8Z28</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=hAIsY_z8Z28</guid>
-      <pubDate>Thu, 03 Dec 2026 14:01:35 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits workflow&lt;/p&gt;&lt;p&gt;87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed. NightFalcon is an AI-powered security-review system built by Intuit and OpenAI. It combines Intuit’s business context with OpenAI models available through Daybreak Blue and Daybreak Red to automate investigations and guide remediation across complex workflows. Hear from Erick Lee, Vice President of Cybersecurity at Intuit, about the team’s work with OpenAI and what it means for security review. Read the full story: h&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Building Pico Cam with Codex</title>
-      <link>https://www.youtube.com/watch?v=RF7Tv4AF4tU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=RF7Tv4AF4tU</guid>
-      <pubDate>Thu, 03 Dec 2026 01:06:40 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch. Sarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/ Soon’s post: https://x.com/soontiago/status/2115511010794823936 Chapters 00:00 Meet Soon, the creator of Pico Cam 00:25 Take &lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Unleash your creativity with Codex</title>
-      <link>https://www.youtube.com/watch?v=NXDwvNO4_HI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=NXDwvNO4_HI</guid>
-      <pubDate>Wed, 02 Dec 2026 20:42:54 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Codex Cloud Updates</title>
-      <link>https://www.youtube.com/watch?v=LmvFi7__9fc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=LmvFi7__9fc</guid>
-      <pubDate>Tue, 01 Dec 2026 21:29:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cooking with Codex: Ep. 2</title>
-      <link>https://www.youtube.com/watch?v=JlOGuapN_5k</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=JlOGuapN_5k</guid>
-      <pubDate>Tue, 01 Dec 2026 19:24:18 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot arm as it paints a portrait of the grilled cheese. Plus, a showcase of community hardware projects, fro&lt;/p&gt;</description>
+      <title>Customizing GPT-Live</title>
+      <link>https://www.youtube.com/watch?v=zi6kClQG76w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=zi6kClQG76w</guid>
+      <pubDate>Fri, 04 Dec 2026 02:50:36 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits agent&lt;/p&gt;&lt;p&gt;In this lesson, we’ll customize a GPT-Live voice agent. We’ll explore built-in and custom voices, set up how the conversation begins, and learn how to prompt GPT-Live effectively. 00:00 Choosing a voice 00:22 Custom voices 01:09 Opening the call 01:49 Prompting GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/4-customizing-gpt-live&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
