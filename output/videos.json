@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T08:25:13.538168+00:00",
-  "count": 16,
+  "generated_at": "2026-12-06T08:09:36.671598+00:00",
+  "count": 19,
   "videos": [
     {
       "id": "LqgvLRF5O4k",
@@ -144,6 +144,21 @@
       "score": 6
     },
     {
+      "id": "Vh-PYa86ZBA",
+      "title": "How to Freelance in Tech Without Quitting Your 9-5",
+      "summary": "Build your freelance career with me: https://go.datalumina.com/txFFXr4 🎙️ Get one free month of Glaido Pro: https://get.glaido.com/dave ⏱️ Timestamps 00:00 Intro 00:55 Am I allowed to freelance next to my job? 03:05 Stay in the dark 05:35 Two types of freelance work 07:11 How to stay hidden 10:17 Your LinkedIn profile 12:26 LinkedIn is a search engine 16:34 Get on a call 18:40 Go local, focus on volume 21:15 Register a business 22:04 Delivering with AI 23:31 Your plan B 📌 Description You can fre",
+      "published": "2026-12-05T16:52:03+00:00",
+      "channel": "Dave Ebbelaar",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "coding agent"
+      ],
+      "url": "https://www.youtube.com/watch?v=Vh-PYa86ZBA",
+      "score": 5
+    },
+    {
       "id": "vajWLt7JWyc",
       "title": "LangChain Academy New Course: Improving Agents with Evals",
       "summary": "Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith. You'll start with the parts every eval is built from, then write code-based evaluators fo",
@@ -233,6 +248,20 @@
       "score": 3
     },
     {
+      "id": "5C_l4yBFeq8",
+      "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
+      "summary": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing 💎 Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly usin",
+      "published": "2026-12-05T15:12:40+00:00",
+      "channel": "Nick Saraev",
+      "mode": "keyword",
+      "hits": [
+        "claude",
+        "workflow"
+      ],
+      "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
+      "score": 2
+    },
+    {
       "id": "iuVLXY4x9ic",
       "title": "Evolution of voice agents",
       "summary": "In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/2-evolution-of-voice-agents",
@@ -245,6 +274,19 @@
       ],
       "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
       "score": 2
+    },
+    {
+      "id": "nPeqb7so9L4",
+      "title": "Local AI Memory (build with me)",
+      "summary": "Start building with Codex 👉 https://chatgpt.com/download/ In this video I show you how to build a local AI memory system using a raspberry pi. Free video companion resource (contains the runbook) 👉 https://resource.lonelyoctopus.com/signup/Raspberry-Pi-Local-AI-Memory/?utm_source=youtube&utm_medium=video&utm_campaign=raspberry_pi&utm_content=raspberry_pi 🐙 Free 28-Day AI Sprint Roadmap - pick your goal to get a clear, day-by-day path forward 👉 https://www.lonelyoctopus.com/ai-sprint-roadmap?utm_",
+      "published": "2026-12-05T11:15:12+00:00",
+      "channel": "Tina Huang",
+      "mode": "keyword",
+      "hits": [
+        "codex"
+      ],
+      "url": "https://www.youtube.com/watch?v=nPeqb7so9L4",
+      "score": 1
     },
     {
       "id": "zi6kClQG76w",

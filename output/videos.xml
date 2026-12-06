@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:25:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:09:36 +0000</lastBuildDate>
     <item>
       <title>You Need to Start Using Claude Code Like This</title>
       <link>https://www.youtube.com/watch?v=LqgvLRF5O4k</link>
@@ -63,6 +63,13 @@
       <description>&lt;p&gt;&lt;b&gt;IndyDevDan&lt;/b&gt; · score 6 · hits agent, agents, agentic, workflow, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Engineers... who wants to be KING? 👑 Not the kings of AI. We know who they are. I&amp;#x27;m talking about the king of agentic engineering, the single best engineer on the planet. 😲 Oh... Btw, Infinite Agentic Engineering Is OFFICIALLY Here... https://agenticengineer.com/infinite-agentic-engineering?y=qZ2tkItN5Us 2026 was the year of trust. 2027 is the year of SCALE. Anyone can sit in a terminal and prompt an agent. The real question: are your agents running for you, without you, right now? 🎥 VIDEO REFER&lt;/p&gt;</description>
     </item>
     <item>
+      <title>How to Freelance in Tech Without Quitting Your 9-5</title>
+      <link>https://www.youtube.com/watch?v=Vh-PYa86ZBA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Vh-PYa86ZBA</guid>
+      <pubDate>Sat, 05 Dec 2026 16:52:03 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Dave Ebbelaar&lt;/b&gt; · score 5 · hits agent, agents, coding agent&lt;/p&gt;&lt;p&gt;Build your freelance career with me: https://go.datalumina.com/txFFXr4 🎙️ Get one free month of Glaido Pro: https://get.glaido.com/dave ⏱️ Timestamps 00:00 Intro 00:55 Am I allowed to freelance next to my job? 03:05 Stay in the dark 05:35 Two types of freelance work 07:11 How to stay hidden 10:17 Your LinkedIn profile 12:26 LinkedIn is a search engine 16:34 Get on a call 18:40 Go local, focus on volume 21:15 Register a business 22:04 Delivering with AI 23:31 Your plan B 📌 Description You can fre&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>LangChain Academy New Course: Improving Agents with Evals</title>
       <link>https://www.youtube.com/watch?v=vajWLt7JWyc</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=vajWLt7JWyc</guid>
@@ -105,11 +112,25 @@
       <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 3 · hits agent, claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/17-insane-github 💎 Get all course resources 100% free: https://go.nicksaraev.com/github-repos ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI Video Editing 1 Hour Course (+ how to make money with it)</title>
+      <link>https://www.youtube.com/watch?v=5C_l4yBFeq8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5C_l4yBFeq8</guid>
+      <pubDate>Sat, 05 Dec 2026 15:12:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 2 · hits claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing 💎 Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly usin&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Evolution of voice agents</title>
       <link>https://www.youtube.com/watch?v=iuVLXY4x9ic</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=iuVLXY4x9ic</guid>
       <pubDate>Fri, 04 Dec 2026 02:50:07 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 2 · hits agent, agents&lt;/p&gt;&lt;p&gt;In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/2-evolution-of-voice-agents&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Local AI Memory (build with me)</title>
+      <link>https://www.youtube.com/watch?v=nPeqb7so9L4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=nPeqb7so9L4</guid>
+      <pubDate>Sat, 05 Dec 2026 11:15:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Tina Huang&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;Start building with Codex 👉 https://chatgpt.com/download/ In this video I show you how to build a local AI memory system using a raspberry pi. Free video companion resource (contains the runbook) 👉 https://resource.lonelyoctopus.com/signup/Raspberry-Pi-Local-AI-Memory/?utm_source=youtube&amp;amp;utm_medium=video&amp;amp;utm_campaign=raspberry_pi&amp;amp;utm_content=raspberry_pi 🐙 Free 28-Day AI Sprint Roadmap - pick your goal to get a clear, day-by-day path forward 👉 https://www.lonelyoctopus.com/ai-sprint-roadmap?utm_&lt;/p&gt;</description>
     </item>
     <item>
       <title>Customizing GPT-Live</title>
