@@ -1,6 +1,6 @@
 # 每日 Agent 视频
 
-生成时间：2026-12-06 08:09 UTC  ·  共 19 条（近 7 天，已去 Shorts、按视频 ID 去重）
+生成时间：2026-12-07 08:55 UTC  ·  共 18 条（近 7 天，已去 Shorts、按视频 ID 去重）
 
 专注频道全收，泛 AI 频道只留标题或简介命中关键词的。关键词在 `videos.config.json`。
 
@@ -102,35 +102,28 @@ Best platform for production RAG across documents, tables, and images! #Ad #Dell
 
 Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1 Did AI just put internet security at risk? The NSA issues an urgent encryption warning, Bitcoin plunges, and major tech companies rush to respond. Plus, Jensen Huang returns as…
 
-## 15. 17 Github Repos That Feel Illegal to Know in 2027
-
-- 频道：Nick Saraev  ·  分数：3  ·  命中：agent, claude, workflow
-- 链接：https://www.youtube.com/watch?v=YGg5bBlA5bE
-
-🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/17-insane-github 💎 Get all course resources 100% free: https://go.nicksaraev.com/github-repos ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for…
-
-## 16. AI Video Editing 1 Hour Course (+ how to make money with it)
+## 15. AI Video Editing 1 Hour Course (+ how to make money with it)
 
 - 频道：Nick Saraev  ·  分数：2  ·  命中：claude, workflow
 - 链接：https://www.youtube.com/watch?v=5C_l4yBFeq8
 
 🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing 💎 Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've…
 
-## 17. Evolution of voice agents
+## 16. Evolution of voice agents
 
 - 频道：OpenAI  ·  分数：2  ·  命中：agent, agents
 - 链接：https://www.youtube.com/watch?v=iuVLXY4x9ic
 
 In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime…
 
-## 18. Local AI Memory (build with me)
+## 17. Local AI Memory (build with me)
 
 - 频道：Tina Huang  ·  分数：1  ·  命中：codex
 - 链接：https://www.youtube.com/watch?v=nPeqb7so9L4
 
-Start building with Codex 👉 https://chatgpt.com/download/ In this video I show you how to build a local AI memory system using a raspberry pi. Free video companion resource (contains the runbook) 👉…
+Start building with Codex 👉 https://chatgpt.com/download/ In this video I show you how to build a local AI memory system using a raspberry pi. 📚 Free video companion resource (contains the runbook) 👉…
 
-## 19. Customizing GPT-Live
+## 18. Customizing GPT-Live
 
 - 频道：OpenAI  ·  分数：1  ·  命中：agent
 - 链接：https://www.youtube.com/watch?v=zi6kClQG76w
