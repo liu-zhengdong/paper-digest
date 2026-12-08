@@ -5,7 +5,35 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:55:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:16:03 +0000</lastBuildDate>
+    <item>
+      <title>Claude Has Outgrown Your Claude Code Setup (Fix This Now)</title>
+      <link>https://www.youtube.com/watch?v=-K91f75tYjU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-K91f75tYjU</guid>
+      <pubDate>Mon, 07 Dec 2026 23:43:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, claude code, claude, skill, harness&lt;/p&gt;&lt;p&gt;With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it&amp;#x27;s so important and how it works! ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Sonar&amp;#x27;s Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of code): https://www.sonarsource.com/products/sonarqube/cloud/signup-free/ ~~~~~~~~~~~~~~~~~~~~~~~~~~ - &lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to Build a Coding Agent with LangSmith Managed Agents</title>
+      <link>https://www.youtube.com/watch?v=iMHmJ11AUNA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=iMHmJ11AUNA</guid>
+      <pubDate>Mon, 07 Dec 2026 17:59:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, claude, mcp, langchain, harness, coding agent&lt;/p&gt;&lt;p&gt;Patch is a coding agent built with Managed Deep Agents. When someone tags it in a Slack thread and describes a feature, it opens a GitHub pull request with the code change and a description. In this demo it adds a share button to a homemade Tetris game and then turns the background purple, and a person reviews and merges each PR before the game redeploys. The second half opens the agent&amp;#x27;s directory. agent.py sets the name and the model, Claude Sonnet, and instructions.md points Patch at the game&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP</title>
+      <link>https://www.youtube.com/watch?v=NiFJ-ooQJIo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=NiFJ-ooQJIo</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:35 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;IndyDevDan&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude, coding agent&lt;/p&gt;&lt;p&gt;I spent $26,000 on an M5 Ultra 512GB Mac Studio and the token math says I&amp;#x27;m COOKED. 28 years to pay it back with one agent. So why am I buying ANOTHER one? Because ZDR is a promise. It is not ownership. 🔥 Every prompt you send to a model provider ships your business IP, your proprietary algos, your home lab, and your private life to someone else&amp;#x27;s server. Local AI ends that. This is the beginning of owning your intelligence. ✅ LEVEL UP YOUR ENGINEERING • Infinite Agentic Engineering: https://age&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to Use Claude Code (Complete Beginner&#x27;s Guide)</title>
+      <link>https://www.youtube.com/watch?v=ZMCwOIqCli8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ZMCwOIqCli8</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, mcp, skill, coding agent&lt;/p&gt;&lt;p&gt;Learn Claude Code in only 30 Minutes with this Crash Course. Clone your own voice and power your voice agents with AssemblyAI&amp;#x27;s Text-to-Speech. New accounts get $50 in free credits, applied automatically: https://www.assemblyai.com/dashboard/signup?utm_source=youtube&amp;amp;utm_medium=influencer&amp;amp;utm_campaign=leonvanzyl&amp;amp;utm_content=tts_voice_agent This Claude Code tutorial for beginners is a full crash course: what Claude Code is (and how it differs from the Claude models), installing it in the terminal&lt;/p&gt;</description>
+    </item>
     <item>
       <title>You Need to Start Using Claude Code Like This</title>
       <link>https://www.youtube.com/watch?v=LqgvLRF5O4k</link>
@@ -42,25 +70,18 @@
       <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, agentic, langchain&lt;/p&gt;&lt;p&gt;Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don&amp;#x27;t agree on the right response. She walks through their system: experts define rubrics and test sets and give feedback in LangSmith annotation queues, prompt-level edge cases run as LangSmith experiments on datasets with custom evaluators t&lt;/p&gt;</description>
     </item>
     <item>
-      <title>How to Build and Deploy with Managed Agents | Lesson 1 | LangChain Academy</title>
-      <link>https://www.youtube.com/watch?v=BZt_s9OpsB0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=BZt_s9OpsB0</guid>
-      <pubDate>Mon, 30 Nov 2026 19:24:36 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, langchain, harness&lt;/p&gt;&lt;p&gt;Lesson 1 of Building and Deploying Managed Agents, a free LangChain Academy course. Libraries like Deep Agents get you from an idea to a working agent quickly, and the harder questions start when that agent has to run in production for real users. This overview splits a production agent into three parts and shows which two of them Managed Deep Agents handles for you. You write the business logic, the part that makes the agent yours, such as its instructions and tools. The Deep Agents harness and&lt;/p&gt;</description>
+      <title>Can You Really Trust an LLM Judge? Agent Eval Questions, Answered</title>
+      <link>https://www.youtube.com/watch?v=ft1asCiFVGM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ft1asCiFVGM</guid>
+      <pubDate>Tue, 08 Dec 2026 03:58:43 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Divya Santhanam, an education engineer at LangChain, takes ten agent eval questions from developers and answers each one in under a minute. Start here if you&amp;#x27;re building your first eval suite or deciding whether a check belongs in code or with an LLM judge. Everything she covers works in LangSmith, whatever framework your agent is built on. Chapters: 0:00 Intro 0:10 Where to start with agent evals 0:42 Offline vs online evaluation 1:15 The four types of agent evaluators 1:59 Evals vs benchmarks &lt;/p&gt;</description>
     </item>
     <item>
-      <title>How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)</title>
-      <link>https://www.youtube.com/watch?v=I2uKGtp57r8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=I2uKGtp57r8</guid>
-      <pubDate>Mon, 30 Nov 2026 16:34:02 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, claude code, claude, coding agent&lt;/p&gt;&lt;p&gt;Open a Revolut Business account and get a $200 welcome bonus: https://get.revolut.com/Kjth/nn8ax572 Anthropic just showed how they used Claude Code and their own AI software factory to migrate the most critical part of their infrastructure from Python to Rust. I break down why they needed a factory in the first place, how it works, and the lessons they learned, which apply no matter what you&amp;#x27;re building with coding agents! ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Build your own AI software factory with me L&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>My 2027 PLAN to Become KING of AGENTIC Engineering</title>
-      <link>https://www.youtube.com/watch?v=qZ2tkItN5Us</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=qZ2tkItN5Us</guid>
-      <pubDate>Mon, 30 Nov 2026 14:00:24 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;IndyDevDan&lt;/b&gt; · score 6 · hits agent, agents, agentic, workflow, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Engineers... who wants to be KING? 👑 Not the kings of AI. We know who they are. I&amp;#x27;m talking about the king of agentic engineering, the single best engineer on the planet. 😲 Oh... Btw, Infinite Agentic Engineering Is OFFICIALLY Here... https://agenticengineer.com/infinite-agentic-engineering?y=qZ2tkItN5Us 2026 was the year of trust. 2027 is the year of SCALE. Anyone can sit in a terminal and prompt an agent. The real question: are your agents running for you, without you, right now? 🎥 VIDEO REFER&lt;/p&gt;</description>
+      <title>Orange&#x27;s Agent Stack: Trusted Foundations, Evals, and Governance | Interrupt London</title>
+      <link>https://www.youtube.com/watch?v=eCgau90RSq0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=eCgau90RSq0</guid>
+      <pubDate>Mon, 07 Dec 2026 13:59:03 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Usman Javaid, Group Chief AI Officer at Orange, one of the world&amp;#x27;s leading telecommunications operators, talks with Harrison Chase, Co-Founder and CEO of LangChain, about how Orange, which he says has more than 400 AI use cases in production, is approaching agents with an AI-first mindset, aiming to reinvent business processes end to end rather than build agents on top of legacy processes. He shares examples from customer support and network operations, explains why Orange separates employee age&lt;/p&gt;</description>
     </item>
     <item>
       <title>How to Freelance in Tech Without Quitting Your 9-5</title>
@@ -84,18 +105,18 @@
       <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Ben Tannyhill, Product Manager for LangSmith Engine, introduces Engine Goals. You tell Engine the outcome you want from your agent, and Engine uses that goal to decide which traces to investigate and which improvements to recommend. In the demo, Ben works on an example go-to-market agent whose drafted sales emails need a lot of edits before reps send them. He asks Engine to make the emails better, and Engine turns that request into a metric it can track, the share of emails reps send without edi&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Gamma 5 Makes AI Slides That Don’t Look Like AI</title>
-      <link>https://www.youtube.com/watch?v=Ihp9ncEE19I</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Ihp9ncEE19I</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 5 · hits agent, agentic, claude&lt;/p&gt;&lt;p&gt;⚡ Turn your ideas, Slack chats, and AI conversations into stunning presentations with Gamma 5: https://gam.link/LEONVANZYL This video is sponsored by @meetgamma. Gamma 5 tutorial: turn one rough idea into a presentation that doesn&amp;#x27;t look AI-made. 🎁 Free RAMP course + the resources from my other videos, in my free community: https://www.skool.com/leonvanzyl 🚀 Agentic Labs — exclusive AI coding courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://skool.com/agentic-labs You can spot an AI-made slide&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Best platform for production RAG across documents, tables, and images</title>
       <link>https://www.youtube.com/watch?v=JyM5PgNwF2o</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=JyM5PgNwF2o</guid>
       <pubDate>Fri, 04 Dec 2026 22:56:13 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 4 · hits agent, agentic&lt;/p&gt;&lt;p&gt;Best platform for production RAG across documents, tables, and images! #Ad #DellCollab @DellTechnologies The best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first. You start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstations running NVIDIA&amp;#x27;s AI software, backed by Dell Professional Services. You build and prove the whole&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How FurtherAI builds AI agents for insurance with GPT-6</title>
+      <link>https://www.youtube.com/watch?v=rS0mS78XcGY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rS0mS78XcGY</guid>
+      <pubDate>Mon, 07 Dec 2026 20:26:37 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 3 · hits agent, agents, workflow&lt;/p&gt;&lt;p&gt;FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They found smart professionals spending their time on human copy-paste. In this Startup Spotlight, hear wh&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI News: Did AI Just Break The Entire Internet?</title>
