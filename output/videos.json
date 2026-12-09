@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T11:16:03.202580+00:00",
+  "generated_at": "2026-12-09T11:58:07.917075+00:00",
   "count": 21,
   "videos": [
     {
       "id": "-K91f75tYjU",
       "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
-      "summary": "With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it's so important and how it works! ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Sonar's Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of code): https://www.sonarsource.com/products/sonarqube/cloud/signup-free/ ~~~~~~~~~~~~~~~~~~~~~~~~~~ - ",
+      "summary": "With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it's so important and how it works! ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Sonar's Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of code): https://fandf.co/4AfmCkn ~~~~~~~~~~~~~~~~~~~~~~~~~~ - The full AI Software Factory bootcamp is ",
       "published": "2026-12-07T23:43:04+00:00",
       "channel": "Cole Medin",
       "mode": "all",
@@ -77,7 +77,7 @@
     },
     {
       "id": "LqgvLRF5O4k",
-      "title": "You Need to Start Using Claude Code Like This",
+      "title": "Turn Any Idea Into a Live App With Claude Code",
       "summary": "See what Claude Code is doing while it works, and catch unfinished work before Claude says it's done. It's free and open source: https://codenotary.com/agentmon-live In this Claude Code tutorial, you'll build and ship a real web app, a Secret Santa app with a database and Google sign-in, using the workflow experienced AI engineers use: Git, GitHub issues and pull requests, feature branches, automated tests as CI checks, and every change deployed to Vercel. The same setup works with Codex, Cursor",
       "published": "2026-12-04T12:00:14+00:00",
       "channel": "Leon van Zyl",
@@ -129,39 +129,6 @@
         "skill"
       ],
       "url": "https://www.youtube.com/watch?v=SkMIF2PeIGI",
-      "score": 6
-    },
-    {
-      "id": "lpfenT47boI",
-      "title": "Context Retrieval and Memory for Agents",
-      "summary": "A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file, so the agent keeps its context window for the work. Chapters: ",
-      "published": "2026-12-01T17:01:29+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "subagent",
-        "langchain",
-        "harness"
-      ],
-      "url": "https://www.youtube.com/watch?v=lpfenT47boI",
-      "score": 6
-    },
-    {
-      "id": "egFi8ZWG3Sc",
-      "title": "The Safety Net Behind the Conversation: LangSmith for Mental Health AI",
-      "summary": "Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don't agree on the right response. She walks through their system: experts define rubrics and test sets and give feedback in LangSmith annotation queues, prompt-level edge cases run as LangSmith experiments on datasets with custom evaluators t",
-      "published": "2026-12-01T14:33:31+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "agentic",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=egFi8ZWG3Sc",
       "score": 6
     },
     {
@@ -240,6 +207,22 @@
       "score": 5
     },
     {
+      "id": "P63uTynf5kA",
+      "title": "Adapting Web Applications for AI Agents",
+      "summary": "Learn More: https://bit.ly/4jsDwqp AI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate. In our new short course, Adapting Web Applications for AI Agents, taught by Assaf Elovic and Liad Yosef, co-founders of Ora, you'll learn how to score a website's agent readiness, address the areas that cause problems, and rerun the evaluation to measure improvement. In this course, you'll: - See how to score a website's",
+      "published": "2026-12-09T10:00:19+00:00",
+      "channel": "DeepLearningAI",
+      "mode": "keyword",
+      "hits": [
+        "agent",
+        "agents",
+        "mcp",
+        "skill"
+      ],
+      "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
+      "score": 4
+    },
+    {
       "id": "JyM5PgNwF2o",
       "title": "Best platform for production RAG across documents, tables, and images",
       "summary": "Best platform for production RAG across documents, tables, and images! #Ad #DellCollab @DellTechnologies The best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first. You start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstations running NVIDIA's AI software, backed by Dell Professional Services. You build and prove the whole",
@@ -252,6 +235,21 @@
       ],
       "url": "https://www.youtube.com/watch?v=JyM5PgNwF2o",
       "score": 4
+    },
+    {
+      "id": "xs5EmF0Wg_g",
+      "title": "How Sierra used Codex to test 100+ pull requests",
+      "summary": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel and how he had Codex test each one in a browser. Before rolling out 80 permissions across Sierra, he could see which scenarios Codex had checked. Read Sierra’s story: https://openai.com/business/customer-stories/sierra-inte",
+      "published": "2026-12-08T18:38:59+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "agent",
+        "agents",
+        "codex"
+      ],
+      "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+      "score": 3
     },
     {
       "id": "rS0mS78XcGY",
@@ -298,18 +296,17 @@
       "score": 2
     },
     {
-      "id": "iuVLXY4x9ic",
-      "title": "Evolution of voice agents",
-      "summary": "In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/2-evolution-of-voice-agents",
-      "published": "2026-12-04T02:50:07+00:00",
+      "id": "5dsbNngehvs",
+      "title": "Now available: ChatGPT for Real Estate",
+      "summary": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Docusign and BoldTrail BackOffice - Create marketing materials with Adobe and Canva Take busywork off your plate so you can spend more time with clients: https://chatgpt.com/plugins/plugins_6b0e1de3428c",
+      "published": "2026-12-08T23:25:27+00:00",
       "channel": "OpenAI",
       "mode": "keyword",
       "hits": [
-        "agent",
-        "agents"
+        "agent"
       ],
-      "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
-      "score": 2
+      "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
+      "score": 1
     },
     {
       "id": "nPeqb7so9L4",

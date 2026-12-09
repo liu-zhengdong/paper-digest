@@ -5,13 +5,13 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:16:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:58:07 +0000</lastBuildDate>
     <item>
       <title>Claude Has Outgrown Your Claude Code Setup (Fix This Now)</title>
       <link>https://www.youtube.com/watch?v=-K91f75tYjU</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=-K91f75tYjU</guid>
       <pubDate>Mon, 07 Dec 2026 23:43:04 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, claude code, claude, skill, harness&lt;/p&gt;&lt;p&gt;With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it&amp;#x27;s so important and how it works! ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Sonar&amp;#x27;s Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of code): https://www.sonarsource.com/products/sonarqube/cloud/signup-free/ ~~~~~~~~~~~~~~~~~~~~~~~~~~ - &lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, claude code, claude, skill, harness&lt;/p&gt;&lt;p&gt;With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it&amp;#x27;s so important and how it works! ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Sonar&amp;#x27;s Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of code): https://fandf.co/4AfmCkn ~~~~~~~~~~~~~~~~~~~~~~~~~~ - The full AI Software Factory bootcamp is &lt;/p&gt;</description>
     </item>
     <item>
       <title>How to Build a Coding Agent with LangSmith Managed Agents</title>
@@ -35,7 +35,7 @@
       <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, mcp, skill, coding agent&lt;/p&gt;&lt;p&gt;Learn Claude Code in only 30 Minutes with this Crash Course. Clone your own voice and power your voice agents with AssemblyAI&amp;#x27;s Text-to-Speech. New accounts get $50 in free credits, applied automatically: https://www.assemblyai.com/dashboard/signup?utm_source=youtube&amp;amp;utm_medium=influencer&amp;amp;utm_campaign=leonvanzyl&amp;amp;utm_content=tts_voice_agent This Claude Code tutorial for beginners is a full crash course: what Claude Code is (and how it differs from the Claude models), installing it in the terminal&lt;/p&gt;</description>
     </item>
     <item>
-      <title>You Need to Start Using Claude Code Like This</title>
+      <title>Turn Any Idea Into a Live App With Claude Code</title>
       <link>https://www.youtube.com/watch?v=LqgvLRF5O4k</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=LqgvLRF5O4k</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:14 +0000</pubDate>
@@ -54,20 +54,6 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=SkMIF2PeIGI</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:38 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agentic, claude code, claude, skill&lt;/p&gt;&lt;p&gt;🔥 Host Hermes Agent on Hostinger: https://hostinger.com/leonhermes - use code LEON for an extra 10% off Set up Hermes Agent, Nous Research&amp;#x27;s free, open-source AI agent, on a VPS so it runs 24/7. Connect your ChatGPT or Claude subscription, chat from Telegram, link Gmail and Google Calendar, teach it skills, schedule jobs, build a small team of bots, and run a second Hermes on your own PC with a free local model. 🚀 My exclusive AI engineering courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://sk&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Context Retrieval and Memory for Agents</title>
-      <link>https://www.youtube.com/watch?v=lpfenT47boI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=lpfenT47boI</guid>
-      <pubDate>Tue, 01 Dec 2026 17:01:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, subagent, langchain, harness&lt;/p&gt;&lt;p&gt;A model doesn&amp;#x27;t know private or recent information, and its context window can&amp;#x27;t hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain&amp;#x27;s open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file, so the agent keeps its context window for the work. Chapters: &lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Safety Net Behind the Conversation: LangSmith for Mental Health AI</title>
-      <link>https://www.youtube.com/watch?v=egFi8ZWG3Sc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=egFi8ZWG3Sc</guid>
-      <pubDate>Tue, 01 Dec 2026 14:33:31 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, agentic, langchain&lt;/p&gt;&lt;p&gt;Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don&amp;#x27;t agree on the right response. She walks through their system: experts define rubrics and test sets and give feedback in LangSmith annotation queues, prompt-level edge cases run as LangSmith experiments on datasets with custom evaluators t&lt;/p&gt;</description>
     </item>
     <item>
       <title>Can You Really Trust an LLM Judge? Agent Eval Questions, Answered</title>
@@ -105,11 +91,25 @@
       <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Ben Tannyhill, Product Manager for LangSmith Engine, introduces Engine Goals. You tell Engine the outcome you want from your agent, and Engine uses that goal to decide which traces to investigate and which improvements to recommend. In the demo, Ben works on an example go-to-market agent whose drafted sales emails need a lot of edits before reps send them. He asks Engine to make the emails better, and Engine turns that request into a metric it can track, the share of emails reps send without edi&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Adapting Web Applications for AI Agents</title>
+      <link>https://www.youtube.com/watch?v=P63uTynf5kA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=P63uTynf5kA</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;DeepLearningAI&lt;/b&gt; · score 4 · hits agent, agents, mcp, skill&lt;/p&gt;&lt;p&gt;Learn More: https://bit.ly/4jsDwqp AI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate. In our new short course, Adapting Web Applications for AI Agents, taught by Assaf Elovic and Liad Yosef, co-founders of Ora, you&amp;#x27;ll learn how to score a website&amp;#x27;s agent readiness, address the areas that cause problems, and rerun the evaluation to measure improvement. In this course, you&amp;#x27;ll: - See how to score a website&amp;#x27;s&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Best platform for production RAG across documents, tables, and images</title>
       <link>https://www.youtube.com/watch?v=JyM5PgNwF2o</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=JyM5PgNwF2o</guid>
       <pubDate>Fri, 04 Dec 2026 22:56:13 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 4 · hits agent, agentic&lt;/p&gt;&lt;p&gt;Best platform for production RAG across documents, tables, and images! #Ad #DellCollab @DellTechnologies The best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first. You start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstations running NVIDIA&amp;#x27;s AI software, backed by Dell Professional Services. You build and prove the whole&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Sierra used Codex to test 100+ pull requests</title>
+      <link>https://www.youtube.com/watch?v=xs5EmF0Wg_g</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=xs5EmF0Wg_g</guid>
+      <pubDate>Tue, 08 Dec 2026 18:38:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 3 · hits agent, agents, codex&lt;/p&gt;&lt;p&gt;Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel and how he had Codex test each one in a browser. Before rolling out 80 permissions across Sierra, he could see which scenarios Codex had checked. Read Sierra’s story: https://openai.com/business/customer-stories/sierra-inte&lt;/p&gt;</description>
     </item>
     <item>
       <title>How FurtherAI builds AI agents for insurance with GPT-6</title>
@@ -133,11 +133,11 @@
       <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 2 · hits claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing 💎 Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly usin&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Evolution of voice agents</title>
-      <link>https://www.youtube.com/watch?v=iuVLXY4x9ic</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=iuVLXY4x9ic</guid>
-      <pubDate>Fri, 04 Dec 2026 02:50:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 2 · hits agent, agents&lt;/p&gt;&lt;p&gt;In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/2-evolution-of-voice-agents&lt;/p&gt;</description>
+      <title>Now available: ChatGPT for Real Estate</title>
+      <link>https://www.youtube.com/watch?v=5dsbNngehvs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5dsbNngehvs</guid>
+      <pubDate>Tue, 08 Dec 2026 23:25:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits agent&lt;/p&gt;&lt;p&gt;Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Docusign and BoldTrail BackOffice - Create marketing materials with Adobe and Canva Take busywork off your plate so you can spend more time with clients: https://chatgpt.com/plugins/plugins_6b0e1de3428c&lt;/p&gt;</description>
     </item>
     <item>
       <title>Local AI Memory (build with me)</title>
