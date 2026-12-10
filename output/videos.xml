@@ -5,7 +5,28 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:58:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:50:24 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)</title>
+      <link>https://www.youtube.com/watch?v=pswPMk4qqr4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=pswPMk4qqr4</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, skill, coding agent&lt;/p&gt;&lt;p&gt;Anthropic plants fake keys to catch its own AI agents, and it&amp;#x27;s one of the easiest security wins you can add to your coding agent right now. Your guardrails are still worth having, but a good prompt injection or a really determined agent is going to find a way around them. A honeytoken stops your agent the moment it touches a fake key, no matter how it got there! I&amp;#x27;ll also show you the hook and how you can set this up yourself in just a few minutes. ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Arcade lets your &lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What If Adding a Teammate Was As Easy As Writing a Job Description?</title>
+      <link>https://www.youtube.com/watch?v=-wBg-FJt6VM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-wBg-FJt6VM</guid>
+      <pubDate>Wed, 09 Dec 2026 21:04:03 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, langchain, harness&lt;/p&gt;&lt;p&gt;The Crew is a set of four agents that live in a team&amp;#x27;s Slack, built with LangSmith Managed Agents. Scout, the marketing agent, posts a weekly competitor roundup, and Pip, the product agent, tidies the backlog and suggests priorities for the sprint. Both run on a weekly schedule and also answer when someone calls them. On Friday, Lunchbox runs a quick lunch poll and already remembers that Sean is vegetarian and that the team vetoed the burrito place last week. The second half opens Scout&amp;#x27;s folder&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LangSmith Managed Agents: Build and Deploy Persistent Agents</title>
+      <link>https://www.youtube.com/watch?v=-sltx43yKww</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-sltx43yKww</guid>
+      <pubDate>Wed, 09 Dec 2026 17:54:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, langchain, harness&lt;/p&gt;&lt;p&gt;LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents without spending months on the harness and runtime infrastructure. In this demo, a product manager describes a customer discovery agent in plain language and LangSmith Studio drafts and deploys it. A correction goes into the agent&amp;#x27;s memory for every future run, and the agent then moves into code to add a self-scheduling tool and a nightly dreaming job before it&amp;#x27;s redeployed with one command. Managed&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Claude Has Outgrown Your Claude Code Setup (Fix This Now)</title>
       <link>https://www.youtube.com/watch?v=-K91f75tYjU</link>
@@ -42,18 +63,11 @@
       <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, codex, workflow, skill, cursor, opencode&lt;/p&gt;&lt;p&gt;See what Claude Code is doing while it works, and catch unfinished work before Claude says it&amp;#x27;s done. It&amp;#x27;s free and open source: https://codenotary.com/agentmon-live In this Claude Code tutorial, you&amp;#x27;ll build and ship a real web app, a Secret Santa app with a database and Google sign-in, using the workflow experienced AI engineers use: Git, GitHub issues and pull requests, feature branches, automated tests as CI checks, and every change deployed to Vercel. The same setup works with Codex, Cursor&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Your AI Prompts Should Feel a Little Delusional (Apparently)</title>
-      <link>https://www.youtube.com/watch?v=KNaiEGPfzhc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=KNaiEGPfzhc</guid>
-      <pubDate>Thu, 03 Dec 2026 01:00:10 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Get started with Eney: https://bit.ly/Eney_ColeMedin2 Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ &amp;quot;Your prompts should feel a little delusional.&amp;quot; That&amp;#x27;s what a lot of people are saying about coding agents right now, and it&amp;#x27;s half right, which is kind of crazy on its own! Asking an agent to make something 100x faster or delete half your codebase&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Most People Use Hermes Agent Wrong (Full Setup Guide)</title>
-      <link>https://www.youtube.com/watch?v=SkMIF2PeIGI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=SkMIF2PeIGI</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:38 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agentic, claude code, claude, skill&lt;/p&gt;&lt;p&gt;🔥 Host Hermes Agent on Hostinger: https://hostinger.com/leonhermes - use code LEON for an extra 10% off Set up Hermes Agent, Nous Research&amp;#x27;s free, open-source AI agent, on a VPS so it runs 24/7. Connect your ChatGPT or Claude subscription, chat from Telegram, link Gmail and Google Calendar, teach it skills, schedule jobs, build a small team of bots, and run a second Hermes on your own PC with a free local model. 🚀 My exclusive AI engineering courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://sk&lt;/p&gt;</description>
+      <title>Ollama + Qwen 4 Is a Really Good AI You Can Run for Free</title>
+      <link>https://www.youtube.com/watch?v=7zcfc0TbCj8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=7zcfc0TbCj8</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:29 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 5 · hits agent, agentic, coding agent&lt;/p&gt;&lt;p&gt;Learn how to run Qwen 4 locally with Ollama, for free and fully private. This Ollama tutorial for beginners covers the hardware you need, setup, and speed tips like the context length, a custom Modelfile and reasoning effort. Then Qwen 4 does real work: a lease review, invoice photos, customer reviews and an Invoice Checker app built with Smol Coder. 🚀 My exclusive AI engineering courses, live Q&amp;amp;As, workshops &amp;amp; deep dives: https://skool.com/agentic-labs 🎁 Free RAMP course + all the resources fro&lt;/p&gt;</description>
     </item>
     <item>
       <title>Can You Really Trust an LLM Judge? Agent Eval Questions, Answered</title>
@@ -91,6 +105,13 @@
       <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Ben Tannyhill, Product Manager for LangSmith Engine, introduces Engine Goals. You tell Engine the outcome you want from your agent, and Engine uses that goal to decide which traces to investigate and which improvements to recommend. In the demo, Ben works on an example go-to-market agent whose drafted sales emails need a lot of edits before reps send them. He asks Engine to make the emails better, and Engine turns that request into a metric it can track, the share of emails reps send without edi&lt;/p&gt;</description>
     </item>
     <item>
+      <title>How coding agents like Codex are expanding Netlify’s audience</title>
+      <link>https://www.youtube.com/watch?v=q3b7xJ_6svY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=q3b7xJ_6svY</guid>
+      <pubDate>Wed, 09 Dec 2026 18:10:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 4 · hits agent, agents, codex, coding agent&lt;/p&gt;&lt;p&gt;Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential audience from 17 million professional developers to billions of people.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Adapting Web Applications for AI Agents</title>
       <link>https://www.youtube.com/watch?v=P63uTynf5kA</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=P63uTynf5kA</guid>
@@ -103,6 +124,13 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=JyM5PgNwF2o</guid>
       <pubDate>Fri, 04 Dec 2026 22:56:13 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 4 · hits agent, agentic&lt;/p&gt;&lt;p&gt;Best platform for production RAG across documents, tables, and images! #Ad #DellCollab @DellTechnologies The best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first. You start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstations running NVIDIA&amp;#x27;s AI software, backed by Dell Professional Services. You build and prove the whole&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The World&#x27;s Shortest Course on Surviving the AI Economy</title>
+      <link>https://www.youtube.com/watch?v=-CpzxgwgSQg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-CpzxgwgSQg</guid>
+      <pubDate>Wed, 09 Dec 2026 21:49:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 3 · hits claude, workflow, skill&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/worlds-shortest-course 💎 Get all course resources 100% free: https://go.nicksaraev.com/worlds-shortest-course-maker-zero ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses,&lt;/p&gt;</description>
     </item>
     <item>
       <title>How Sierra used Codex to test 100+ pull requests</title>
@@ -133,6 +161,13 @@
       <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 2 · hits claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing 💎 Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly usin&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Build decision workflows with Decisions API</title>
+      <link>https://www.youtube.com/watch?v=8Goad9DKtM0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=8Goad9DKtM0</guid>
+      <pubDate>Wed, 09 Dec 2026 21:33:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits workflow&lt;/p&gt;&lt;p&gt;OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: https://developers.openai.com/api/docs/guides/decisions&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Now available: ChatGPT for Real Estate</title>
       <link>https://www.youtube.com/watch?v=5dsbNngehvs</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=5dsbNngehvs</guid>
@@ -145,13 +180,6 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=nPeqb7so9L4</guid>
       <pubDate>Sat, 05 Dec 2026 11:15:12 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Tina Huang&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;Start building with Codex 👉 https://chatgpt.com/download/ In this video I show you how to build a local AI memory system using a raspberry pi. 📚 Free video companion resource (contains the runbook) 👉 https://resource.lonelyoctopus.com/signup/Raspberry-Pi-Local-AI-Memory/?utm_source=youtube&amp;amp;utm_medium=video&amp;amp;utm_campaign=raspberry_pi&amp;amp;utm_content=raspberry_pi 💜 Get Lifebot: Your Private Personal AI Companion 👉 https://www.lonelyoctopus.com/lifebot-lo?utm_source=youtube&amp;amp;utm_medium=video&amp;amp;utm_campaign&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Customizing GPT-Live</title>
-      <link>https://www.youtube.com/watch?v=zi6kClQG76w</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=zi6kClQG76w</guid>
-      <pubDate>Fri, 04 Dec 2026 02:50:36 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits agent&lt;/p&gt;&lt;p&gt;In this lesson, we’ll customize a GPT-Live voice agent. We’ll explore built-in and custom voices, set up how the conversation begins, and learn how to prompt GPT-Live effectively. 00:00 Choosing a voice 00:22 Custom voices 01:09 Opening the call 01:49 Prompting GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/4-customizing-gpt-live&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

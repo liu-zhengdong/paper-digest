@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-09T11:58:07.917075+00:00",
-  "count": 21,
+  "generated_at": "2026-12-10T14:50:24.637612+00:00",
+  "count": 25,
   "videos": [
+    {
+      "id": "pswPMk4qqr4",
+      "title": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
+      "summary": "Anthropic plants fake keys to catch its own AI agents, and it's one of the easiest security wins you can add to your coding agent right now. Your guardrails are still worth having, but a good prompt injection or a really determined agent is going to find a way around them. A honeytoken stops your agent the moment it touches a fake key, no matter how it got there! I'll also show you the hook and how you can set this up yourself in just a few minutes. ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Arcade lets your ",
+      "published": "2026-12-10T01:00:06+00:00",
+      "channel": "Cole Medin",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "skill",
+        "coding agent"
+      ],
+      "url": "https://www.youtube.com/watch?v=pswPMk4qqr4",
+      "score": 6
+    },
+    {
+      "id": "-wBg-FJt6VM",
+      "title": "What If Adding a Teammate Was As Easy As Writing a Job Description?",
+      "summary": "The Crew is a set of four agents that live in a team's Slack, built with LangSmith Managed Agents. Scout, the marketing agent, posts a weekly competitor roundup, and Pip, the product agent, tidies the backlog and suggests priorities for the sprint. Both run on a weekly schedule and also answer when someone calls them. On Friday, Lunchbox runs a quick lunch poll and already remembers that Sean is vegetarian and that the team vetoed the burrito place last week. The second half opens Scout's folder",
+      "published": "2026-12-09T21:04:03+00:00",
+      "channel": "LangChain",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "langchain",
+        "harness"
+      ],
+      "url": "https://www.youtube.com/watch?v=-wBg-FJt6VM",
+      "score": 6
+    },
+    {
+      "id": "-sltx43yKww",
+      "title": "LangSmith Managed Agents: Build and Deploy Persistent Agents",
+      "summary": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents without spending months on the harness and runtime infrastructure. In this demo, a product manager describes a customer discovery agent in plain language and LangSmith Studio drafts and deploys it. A correction goes into the agent's memory for every future run, and the agent then moves into code to add a self-scheduling tool and a nightly dreaming job before it's redeployed with one command. Managed",
+      "published": "2026-12-09T17:54:56+00:00",
+      "channel": "LangChain",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "langchain",
+        "harness"
+      ],
+      "url": "https://www.youtube.com/watch?v=-sltx43yKww",
+      "score": 6
+    },
     {
       "id": "-K91f75tYjU",
       "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
@@ -98,38 +146,19 @@
       "score": 6
     },
     {
-      "id": "KNaiEGPfzhc",
-      "title": "Your AI Prompts Should Feel a Little Delusional (Apparently)",
-      "summary": "Get started with Eney: https://bit.ly/Eney_ColeMedin2 Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ \"Your prompts should feel a little delusional.\" That's what a lot of people are saying about coding agents right now, and it's half right, which is kind of crazy on its own! Asking an agent to make something 100x faster or delete half your codebase",
-      "published": "2026-12-03T01:00:10+00:00",
-      "channel": "Cole Medin",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "skill",
-        "harness",
-        "coding agent"
-      ],
-      "url": "https://www.youtube.com/watch?v=KNaiEGPfzhc",
-      "score": 6
-    },
-    {
-      "id": "SkMIF2PeIGI",
-      "title": "Most People Use Hermes Agent Wrong (Full Setup Guide)",
-      "summary": "🔥 Host Hermes Agent on Hostinger: https://hostinger.com/leonhermes - use code LEON for an extra 10% off Set up Hermes Agent, Nous Research's free, open-source AI agent, on a VPS so it runs 24/7. Connect your ChatGPT or Claude subscription, chat from Telegram, link Gmail and Google Calendar, teach it skills, schedule jobs, build a small team of bots, and run a second Hermes on your own PC with a free local model. 🚀 My exclusive AI engineering courses, live Q&As, workshops & deep dives: https://sk",
-      "published": "2026-12-02T12:00:38+00:00",
+      "id": "7zcfc0TbCj8",
+      "title": "Ollama + Qwen 4 Is a Really Good AI You Can Run for Free",
+      "summary": "Learn how to run Qwen 4 locally with Ollama, for free and fully private. This Ollama tutorial for beginners covers the hardware you need, setup, and speed tips like the context length, a custom Modelfile and reasoning effort. Then Qwen 4 does real work: a lease review, invoice photos, customer reviews and an Invoice Checker app built with Smol Coder. 🚀 My exclusive AI engineering courses, live Q&As, workshops & deep dives: https://skool.com/agentic-labs 🎁 Free RAMP course + all the resources fro",
+      "published": "2026-12-10T12:00:29+00:00",
       "channel": "Leon van Zyl",
       "mode": "all",
       "hits": [
         "agent",
         "agentic",
-        "claude code",
-        "claude",
-        "skill"
+        "coding agent"
       ],
-      "url": "https://www.youtube.com/watch?v=SkMIF2PeIGI",
-      "score": 6
+      "url": "https://www.youtube.com/watch?v=7zcfc0TbCj8",
+      "score": 5
     },
     {
       "id": "ft1asCiFVGM",
@@ -207,6 +236,22 @@
       "score": 5
     },
     {
+      "id": "q3b7xJ_6svY",
+      "title": "How coding agents like Codex are expanding Netlify’s audience",
+      "summary": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential audience from 17 million professional developers to billions of people.",
+      "published": "2026-12-09T18:10:59+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "agent",
+        "agents",
+        "codex",
+        "coding agent"
+      ],
+      "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
+      "score": 4
+    },
+    {
       "id": "P63uTynf5kA",
       "title": "Adapting Web Applications for AI Agents",
       "summary": "Learn More: https://bit.ly/4jsDwqp AI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate. In our new short course, Adapting Web Applications for AI Agents, taught by Assaf Elovic and Liad Yosef, co-founders of Ora, you'll learn how to score a website's agent readiness, address the areas that cause problems, and rerun the evaluation to measure improvement. In this course, you'll: - See how to score a website's",
@@ -235,6 +280,21 @@
       ],
       "url": "https://www.youtube.com/watch?v=JyM5PgNwF2o",
       "score": 4
+    },
+    {
+      "id": "-CpzxgwgSQg",
+      "title": "The World's Shortest Course on Surviving the AI Economy",
+      "summary": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/worlds-shortest-course 💎 Get all course resources 100% free: https://go.nicksaraev.com/worlds-shortest-course-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses,",
+      "published": "2026-12-09T21:49:12+00:00",
+      "channel": "Nick Saraev",
+      "mode": "keyword",
+      "hits": [
+        "claude",
+        "workflow",
+        "skill"
+      ],
+      "url": "https://www.youtube.com/watch?v=-CpzxgwgSQg",
+      "score": 3
     },
     {
       "id": "xs5EmF0Wg_g",
@@ -296,6 +356,19 @@
       "score": 2
     },
     {
+      "id": "8Goad9DKtM0",
+      "title": "Build decision workflows with Decisions API",
+      "summary": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: https://developers.openai.com/api/docs/guides/decisions",
+      "published": "2026-12-09T21:33:10+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "workflow"
+      ],
+      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "score": 1
+    },
+    {
       "id": "5dsbNngehvs",
       "title": "Now available: ChatGPT for Real Estate",
       "summary": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Docusign and BoldTrail BackOffice - Create marketing materials with Adobe and Canva Take busywork off your plate so you can spend more time with clients: https://chatgpt.com/plugins/plugins_6b0e1de3428c",
@@ -319,19 +392,6 @@
         "codex"
       ],
       "url": "https://www.youtube.com/watch?v=nPeqb7so9L4",
-      "score": 1
-    },
-    {
-      "id": "zi6kClQG76w",
-      "title": "Customizing GPT-Live",
-      "summary": "In this lesson, we’ll customize a GPT-Live voice agent. We’ll explore built-in and custom voices, set up how the conversation begins, and learn how to prompt GPT-Live effectively. 00:00 Choosing a voice 00:22 Custom voices 01:09 Opening the call 01:49 Prompting GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/4-customizing-gpt-live",
-      "published": "2026-12-04T02:50:36+00:00",
-      "channel": "OpenAI",
-      "mode": "keyword",
-      "hits": [
-        "agent"
-      ],
-      "url": "https://www.youtube.com/watch?v=zi6kClQG76w",
       "score": 1
     }
   ]
