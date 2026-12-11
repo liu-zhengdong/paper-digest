@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:50:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:46:23 +0000</lastBuildDate>
     <item>
       <title>Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)</title>
       <link>https://www.youtube.com/watch?v=pswPMk4qqr4</link>
@@ -56,13 +56,6 @@
       <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, mcp, skill, coding agent&lt;/p&gt;&lt;p&gt;Learn Claude Code in only 30 Minutes with this Crash Course. Clone your own voice and power your voice agents with AssemblyAI&amp;#x27;s Text-to-Speech. New accounts get $50 in free credits, applied automatically: https://www.assemblyai.com/dashboard/signup?utm_source=youtube&amp;amp;utm_medium=influencer&amp;amp;utm_campaign=leonvanzyl&amp;amp;utm_content=tts_voice_agent This Claude Code tutorial for beginners is a full crash course: what Claude Code is (and how it differs from the Claude models), installing it in the terminal&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Turn Any Idea Into a Live App With Claude Code</title>
-      <link>https://www.youtube.com/watch?v=LqgvLRF5O4k</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=LqgvLRF5O4k</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:14 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, codex, workflow, skill, cursor, opencode&lt;/p&gt;&lt;p&gt;See what Claude Code is doing while it works, and catch unfinished work before Claude says it&amp;#x27;s done. It&amp;#x27;s free and open source: https://codenotary.com/agentmon-live In this Claude Code tutorial, you&amp;#x27;ll build and ship a real web app, a Secret Santa app with a database and Google sign-in, using the workflow experienced AI engineers use: Git, GitHub issues and pull requests, feature branches, automated tests as CI checks, and every change deployed to Vercel. The same setup works with Codex, Cursor&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Ollama + Qwen 4 Is a Really Good AI You Can Run for Free</title>
       <link>https://www.youtube.com/watch?v=7zcfc0TbCj8</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=7zcfc0TbCj8</guid>
@@ -89,20 +82,6 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=Vh-PYa86ZBA</guid>
       <pubDate>Sat, 05 Dec 2026 16:52:03 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Dave Ebbelaar&lt;/b&gt; · score 5 · hits agent, agents, coding agent&lt;/p&gt;&lt;p&gt;Build your freelance career with me: https://go.datalumina.com/txFFXr4 🎙️ Get one free month of Glaido Pro: https://get.glaido.com/dave ⏱️ Timestamps 00:00 Intro 00:55 Am I allowed to freelance next to my job? 03:05 Stay in the dark 05:35 Two types of freelance work 07:11 How to stay hidden 10:17 Your LinkedIn profile 12:26 LinkedIn is a search engine 16:34 Get on a call 18:40 Go local, focus on volume 21:15 Register a business 22:04 Delivering with AI 23:31 Your plan B 📌 Description You can fre&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LangChain Academy New Course: Improving Agents with Evals</title>
-      <link>https://www.youtube.com/watch?v=vajWLt7JWyc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=vajWLt7JWyc</guid>
-      <pubDate>Thu, 03 Dec 2026 22:30:10 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith. You&amp;#x27;ll start with the parts every eval is built from, then write code-based evaluators fo&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Engine Goals: Improve Agents Based on Your Priorities</title>
-      <link>https://www.youtube.com/watch?v=jQdwBmKmsqo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=jQdwBmKmsqo</guid>
-      <pubDate>Thu, 03 Dec 2026 18:21:11 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;Ben Tannyhill, Product Manager for LangSmith Engine, introduces Engine Goals. You tell Engine the outcome you want from your agent, and Engine uses that goal to decide which traces to investigate and which improvements to recommend. In the demo, Ben works on an example go-to-market agent whose drafted sales emails need a lot of edits before reps send them. He asks Engine to make the emails better, and Engine turns that request into a metric it can track, the share of emails reps send without edi&lt;/p&gt;</description>
     </item>
     <item>
       <title>How coding agents like Codex are expanding Netlify’s audience</title>

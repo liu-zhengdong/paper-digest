@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:50:24.637612+00:00",
-  "count": 25,
+  "generated_at": "2026-12-11T15:46:23.713552+00:00",
+  "count": 22,
   "videos": [
     {
       "id": "pswPMk4qqr4",
@@ -124,28 +124,6 @@
       "score": 6
     },
     {
-      "id": "LqgvLRF5O4k",
-      "title": "Turn Any Idea Into a Live App With Claude Code",
-      "summary": "See what Claude Code is doing while it works, and catch unfinished work before Claude says it's done. It's free and open source: https://codenotary.com/agentmon-live In this Claude Code tutorial, you'll build and ship a real web app, a Secret Santa app with a database and Google sign-in, using the workflow experienced AI engineers use: Git, GitHub issues and pull requests, feature branches, automated tests as CI checks, and every change deployed to Vercel. The same setup works with Codex, Cursor",
-      "published": "2026-12-04T12:00:14+00:00",
-      "channel": "Leon van Zyl",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "agentic",
-        "claude code",
-        "claude",
-        "codex",
-        "workflow",
-        "skill",
-        "cursor",
-        "opencode"
-      ],
-      "url": "https://www.youtube.com/watch?v=LqgvLRF5O4k",
-      "score": 6
-    },
-    {
       "id": "7zcfc0TbCj8",
       "title": "Ollama + Qwen 4 Is a Really Good AI You Can Run for Free",
       "summary": "Learn how to run Qwen 4 locally with Ollama, for free and fully private. This Ollama tutorial for beginners covers the hardware you need, setup, and speed tips like the context length, a custom Modelfile and reasoning effort. Then Qwen 4 does real work: a lease review, invoice photos, customer reviews and an Invoice Checker app built with Smol Coder. 🚀 My exclusive AI engineering courses, live Q&As, workshops & deep dives: https://skool.com/agentic-labs 🎁 Free RAMP course + all the resources fro",
@@ -203,36 +181,6 @@
         "coding agent"
       ],
       "url": "https://www.youtube.com/watch?v=Vh-PYa86ZBA",
-      "score": 5
-    },
-    {
-      "id": "vajWLt7JWyc",
-      "title": "LangChain Academy New Course: Improving Agents with Evals",
-      "summary": "Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith. You'll start with the parts every eval is built from, then write code-based evaluators fo",
-      "published": "2026-12-03T22:30:10+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=vajWLt7JWyc",
-      "score": 5
-    },
-    {
-      "id": "jQdwBmKmsqo",
-      "title": "Engine Goals: Improve Agents Based on Your Priorities",
-      "summary": "Ben Tannyhill, Product Manager for LangSmith Engine, introduces Engine Goals. You tell Engine the outcome you want from your agent, and Engine uses that goal to decide which traces to investigate and which improvements to recommend. In the demo, Ben works on an example go-to-market agent whose drafted sales emails need a lot of edits before reps send them. He asks Engine to make the emails better, and Engine turns that request into a metric it can track, the share of emails reps send without edi",
-      "published": "2026-12-03T18:21:11+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=jQdwBmKmsqo",
       "score": 5
     },
     {
