@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:46:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:04:08 +0000</lastBuildDate>
     <item>
       <title>Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)</title>
       <link>https://www.youtube.com/watch?v=pswPMk4qqr4</link>
@@ -56,6 +56,13 @@
       <description>&lt;p&gt;&lt;b&gt;Leon van Zyl&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, mcp, skill, coding agent&lt;/p&gt;&lt;p&gt;Learn Claude Code in only 30 Minutes with this Crash Course. Clone your own voice and power your voice agents with AssemblyAI&amp;#x27;s Text-to-Speech. New accounts get $50 in free credits, applied automatically: https://www.assemblyai.com/dashboard/signup?utm_source=youtube&amp;amp;utm_medium=influencer&amp;amp;utm_campaign=leonvanzyl&amp;amp;utm_content=tts_voice_agent This Claude Code tutorial for beginners is a full crash course: what Claude Code is (and how it differs from the Claude models), installing it in the terminal&lt;/p&gt;</description>
     </item>
     <item>
+      <title>My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)</title>
+      <link>https://www.youtube.com/watch?v=TNUPV_hMCo0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=TNUPV_hMCo0</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 5 · hits claude code, claude, skill&lt;/p&gt;&lt;p&gt;Get started with Claude Code on the Max plan: https://clau.de/ColeMedin I built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I&amp;#x27;ve shared a lot of ideas for building one, but I&amp;#x27;ve never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new piece built live that keeps running even when my computer is off! This video is sponsored by Anthropic! &lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Ollama + Qwen 4 Is a Really Good AI You Can Run for Free</title>
       <link>https://www.youtube.com/watch?v=7zcfc0TbCj8</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=7zcfc0TbCj8</guid>
@@ -84,6 +91,13 @@
       <description>&lt;p&gt;&lt;b&gt;Dave Ebbelaar&lt;/b&gt; · score 5 · hits agent, agents, coding agent&lt;/p&gt;&lt;p&gt;Build your freelance career with me: https://go.datalumina.com/txFFXr4 🎙️ Get one free month of Glaido Pro: https://get.glaido.com/dave ⏱️ Timestamps 00:00 Intro 00:55 Am I allowed to freelance next to my job? 03:05 Stay in the dark 05:35 Two types of freelance work 07:11 How to stay hidden 10:17 Your LinkedIn profile 12:26 LinkedIn is a search engine 16:34 Get on a call 18:40 Go local, focus on volume 21:15 Register a business 22:04 Delivering with AI 23:31 Your plan B 📌 Description You can fre&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI News: 5 Things That Blew My Mind This Week</title>
+      <link>https://www.youtube.com/watch?v=4jnAd8OTUCg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4jnAd8OTUCg</guid>
+      <pubDate>Fri, 11 Dec 2026 20:15:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Matt Wolfe&lt;/b&gt; · score 4 · hits agent, agents, claude, skill&lt;/p&gt;&lt;p&gt;Hire your own team of agents with Hyperagent for free here: https://hyperagent.com/login?utm_source=youtube&amp;amp;utm_medium=influencer&amp;amp;utm_campaign=MATT Google&amp;#x27;s NanoBanana 3 and Midjourney V9 are here, and I&amp;#x27;m putting both new AI image generators to the test! In this week&amp;#x27;s AI news, I compare Google&amp;#x27;s latest image editing features with Midjourney&amp;#x27;s new model, test Canva&amp;#x27;s free Cora AI agent, and experience Rivian&amp;#x27;s self-driving technology firsthand in Palo Alto. We also look at Rivian&amp;#x27;s upcoming rob&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>How coding agents like Codex are expanding Netlify’s audience</title>
       <link>https://www.youtube.com/watch?v=q3b7xJ_6svY</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=q3b7xJ_6svY</guid>
@@ -98,11 +112,18 @@
       <description>&lt;p&gt;&lt;b&gt;DeepLearningAI&lt;/b&gt; · score 4 · hits agent, agents, mcp, skill&lt;/p&gt;&lt;p&gt;Learn More: https://bit.ly/4jsDwqp AI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate. In our new short course, Adapting Web Applications for AI Agents, taught by Assaf Elovic and Liad Yosef, co-founders of Ora, you&amp;#x27;ll learn how to score a website&amp;#x27;s agent readiness, address the areas that cause problems, and rerun the evaluation to measure improvement. In this course, you&amp;#x27;ll: - See how to score a website&amp;#x27;s&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Best platform for production RAG across documents, tables, and images</title>
-      <link>https://www.youtube.com/watch?v=JyM5PgNwF2o</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=JyM5PgNwF2o</guid>
-      <pubDate>Fri, 04 Dec 2026 22:56:13 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 4 · hits agent, agentic&lt;/p&gt;&lt;p&gt;Best platform for production RAG across documents, tables, and images! #Ad #DellCollab @DellTechnologies The best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first. You start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstations running NVIDIA&amp;#x27;s AI software, backed by Dell Professional Services. You build and prove the whole&lt;/p&gt;</description>
+      <title>Audio and Video Understanding in GPT-6.3 Astra</title>
+      <link>https://www.youtube.com/watch?v=DGDYHz6j2-8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=DGDYHz6j2-8</guid>
+      <pubDate>Fri, 11 Dec 2026 21:07:55 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 3 · hits agent, agents, codex&lt;/p&gt;&lt;p&gt;What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT‑6.3 Astra Might be The Most Powerful Model Ever Released</title>
+      <link>https://www.youtube.com/watch?v=DmQOx8Hm9FA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=DmQOx8Hm9FA</guid>
+      <pubDate>Fri, 11 Dec 2026 20:16:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 3 · hits claude, codex, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://skool.com/makerschool/about 💎 Get all course resources 100% free: https://skool.com/maker-zero/about ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models like Claud&lt;/p&gt;</description>
     </item>
     <item>
       <title>The World&#x27;s Shortest Course on Surviving the AI Economy</title>
@@ -126,11 +147,11 @@
       <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 3 · hits agent, agents, workflow&lt;/p&gt;&lt;p&gt;FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They found smart professionals spending their time on human copy-paste. In this Startup Spotlight, hear wh&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AI News: Did AI Just Break The Entire Internet?</title>
-      <link>https://www.youtube.com/watch?v=vWbrjkqwXkQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=vWbrjkqwXkQ</guid>
-      <pubDate>Fri, 04 Dec 2026 20:20:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Matt Wolfe&lt;/b&gt; · score 3 · hits agent, claude, cursor&lt;/p&gt;&lt;p&gt;Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1 Did AI just put internet security at risk? The NSA issues an urgent encryption warning, Bitcoin plunges, and major tech companies rush to respond. Plus, Jensen Huang returns as NVIDIA CEO and faces a Senate hearing, I test Google&amp;#x27;s new Gemini 4 Live voice model, and try out Google&amp;#x27;s Pillowfort AI game maker. We&amp;#x27;ve also got new AI models from Amazon, Z.ai, and MiniMax, along with a rapid-fire ro&lt;/p&gt;</description>
+      <title>9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)</title>
+      <link>https://www.youtube.com/watch?v=8ng0vpfJ1YU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=8ng0vpfJ1YU</guid>
+      <pubDate>Fri, 11 Dec 2026 17:55:42 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 2 · hits claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/people-using-nano 💎 Get all course resources 100% free: https://go.nicksaraev.com/people-using-nano-maker-zero ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly us&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI Video Editing 1 Hour Course (+ how to make money with it)</title>
@@ -138,6 +159,13 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=5C_l4yBFeq8</guid>
       <pubDate>Sat, 05 Dec 2026 15:12:40 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 2 · hits claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing 💎 Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly usin&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra made this entire video</title>
+      <link>https://www.youtube.com/watch?v=i-dwTuumiPA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=i-dwTuumiPA</guid>
+      <pubDate>Fri, 11 Dec 2026 19:26:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an animation or building a site where people will see it. GPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you’re on Plus, Pro, or Business, you get 3× the usage you had with GPT-6.2 Astra on the same plan. We can&lt;/p&gt;</description>
     </item>
     <item>
       <title>Build decision workflows with Decisions API</title>
@@ -152,13 +180,6 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=5dsbNngehvs</guid>
       <pubDate>Tue, 08 Dec 2026 23:25:27 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits agent&lt;/p&gt;&lt;p&gt;Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Docusign and BoldTrail BackOffice - Create marketing materials with Adobe and Canva Take busywork off your plate so you can spend more time with clients: https://chatgpt.com/plugins/plugins_6b0e1de3428c&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Local AI Memory (build with me)</title>
-      <link>https://www.youtube.com/watch?v=nPeqb7so9L4</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=nPeqb7so9L4</guid>
-      <pubDate>Sat, 05 Dec 2026 11:15:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Tina Huang&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;Start building with Codex 👉 https://chatgpt.com/download/ In this video I show you how to build a local AI memory system using a raspberry pi. 📚 Free video companion resource (contains the runbook) 👉 https://resource.lonelyoctopus.com/signup/Raspberry-Pi-Local-AI-Memory/?utm_source=youtube&amp;amp;utm_medium=video&amp;amp;utm_campaign=raspberry_pi&amp;amp;utm_content=raspberry_pi 💜 Get Lifebot: Your Private Personal AI Companion 👉 https://www.lonelyoctopus.com/lifebot-lo?utm_source=youtube&amp;amp;utm_medium=video&amp;amp;utm_campaign&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
