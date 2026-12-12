@@ -1,281 +1,164 @@
 # 每日 AI 论文
 
-生成时间：2026-12-11 15:06 UTC  ·  共 120 篇（已按 arXiv ID 去重）
+生成时间：2026-12-12 14:48 UTC  ·  共 120 篇（已按 arXiv ID 去重）
 
 来源：Hugging Face Daily Papers + arXiv（cs.AI / cs.LG / cs.CL / cs.CV）。
 排序：HF 上榜、点赞、多源命中、兴趣词。兴趣词可在 `config.json` 改。
 
-## 1. Coding2Anything
+## 1. Code as Pixels: Language Model Programs for Better Image Diffusion
 
-- 分数：36.0  ·  HF 赞：190  ·  来源：huggingface
-- 兴趣命中：agent, benchmark, coding, spec
-- 作者：Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong, Runming He, Haoyuan Liang, Xi Chen, Dave Christian Thio, Yunpu Xu, Guowen Li, Qiuyan Sun, Zhen Huang, Yizhi Gao, Yukang Huo, Fanyu Lin, Xinyu Liu, Bohan Zeng, Zhou Liu, Hongcheng Gao, Shipeng Luo, Guanting Dong, Gangtao Xin, Chong Chen, Zhenyu Liu, Wentao Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.11844) · [PDF](https://arxiv.org/pdf/2612.11844) · [HF](https://huggingface.co/papers/2612.11844)
-
-Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in…
-
-## 2. CausalViT: A Native Causal Vision Encoder at Million-Token Scale
-
-- 分数：36.0  ·  HF 赞：159  ·  来源：huggingface
-- 兴趣命中：agent, memory, reasoning, benchmark, coding, retrieval
-- 作者：Muxi Diao, Lele Yang, Jiankang Chen, Bin Wen, Jiapeng Chen, Yulong Chen, Haonan Fan, Kaiyu Jiang, Yingxin Li, Changyi Liu, Xinwei Long, Na Nie, Yijie Nie, Jianxiong Wang, Qingliu Wu, Yu Xia, Qi Zhang, Tianke Zhang, Xuanyu Zheng, Lingzhi Zhou, Tingting Gao, Chengru Song
-- 链接：[arXiv](https://arxiv.org/abs/2612.11463) · [PDF](https://arxiv.org/pdf/2612.11463) · [HF](https://huggingface.co/papers/2612.11463)
-
-We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while…
-
-## 3. 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications
-
-- 分数：36.0  ·  HF 赞：91  ·  来源：huggingface
-- 兴趣命中：agent, reinforcement learning, evaluation, benchmark, coding
-- 作者：Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool
-- 链接：[arXiv](https://arxiv.org/abs/2612.17181) · [PDF](https://arxiv.org/pdf/2612.17181) · [HF](https://huggingface.co/papers/2612.17181)
-
-Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared…
-
-## 4. Understanding and Harnessing Latent Knowledge in Large Foundation Models
-
-- 分数：36.0  ·  HF 赞：80  ·  来源：huggingface + arxiv
-- 兴趣命中：agent, spec
-- 作者：Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui, Yixin Xiang, Yue Feng, Shuyi Miao, Jian Yu, Xiaohao Liu, Jinhe Bi, Pengyang Shao, Yanpeng Sun, Xiaobo Xia, Tat-Seng Chua
-- 链接：[arXiv](https://arxiv.org/abs/2612.17246) · [PDF](https://arxiv.org/pdf/2612.17246) · [HF](https://huggingface.co/papers/2612.17246)
-
-Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its…
-
-## 5. WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales
-
-- 分数：36.0  ·  HF 赞：59  ·  来源：huggingface
-- 兴趣命中：evaluation, benchmark, coding, retrieval
-- 作者：Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu
-- 链接：[arXiv](https://arxiv.org/abs/2612.15097) · [PDF](https://arxiv.org/pdf/2612.15097) · [HF](https://huggingface.co/papers/2612.15097)
-
-In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained…
-
-## 6. OpticsLab: Can LLM Agents Run Laboratory Experiments?
-
-- 分数：36.0  ·  HF 赞：47  ·  来源：huggingface
-- 兴趣命中：agent, reasoning, evaluation, benchmark, language model, large language, spec
-- 作者：Hongjin Qian, Jingsong Gao, Lei Xiong, Yuyang Hu, Guanting Dong, Yutao Zhu, Zhicheng Dou, Zheng Liu
-- 链接：[arXiv](https://arxiv.org/abs/2612.13082) · [PDF](https://arxiv.org/pdf/2612.13082) · [HF](https://huggingface.co/papers/2612.13082)
-
-Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported…
-
-## 7. PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
-
-- 分数：36.0  ·  HF 赞：46  ·  来源：huggingface
-- 兴趣命中：agent, memory, reasoning, reinforcement learning, benchmark
-- 作者：Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou
-- 链接：[arXiv](https://arxiv.org/abs/2612.17172) · [PDF](https://arxiv.org/pdf/2612.17172) · [HF](https://huggingface.co/papers/2612.17172)
-
-Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial…
-
-## 8. PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?
-
-- 分数：34.0  ·  HF 赞：116  ·  来源：huggingface
-- 兴趣命中：evaluation, benchmark, language model
-- 作者：Yifei Li, Juncheng Yan, Naichuan Zheng, Jack Tang, Peiyu Wang, Mingyu Zhang, Yiru Zhang, Wenrui Liang, Sicheng Dai, Yuntao Wang, Yuanchun Shi
-- 链接：[arXiv](https://arxiv.org/abs/2612.13820) · [PDF](https://arxiv.org/pdf/2612.13820) · [HF](https://huggingface.co/papers/2612.13820)
-
-Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both…
-
-## 9. TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images
-
-- 分数：34.0  ·  HF 赞：36  ·  来源：huggingface
-- 兴趣命中：agent, tool-use, evaluation, benchmark, language model, large language, spec
-- 作者：Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang, Minghua Wu, Xiawu Zheng, Yibo Hu, Meiguang Jin, Chaoyou Fu
-- 链接：[arXiv](https://arxiv.org/abs/2612.13699) · [PDF](https://arxiv.org/pdf/2612.13699) · [HF](https://huggingface.co/papers/2612.13699)
-
-Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce…
-
-## 10. Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications
-
-- 分数：34.0  ·  HF 赞：36  ·  来源：huggingface
-- 兴趣命中：agent, evaluation, benchmark, language model, coding, spec
-- 作者：Chuan Xiao, Zhengbo Jiao, Yiming Cheng, Juanxi Tian, Weiwei Xu, Bingxiang He, Hongyu Xian, Zhikang Chen, Chenhang Cui, Rui Huang, Jiadong Hou, Zhiqian Li, Junming Liu, Tailai Chen, Yuxin Tang, Yanghao Zhou, Jiahao Ni, Yangfu Li, Yanhan Zhou, Chenyu Liu, Zijian Zhou, Kaijie Zhang, Weidong Tang, Xin Yan, Qinglong Wang, Tianle Pu, Lingxiao Jing, Bofan Zhu, Zifan Zhang, Tianyi Jiang, Baojie Wang, Haizhao Fan, Fushun Cui, Qinlei Xie, De Hua, Chenxu Zhang, Jianghan Shen, Haitian Li, Mingyu Luo, Shanyu Rong, Wanhua Li, Zhijiang Guo, Mouxiang Chen, Qi Wang, Jingyuan Zhang, Wei Wang, Bing Zhao
-- 链接：[arXiv](https://arxiv.org/abs/2612.13254) · [PDF](https://arxiv.org/pdf/2612.13254) · [HF](https://huggingface.co/papers/2612.13254)
-
-Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and…
-
-## 11. Can Coding Agents Build Search Engines?
-
-- 分数：34.0  ·  HF 赞：28  ·  来源：huggingface + arxiv
-- 兴趣命中：agent, evaluation, benchmark, coding, spec, retrieval
-- 作者：Jianlyu Chen, Bingyu Yan, Haoran Jin, Niklas Muennighoff, Jianjin Zhang, Nan Wang, Jiahao Wang, Lei Xiong, Siqi Bao, Chaozhuo Li, Qiwei Ye, Defu Lian, Zheng Liu
-- 链接：[arXiv](https://arxiv.org/abs/2612.16984) · [PDF](https://arxiv.org/pdf/2612.16984) · [HF](https://huggingface.co/papers/2612.16984)
-
-Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search…
-
-## 12. SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale
-
-- 分数：33.5  ·  HF 赞：35  ·  来源：huggingface
-- 兴趣命中：evaluation, benchmark, language model, large language
-- 作者：Haobo Yuan, Yueyi Sun, Yujing Wang, Ceyuan Yang, Haodong Duan, Xin Zhang, Ming Zeng, Cheng Chen, Guangcan Mai, Lu Qi, Yunhai Tong, Tao Zhang, Yikang Zhou, Yuhao Wang, Haochen Wang, Jiacong Wang, Qingyu Shi, Dengxian Gong, Zhengdong Hu, Yuanzheng Wu, Zhuochen Wang, Bingyue Peng, Ming-Hsuan Yang, Xiangtai Li
-- 链接：[arXiv](https://arxiv.org/abs/2612.14240) · [PDF](https://arxiv.org/pdf/2612.14240) · [HF](https://huggingface.co/papers/2612.14240)
-
-Pixel-level abilities let a multimodal large language model (MLLM) perceive and refer to image regions. SAMTok shows that two discrete tokens can represent an object, enabling an unchanged MLLM to learn region understanding and mask generation through next-token prediction. However, its tokenizer requires mask inputs, its training data provide limited dense grounded descriptions, and balancing region understanding…
-
-## 13. Code as Pixels: Language Model Programs for Better Image Diffusion
-
-- 分数：33.0  ·  HF 赞：26  ·  来源：huggingface + arxiv
+- 分数：38.0  ·  HF 赞：36  ·  来源：huggingface + arxiv
 - 兴趣命中：agent, benchmark, language model, coding, spec
 - 作者：Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang
 - 链接：[arXiv](https://arxiv.org/abs/2612.17346) · [PDF](https://arxiv.org/pdf/2612.17346) · [HF](https://huggingface.co/papers/2612.17346)
 
 Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or…
 
-## 14. JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models
+## 2. 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications
 
-- 分数：31.0  ·  HF 赞：30  ·  来源：huggingface
-- 兴趣命中：reinforcement learning, benchmark, language model, large language, spec
-- 作者：Sule Bai, Ximan Liu, Shi-Yu Tian, Guoqing Yang, Yong Liu, Tianrui Zhu, Yeda Wang, Chengzhi Gao, Weishan Bi, Yipeng Sun, Simiu Gu, Zheng Li, Zhida Jiang, Junhua Shu, Yang Pei, Chengzhi Huang, Xiyu Liu, Liangxu Zhang, Long Zhang, Xuhui Xia, Zhaolong Xing, Zhen Chen, Jinbao Xue, Ke Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.16321) · [PDF](https://arxiv.org/pdf/2612.16321) · [HF](https://huggingface.co/papers/2612.16321)
+- 分数：36.0  ·  HF 赞：127  ·  来源：huggingface
+- 兴趣命中：agent, reinforcement learning, evaluation, benchmark, coding
+- 作者：Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool
+- 链接：[arXiv](https://arxiv.org/abs/2612.17181) · [PDF](https://arxiv.org/pdf/2612.17181) · [HF](https://huggingface.co/papers/2612.17181)
 
-Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at…
+Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared…
 
-## 15. ClickWise: From Target Presence to Actionability in GUI Grounding
+## 3. Understanding and Harnessing Latent Knowledge in Large Foundation Models
 
-- 分数：30.5  ·  HF 赞：33  ·  来源：huggingface
-- 兴趣命中：agent, benchmark, spec
-- 作者：Yoonsik Park, Doohyuk Jang, Hyun Ryu, Eunho Yang, Joonhyung Park
-- 链接：[arXiv](https://arxiv.org/abs/2612.11116) · [PDF](https://arxiv.org/pdf/2612.11116) · [HF](https://huggingface.co/papers/2612.11116)
+- 分数：36.0  ·  HF 赞：86  ·  来源：huggingface + arxiv
+- 兴趣命中：agent, spec
+- 作者：Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui, Yixin Xiang, Yue Feng, Shuyi Miao, Jian Yu, Xiaohao Liu, Jinhe Bi, Pengyang Shao, Yanpeng Sun, Xiaobo Xia, Tat-Seng Chua
+- 链接：[arXiv](https://arxiv.org/abs/2612.17246) · [PDF](https://arxiv.org/pdf/2612.17246) · [HF](https://huggingface.co/papers/2612.17246)
 
-GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only where to click but also when not to click. However, existing grounding benchmarks focus on target localization and test refusal only when the target is missing, not when it is visible but blocked by a dialog or…
+Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its…
 
-## 16. Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents
+## 4. PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
 
-- 分数：30.5  ·  HF 赞：29  ·  来源：huggingface
-- 兴趣命中：agent, tool use, reasoning, benchmark, spec, planning
-- 作者：Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang, Pu Li, Zheng Zhang, Zeyu Liu, Yuwei Zhang, Kangkang Zhu, Zhi Tao, Cong Wan, Zhisheng Zheng, Qiao Tang, Ziyi Zhang, Qiang Wu, Xiaoming Wu, Xuzeng Fan, Shaopeng Yin, Bixuan Jin, Xiu Su, Tao Huang, Chen Change Loy, Dacheng Tao, Xiaogang Wang
-- 链接：[arXiv](https://arxiv.org/abs/2612.00978) · [PDF](https://arxiv.org/pdf/2612.00978) · [HF](https://huggingface.co/papers/2612.00978)
+- 分数：36.0  ·  HF 赞：51  ·  来源：huggingface
+- 兴趣命中：agent, memory, reasoning, reinforcement learning, benchmark
+- 作者：Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou
+- 链接：[arXiv](https://arxiv.org/abs/2612.17172) · [PDF](https://arxiv.org/pdf/2612.17172) · [HF](https://huggingface.co/papers/2612.17172)
 
-General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requirement in agentic systems: correctly executing the current instruction across temporal granularities and under…
+Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial…
 
-## 17. Object Anchor:Scaling Instance-Centric Generative Video Rendering
+## 5. Can Coding Agents Build Search Engines?
 
-- 分数：30.0  ·  HF 赞：83  ·  来源：huggingface
-- 兴趣命中：evaluation
-- 作者：Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han
-- 链接：[arXiv](https://arxiv.org/abs/2612.14777) · [PDF](https://arxiv.org/pdf/2612.14777) · [HF](https://huggingface.co/papers/2612.14777)
+- 分数：35.5  ·  HF 赞：31  ·  来源：huggingface + arxiv
+- 兴趣命中：agent, evaluation, benchmark, coding, spec, retrieval
+- 作者：Jianlyu Chen, Bingyu Yan, Haoran Jin, Niklas Muennighoff, Jianjin Zhang, Nan Wang, Jiahao Wang, Lei Xiong, Siqi Bao, Chaozhuo Li, Qiwei Ye, Defu Lian, Zheng Liu
+- 链接：[arXiv](https://arxiv.org/abs/2612.16984) · [PDF](https://arxiv.org/pdf/2612.16984) · [HF](https://huggingface.co/papers/2612.16984)
 
-Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each…
+Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search…
 
-## 18. MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
+## 6. Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement
 
-- 分数：30.0  ·  HF 赞：32  ·  来源：huggingface + arxiv
-- 兴趣命中：spec
-- 作者：Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang, Shuigen Wang, Qinglin Liu, Chenyang Wang, Shengping Zhang, Xiangyang Ji
-- 链接：[arXiv](https://arxiv.org/abs/2612.16918) · [PDF](https://arxiv.org/pdf/2612.16918) · [HF](https://huggingface.co/papers/2612.16918)
-
-Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed…
-
-## 19. Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement
-
-- 分数：30.0  ·  HF 赞：28  ·  来源：huggingface
+- 分数：32.5  ·  HF 赞：33  ·  来源：huggingface
 - 兴趣命中：agent, memory, evaluation, benchmark, planning, retrieval
 - 作者：Xikai Liu, Chunyang Li, Yingxin Li, Kaiyu Jiang, Bin Wen, Tingting Gao
 - 链接：[arXiv](https://arxiv.org/abs/2612.15230) · [PDF](https://arxiv.org/pdf/2612.15230) · [HF](https://huggingface.co/papers/2612.15230)
 
 A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure…
 
-## 20. Multi-LoRA Training: Synchronization Is All Devices Don't Need
+## 7. MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
 
-- 分数：29.5  ·  HF 赞：39  ·  来源：huggingface
-- 兴趣命中：memory
-- 作者：Nemo Lv, Rio Yang, Nolan Ho, Steven Chiang, Kieran Liu, Atlas Zeng, Bosong Yang, Andrew Chen, Pony Ma
-- 链接：[arXiv](https://arxiv.org/abs/2612.15016) · [PDF](https://arxiv.org/pdf/2612.15016) · [HF](https://huggingface.co/papers/2612.15016)
+- 分数：32.0  ·  HF 赞：36  ·  来源：huggingface + arxiv
+- 兴趣命中：spec
+- 作者：Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang, Shuigen Wang, Qinglin Liu, Chenyang Wang, Shengping Zhang, Xiangyang Ji
+- 链接：[arXiv](https://arxiv.org/abs/2612.16918) · [PDF](https://arxiv.org/pdf/2612.16918) · [HF](https://huggingface.co/papers/2612.16918)
 
-Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are…
+Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed…
 
-## 21. Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval
+## 8. JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models
 
-- 分数：29.0  ·  HF 赞：26  ·  来源：huggingface + arxiv
-- 兴趣命中：memory, retrieval
-- 作者：Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung, Sunghwan Hong, Takuya Narihira, Kazumi Fukuda, Donghwan Shin, Yuki Mitsufuji, Seungryong Kim
-- 链接：[arXiv](https://arxiv.org/abs/2612.17335) · [PDF](https://arxiv.org/pdf/2612.17335) · [HF](https://huggingface.co/papers/2612.17335)
+- 分数：32.0  ·  HF 赞：32  ·  来源：huggingface
+- 兴趣命中：reinforcement learning, benchmark, language model, large language, spec
+- 作者：Sule Bai, Ximan Liu, Shi-Yu Tian, Guoqing Yang, Yong Liu, Tianrui Zhu, Yeda Wang, Chengzhi Gao, Weishan Bi, Yipeng Sun, Simiu Gu, Zheng Li, Zhida Jiang, Junhua Shu, Yang Pei, Chengzhi Huang, Xiyu Liu, Liangxu Zhang, Long Zhang, Xuhui Xia, Zhaolong Xing, Zhen Chen, Jinbao Xue, Ke Zhang
+- 链接：[arXiv](https://arxiv.org/abs/2612.16321) · [PDF](https://arxiv.org/pdf/2612.16321) · [HF](https://huggingface.co/papers/2612.16321)
 
-Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, and interfere with…
+Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at…
 
-## 22. Agentic Video Motion Editing with Point Tracks
+## 9. Object Anchor:Scaling Instance-Centric Generative Video Rendering
 
-- 分数：28.5  ·  HF 赞：21  ·  来源：huggingface + arxiv
-- 兴趣命中：agent, coding, spec
-- 作者：Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu
-- 链接：[arXiv](https://arxiv.org/abs/2612.17336) · [PDF](https://arxiv.org/pdf/2612.17336) · [HF](https://huggingface.co/papers/2612.17336)
+- 分数：30.0  ·  HF 赞：92  ·  来源：huggingface
+- 兴趣命中：evaluation
+- 作者：Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han
+- 链接：[arXiv](https://arxiv.org/abs/2612.14777) · [PDF](https://arxiv.org/pdf/2612.14777) · [HF](https://huggingface.co/papers/2612.14777)
 
-Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing.…
+Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each…
 
-## 23. Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
+## 10. Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
 
-- 分数：28.0  ·  HF 赞：36  ·  来源：huggingface
+- 分数：30.0  ·  HF 赞：54  ·  来源：huggingface
 - 兴趣命中：spec
 - 作者：Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu
 - 链接：[arXiv](https://arxiv.org/abs/2612.15631) · [PDF](https://arxiv.org/pdf/2612.15631) · [HF](https://huggingface.co/papers/2612.15631)
 
 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different…
 
-## 24. MobileRUA: An Agent Framework for Household Mobile Manipulation
+## 11. Agentic Video Motion Editing with Point Tracks
 
-- 分数：27.5  ·  HF 赞：27  ·  来源：huggingface
+- 分数：30.0  ·  HF 赞：24  ·  来源：huggingface + arxiv
+- 兴趣命中：agent, coding, spec
+- 作者：Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu
+- 链接：[arXiv](https://arxiv.org/abs/2612.17336) · [PDF](https://arxiv.org/pdf/2612.17336) · [HF](https://huggingface.co/papers/2612.17336)
+
+Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing.…
+
+## 12. Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval
+
+- 分数：29.5  ·  HF 赞：27  ·  来源：huggingface + arxiv
+- 兴趣命中：memory, retrieval
+- 作者：Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung, Sunghwan Hong, Takuya Narihira, Kazumi Fukuda, Donghwan Shin, Yuki Mitsufuji, Seungryong Kim
+- 链接：[arXiv](https://arxiv.org/abs/2612.17335) · [PDF](https://arxiv.org/pdf/2612.17335) · [HF](https://huggingface.co/papers/2612.17335)
+
+Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, and interfere with…
+
+## 13. Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast
+
+- 分数：29.0  ·  HF 赞：38  ·  来源：huggingface
+- 兴趣命中：spec
+- 作者：Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai
+- 链接：[arXiv](https://arxiv.org/abs/2612.15464) · [PDF](https://arxiv.org/pdf/2612.15464) · [HF](https://huggingface.co/papers/2612.15464)
+
+Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the…
+
+## 14. MobileRUA: An Agent Framework for Household Mobile Manipulation
+
+- 分数：29.0  ·  HF 赞：30  ·  来源：huggingface
 - 兴趣命中：agent, language model, large language
 - 作者：Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He, Wenxuan Song, Hongming Chen, Yan Qin, Lianrui Fan, Haocheng Tang, Lihui Niu, Shiyu Huang, Haoang Li, Ping Luo, Jiaqi Zhang, Siwei Ma, Wen Gao
 - 链接：[arXiv](https://arxiv.org/abs/2612.14377) · [PDF](https://arxiv.org/pdf/2612.14377) · [HF](https://huggingface.co/papers/2612.14377)
 
 Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial…
 
-## 25. Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+## 15. StruC: Structured SVG Generation via Contour Latent Flow
 
-- 分数：25.0  ·  HF 赞：22  ·  来源：huggingface
-- 兴趣命中：agent, benchmark, spec
-- 作者：Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser
-- 链接：[arXiv](https://arxiv.org/abs/2612.13678) · [PDF](https://arxiv.org/pdf/2612.13678) · [HF](https://huggingface.co/papers/2612.13678)
+- 分数：28.0  ·  HF 赞：40  ·  来源：huggingface
+- 兴趣命中：-
+- 作者：Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang
+- 链接：[arXiv](https://arxiv.org/abs/2612.15910) · [PDF](https://arxiv.org/pdf/2612.15910) · [HF](https://huggingface.co/papers/2612.15910)
 
-Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing,…
+Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local…
 
-## 26. Edit What Matters: Context-Aware Sparse Inference for Visual Editing
+## 16. VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing
 
-- 分数：24.5  ·  HF 赞：21  ·  来源：huggingface + arxiv
-- 兴趣命中：evaluation
-- 作者：Daneul Kim, Masato Ishii, Akio Hayakawa, Takashi Shibuya, Jaesik Park, Yuki Mitsufuji
-- 链接：[arXiv](https://arxiv.org/abs/2612.16694) · [PDF](https://arxiv.org/pdf/2612.16694) · [HF](https://huggingface.co/papers/2612.16694)
-
-Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the…
-
-## 27. CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction
-
-- 分数：24.0  ·  HF 赞：28  ·  来源：huggingface
-- 兴趣命中：reasoning
-- 作者：Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong Kim, Thiemo Alldieck
-- 链接：[arXiv](https://arxiv.org/abs/2612.15486) · [PDF](https://arxiv.org/pdf/2612.15486) · [HF](https://huggingface.co/papers/2612.15486)
-
-Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines…
-
-## 28. MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents
-
-- 分数：24.0  ·  HF 赞：16  ·  来源：huggingface
-- 兴趣命中：agent, reasoning, benchmark, coding, spec
-- 作者：Zhaoyang Zhu, Sicong Li, Zihan Liao, Luyao Ma, Zhihua Zhang, Lei Liu, Yue Shen, Jian Wang, Jinjie Gu
-- 链接：[arXiv](https://arxiv.org/abs/2612.01540) · [PDF](https://arxiv.org/pdf/2612.01540) · [HF](https://huggingface.co/papers/2612.01540)
-
-Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of this failure mode. Coding tasks drawn from public pull requests may expose solutions during pretraining, while biomedical agent benchmarks rarely test repository-level changes across languages against independent checks of scientific correctness. We introduce MedSWE-Bench, a…
-
-## 29. Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
-
-- 分数：24.0  ·  HF 赞：16  ·  来源：huggingface
-- 兴趣命中：agent, memory, benchmark, language model, large language
-- 作者：Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding
-- 链接：[arXiv](https://arxiv.org/abs/2612.15352) · [PDF](https://arxiv.org/pdf/2612.15352) · [HF](https://huggingface.co/papers/2612.15352)
-
-Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.   To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of…
-
-## 30. VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing
-
-- 分数：24.0  ·  HF 赞：12  ·  来源：huggingface + arxiv
+- 分数：25.0  ·  HF 赞：14  ·  来源：huggingface + arxiv
 - 兴趣命中：agent, coding, spec
 - 作者：Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu, Yi-Ruei Liu, Wei-Lun Chao, Yu-Lun Liu
 - 链接：[arXiv](https://arxiv.org/abs/2612.17345) · [PDF](https://arxiv.org/pdf/2612.17345) · [HF](https://huggingface.co/papers/2612.17345)
 
 Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO,…
 
-## 31. C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions
+## 17. Into the Continuum: Efficient Semi-Continuous Diffusion LLMs
+
+- 分数：24.0  ·  HF 赞：20  ·  来源：huggingface
+- 兴趣命中：benchmark, language model, spec
+- 作者：Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang
+- 链接：[arXiv](https://arxiv.org/abs/2612.16310) · [PDF](https://arxiv.org/pdf/2612.16310) · [HF](https://huggingface.co/papers/2612.16310)
+
+Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising…
+
+## 18. C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions
 
 - 分数：23.5  ·  HF 赞：11  ·  来源：huggingface + arxiv
 - 兴趣命中：agent, evaluation, benchmark
@@ -284,88 +167,70 @@ Museum specimens sealed in jars of preserving fluid or embedded in resin can onl
 
 Despite rapid progress in instruction-guided image editing, reliably executing complex edits remains challenging. Existing benchmarks offer only a fragmented view of editing complexity, failing to systematically characterize the factors governing real-world difficulty. To bridge this gap, we present C$^{3}$-Edit Bench, grounded in three complementary dimensions: sCene complexity, fine-grained Constraints, and…
 
-## 32. Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity
+## 19. H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection
 
-- 分数：23.0  ·  HF 赞：14  ·  来源：huggingface
-- 兴趣命中：evaluation, benchmark, language model, spec
-- 作者：Hanyun Cui, Fansen Meng, Yuan Meng, Yufeng Yao, Kangye Ji, Zhi Wang
-- 链接：[arXiv](https://arxiv.org/abs/2612.15336) · [PDF](https://arxiv.org/pdf/2612.15336) · [HF](https://huggingface.co/papers/2612.15336)
-
-Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked design space and…
-
-## 33. Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast
-
-- 分数：22.5  ·  HF 赞：25  ·  来源：huggingface
-- 兴趣命中：spec
-- 作者：Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai
-- 链接：[arXiv](https://arxiv.org/abs/2612.15464) · [PDF](https://arxiv.org/pdf/2612.15464) · [HF](https://huggingface.co/papers/2612.15464)
-
-Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the…
-
-## 34. Into the Continuum: Efficient Semi-Continuous Diffusion LLMs
-
-- 分数：22.5  ·  HF 赞：17  ·  来源：huggingface
-- 兴趣命中：benchmark, language model, spec
-- 作者：Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang
-- 链接：[arXiv](https://arxiv.org/abs/2612.16310) · [PDF](https://arxiv.org/pdf/2612.16310) · [HF](https://huggingface.co/papers/2612.16310)
-
-Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising…
-
-## 35. The Erasure Index: Your Model Still Remembers What It Unlearned
-
-- 分数：22.0  ·  HF 赞：24  ·  来源：huggingface
-- 兴趣命中：benchmark
-- 作者：Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina
-- 链接：[arXiv](https://arxiv.org/abs/2612.05870) · [PDF](https://arxiv.org/pdf/2612.05870) · [HF](https://huggingface.co/papers/2612.05870)
-
-Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual question-answering…
-
-## 36. H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection
-
-- 分数：21.5  ·  HF 赞：23  ·  来源：huggingface
+- 分数：23.0  ·  HF 赞：26  ·  来源：huggingface
 - 兴趣命中：spec
 - 作者：Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai, Dexiong Chen, Weiran Huang, Xuanlong Yu, Xi Shen
 - 链接：[arXiv](https://arxiv.org/abs/2612.14489) · [PDF](https://arxiv.org/pdf/2612.14489) · [HF](https://huggingface.co/papers/2612.14489)
 
 Distillation from large pretrained vision transformers (ViTs) has made compact ViT backbones competitive for real-time object detection. Yet among the real-time DETRs we compare, ViT-based models tend to lag behind their CNN-based counterparts on small objects at comparable overall accuracy. This gap motivates us to rethink the feature hierarchy of compact ViTs, given the importance of multi-scale representations,…
 
-## 37. Training at Long Context via an Adaptive-Size Refreshable Memory
+## 20. Real-Time VLAs with World Model Foresight
 
-- 分数：21.5  ·  HF 赞：11  ·  来源：huggingface
-- 兴趣命中：agent, memory, long context, benchmark
-- 作者：Farid Adilazuarda, Piotr Nawrot, Edoardo M. Ponti
-- 链接：[arXiv](https://arxiv.org/abs/2612.10052) · [PDF](https://arxiv.org/pdf/2612.10052) · [HF](https://huggingface.co/papers/2612.10052)
-
-Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives only when actively refreshed. Existing methods either re-assess the whole memory at every step, which does not scale, or evict tokens regardless of future information. We propose Refreshable Memory (RefMem): every…
-
-## 38. Exploring Visual Representations for World-Action Models
-
-- 分数：21.0  ·  HF 赞：18  ·  来源：huggingface
-- 兴趣命中：memory, spec
-- 作者：Jiacheng Dong, Lin-Zhuo Chen, Fangyi Xu, Jiayi Zhang, Yongkun Wen, Kecheng Zheng, Yinghao Xu
-- 链接：[arXiv](https://arxiv.org/abs/2612.12528) · [PDF](https://arxiv.org/pdf/2612.12528) · [HF](https://huggingface.co/papers/2612.12528)
-
-In this paper, we study which visual representation a world-action model should use as its state, the space in which it predicts how a scene evolves and which actions to take. Specifically, we conduct a controlled study (VR4WAM) that varies only this space and trains more than 100 world-action models of the same architecture from scratch. We first compare single spaces, two reconstruction latents from video and…
-
-## 39. DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion
-
-- 分数：20.5  ·  HF 赞：21  ·  来源：huggingface
-- 兴趣命中：benchmark
-- 作者：Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jin Hyeon Kim, Jihye Park, Hyunhee Park, Park Min Kyu, Hyungju Chun, Jeany Son, Seungryong Kim
-- 链接：[arXiv](https://arxiv.org/abs/2612.15485) · [PDF](https://arxiv.org/pdf/2612.15485) · [HF](https://huggingface.co/papers/2612.15485)
-
-Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the…
-
-## 40. Real-Time VLAs with World Model Foresight
-
-- 分数：20.0  ·  HF 赞：16  ·  来源：huggingface + arxiv
+- 分数：22.0  ·  HF 赞：20  ·  来源：huggingface + arxiv
 - 兴趣命中：-
 - 作者：Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, Yuan Meng, Zhi Wang
 - 链接：[arXiv](https://arxiv.org/abs/2612.17132) · [PDF](https://arxiv.org/pdf/2612.17132) · [HF](https://huggingface.co/papers/2612.17132)
 
 The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the…
 
-## 41. CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping
+## 21. Edit What Matters: Context-Aware Sparse Inference for Visual Editing
+
+- 分数：21.5  ·  HF 赞：23  ·  来源：huggingface
+- 兴趣命中：evaluation
+- 作者：Daneul Kim, Masato Ishii, Akio Hayakawa, Takashi Shibuya, Jaesik Park, Yuki Mitsufuji
+- 链接：[arXiv](https://arxiv.org/abs/2612.16694) · [PDF](https://arxiv.org/pdf/2612.16694) · [HF](https://huggingface.co/papers/2612.16694)
+
+Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the…
+
+## 22. Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation
+
+- 分数：21.0  ·  HF 赞：26  ·  来源：huggingface
+- 兴趣命中：-
+- 作者：Jingyang Ou, Ziheng Chen, Hongzhou Zhu, Liangyu Yuan, Yicheng Ji, Wenbo Su, Bo Zheng, Chongxuan Li
+- 链接：[arXiv](https://arxiv.org/abs/2611.38678) · [PDF](https://arxiv.org/pdf/2611.38678) · [HF](https://huggingface.co/papers/2611.38678)
+
+Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive…
+
+## 23. Casual Exo2Ego: From Third-Person Recordings to First-Person Videos
+
+- 分数：21.0  ·  HF 赞：18  ·  来源：huggingface
+- 兴趣命中：evaluation, spec
+- 作者：Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless
+- 链接：[arXiv](https://arxiv.org/abs/2612.16424) · [PDF](https://arxiv.org/pdf/2612.16424) · [HF](https://huggingface.co/papers/2612.16424)
+
+Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework that generates egocentric video from a single monocular exocentric video. Our method combines reconstructed scene geometry, human motion,…
+
+## 24. 4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution
+
+- 分数：20.0  ·  HF 赞：20  ·  来源：huggingface
+- 兴趣命中：memory
+- 作者：Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu
+- 链接：[arXiv](https://arxiv.org/abs/2612.01299) · [PDF](https://arxiv.org/pdf/2612.01299) · [HF](https://huggingface.co/papers/2612.01299)
+
+Feed-forward 3D Gaussian Splatting enables fast novel view synthesis, but scaling to a high resolution, like 4K or 2K, remains costly in memory and computation. We present 4K4World, a framework that reconstructs a 3D Gaussian scene for 4K novel-view rendering from fewer than 10 forward-facing 4K images in approximately 2 seconds. We first fuse multi-view observations in a sparse, non-uniform frustum voxel grid,…
+
+## 25. KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning
+
+- 分数：20.0  ·  HF 赞：16  ·  来源：huggingface
+- 兴趣命中：memory, long context
+- 作者：Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qianrui Yang, Jianwei Dong, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, Mingxing Zhang
+- 链接：[arXiv](https://arxiv.org/abs/2612.13730) · [PDF](https://arxiv.org/pdf/2612.13730) · [HF](https://huggingface.co/papers/2612.13730)
+
+Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading with co-compute, turning the host CPU into an active participant in MoE…
+
+## 26. CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping
 
 - 分数：20.0  ·  HF 赞：4  ·  来源：huggingface + arxiv
 - 兴趣命中：agent, language model, large language
@@ -374,214 +239,61 @@ The high inference latency of vision-language-action (VLA) policies remains a ma
 
 Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements,…
 
-## 42. 4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution
+## 27. Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors
 
-- 分数：19.5  ·  HF 赞：19  ·  来源：huggingface
-- 兴趣命中：memory
-- 作者：Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu
-- 链接：[arXiv](https://arxiv.org/abs/2612.01299) · [PDF](https://arxiv.org/pdf/2612.01299) · [HF](https://huggingface.co/papers/2612.01299)
-
-Feed-forward 3D Gaussian Splatting enables fast novel view synthesis, but scaling to a high resolution, like 4K or 2K, remains costly in memory and computation. We present 4K4World, a framework that reconstructs a 3D Gaussian scene for 4K novel-view rendering from fewer than 10 forward-facing 4K images in approximately 2 seconds. We first fuse multi-view observations in a sparse, non-uniform frustum voxel grid,…
-
-## 43. KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning
-
-- 分数：19.0  ·  HF 赞：14  ·  来源：huggingface
-- 兴趣命中：memory, long context
-- 作者：Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng, Bowen Wu, Yujie Yang, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Dongdong Kuang, Zhangchi Feng, Jiaheng Dai, Qianrui Yang, Jianwei Dong, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, Mingxing Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.13730) · [PDF](https://arxiv.org/pdf/2612.13730) · [HF](https://huggingface.co/papers/2612.13730)
-
-Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading with co-compute, turning the host CPU into an active participant in MoE…
-
-## 44. Learning to Reason over Long-Horizon Personal Visual Data
-
-- 分数：19.0  ·  HF 赞：6  ·  来源：huggingface
-- 兴趣命中：agent, memory, reasoning, benchmark, spec
-- 作者：Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li
-- 链接：[arXiv](https://arxiv.org/abs/2612.15482) · [PDF](https://arxiv.org/pdf/2612.15482) · [HF](https://huggingface.co/papers/2612.15482)
-
-Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this…
-
-## 45. MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design
-
-- 分数：18.5  ·  HF 赞：5  ·  来源：huggingface
-- 兴趣命中：memory, evaluation, language model, spec
-- 作者：Yongjun He, Boran Han, Annan Yu, Yu Huang, Xiyuan Zhang, Bernie Wang, Shuai Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.15467) · [PDF](https://arxiv.org/pdf/2612.15467) · [HF](https://huggingface.co/papers/2612.15467)
-
-Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of…
-
-## 46. Bind-and-Reconstruct Post-Training for VLA In-Context Learning
-
-- 分数：18.0  ·  HF 赞：16  ·  来源：huggingface
-- 兴趣命中：benchmark
-- 作者：Taewook Kang, Minjae Lee, Minjae Lee, Jonghyun Choi
-- 链接：[arXiv](https://arxiv.org/abs/2612.14355) · [PDF](https://arxiv.org/pdf/2612.14355) · [HF](https://huggingface.co/papers/2612.14355)
-
-Vision-Language-Action (VLA) policies are fine-tuned to perform new tasks. However, fine-tuning for each newly encountered task incurs cumulative computational costs and task execution delays. Recent approaches thus enable In-Context Learning (ICL) in VLA policies through post-training, since pretrained VLA policies do not readily support ICL. Yet these approaches do not fully utilize demonstration information given…
-
-## 47. Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors
-
-- 分数：18.0  ·  HF 赞：12  ·  来源：huggingface
+- 分数：18.5  ·  HF 赞：13  ·  来源：huggingface
 - 兴趣命中：agent, spec
 - 作者：Woonho Ko, Minjun Kim, Hyun-kyu Ko, Younghyun Kim, Woojeong Baek, Eunbyung Park
 - 链接：[arXiv](https://arxiv.org/abs/2612.09618) · [PDF](https://arxiv.org/pdf/2612.09618) · [HF](https://huggingface.co/papers/2612.09618)
 
 Multi-agent video world models generate future observations for agents moving through a shared environment. A central challenge is maintaining scene consistency across agents, especially when generating regions not visible in their initial frames. Existing approaches share information across agents but leave spatial correspondences between their video tokens largely implicit. We propose a multi-agent video world…
 
-## 48. Casual Exo2Ego: From Third-Person Recordings to First-Person Videos
+## 28. JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces
 
-- 分数：18.0  ·  HF 赞：12  ·  来源：huggingface
-- 兴趣命中：evaluation, spec
-- 作者：Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless
-- 链接：[arXiv](https://arxiv.org/abs/2612.16424) · [PDF](https://arxiv.org/pdf/2612.16424) · [HF](https://huggingface.co/papers/2612.16424)
-
-Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework that generates egocentric video from a single monocular exocentric video. Our method combines reconstructed scene geometry, human motion,…
-
-## 49. Planopolis: From a Single Layout to a Realistic 3D Urban World
-
-- 分数：17.5  ·  HF 赞：7  ·  来源：huggingface + arxiv
-- 兴趣命中：coding
-- 作者：Sangoh Kim, Jinhyeok Choi, Soojong Jeon, Youngjin Shin, Yoonchan Kim, Namwoo Kim, Donghyun Yoon, Yoonjin Yoon, Seungryong Kim
-- 链接：[arXiv](https://arxiv.org/abs/2612.16851) · [PDF](https://arxiv.org/pdf/2612.16851) · [HF](https://huggingface.co/papers/2612.16851)
-
-Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from…
-
-## 50. LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training
-
-- 分数：17.5  ·  HF 赞：3  ·  来源：huggingface
-- 兴趣命中：reinforcement learning, evaluation, language model, large language, spec, retrieval
-- 作者：Seungyoon Lee, Seongtae Hong, Sungbin Han, Jungseob Lee, Chanjun Park, Heuiseok Lim
-- 链接：[arXiv](https://arxiv.org/abs/2612.03679) · [PDF](https://arxiv.org/pdf/2612.03679) · [HF](https://huggingface.co/papers/2612.03679)
-
-Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process. However, existing approaches struggle to harmonize these aspects, relying either on heuristic supervision or on large language…
-
-## 51. StruC: Structured SVG Generation via Contour Latent Flow
-
-- 分数：17.0  ·  HF 赞：18  ·  来源：huggingface
-- 兴趣命中：-
-- 作者：Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang
-- 链接：[arXiv](https://arxiv.org/abs/2612.15910) · [PDF](https://arxiv.org/pdf/2612.15910) · [HF](https://huggingface.co/papers/2612.15910)
-
-Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local…
-
-## 52. MiniMax Code: Harness Engineering for Agent Efficiency
-
-- 分数：17.0  ·  HF 赞：10  ·  来源：huggingface
-- 兴趣命中：agent, coding
-- 作者：MiniMax Code, Bowen Mao, Canyu Cai, Chenhao Zhang, Chunfu Zhou, Dian Li, Dongyang Lian, Fanjing Luo, Guang Zheng, Hanyu Wang, Haotian Long, Hezijian Xiao, Honglin Wang, Hongyan Li, Jiachen Yu, Jiahao Zheng, Jue Dong, Junjie Yan, Kewei Li, Li Xiong, Lirui Wang, Minlong Zhou, Peng Yu, Qihua Han, Qiyue Sun, Shijie Xie, Shuangyuan Wang, Sijie Tong, Tao He, Wenhui Gu, Xiaojie Wu, Xiaoyu Que, Xihao Song, Yan Zhang, Yixuan Diao, Yonghong Duan, Yuan He, Yuan Li, Yuping Guo, Yuting Tao, Zhen Wang, Zhixuan Li, Zijie Han
-- 链接：[arXiv](https://arxiv.org/abs/2612.13801) · [PDF](https://arxiv.org/pdf/2612.13801) · [HF](https://huggingface.co/papers/2612.13801)
-
-Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency -- accepted work per unit…
-
-## 53. Learning to Write Contextualized Visual Memories for Personal AI Agents
-
-- 分数：17.0  ·  HF 赞：6  ·  来源：huggingface
-- 兴趣命中：agent, memory, reinforcement learning
-- 作者：Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li
-- 链接：[arXiv](https://arxiv.org/abs/2612.15489) · [PDF](https://arxiv.org/pdf/2612.15489) · [HF](https://huggingface.co/papers/2612.15489)
-
-Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches…
-
-## 54. Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents
-
-- 分数：17.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：agent, reasoning, benchmark, language model, large language
-- 作者：Zeyu Zhang, Dingyi Rong, Zijian Chen, Zicheng Zhang, Xiongkuo Min, Guangtao Zhai
-- 链接：[arXiv](https://arxiv.org/abs/2609.27461) · [PDF](https://arxiv.org/pdf/2609.27461) · [HF](https://huggingface.co/papers/2609.27461)
-
-Most existing visual CAPTCHAs remain spatially solvable: the required information is exposed by static appearance, local structure, and interface state. This assumption is weakened by advances in multimodal large language models (MLLMs) and Graphical User Interface (GUI) agents, which exhibit strong visual perception, reasoning, and browser interaction capabilities. We propose Motion Vision CAPTCHA (MVCAP), a…
-
-## 55. How Predictable Is Expert Routing in MoE Models?
-
-- 分数：17.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：memory, language model, coding, spec
-- 作者：Daize Dong, Ximeng Sun, Shwai He, Huanwei Di, Ang Li, Hongyi Wang, Jiang Liu
-- 链接：[arXiv](https://arxiv.org/abs/2612.13265) · [PDF](https://arxiv.org/pdf/2612.13265) · [HF](https://huggingface.co/papers/2612.13265)
-
-Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling per-token compute. Many parts of an MoE system need to know which experts a token will use before the router selects them, from loading experts held in slower memory to balancing expert load and speculating on future tokens. This raises a basic question: how much of a model's future computation is…
-
-## 56. Action Decision Models for Computer Use
-
-- 分数：16.5  ·  HF 赞：13  ·  来源：huggingface
-- 兴趣命中：benchmark
-- 作者：Zixian Ma, Piotr Teterwak, David An, Jiayuan Yan, Qijia He, Xunmei Liu, Arijit Ray, Shaoxuan Li, Linxin Song, Bryan A. Plummer, Kate Saenko, Zihan Wang, Jason Ren, Ranjay Krishna
-- 链接：[arXiv](https://arxiv.org/abs/2612.11711) · [PDF](https://arxiv.org/pdf/2612.11711) · [HF](https://huggingface.co/papers/2612.11711)
-
-Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web…
-
-## 57. MaskWM: Object-Centric World Modeling via Mask-Derived Geometry
-
-- 分数：16.5  ·  HF 赞：9  ·  来源：huggingface
-- 兴趣命中：reasoning, benchmark
-- 作者：Kyungrae Kang, Hyunuk Shin, Dongwon Kim, Suha Kwak
-- 链接：[arXiv](https://arxiv.org/abs/2612.07627) · [PDF](https://arxiv.org/pdf/2612.07627) · [HF](https://huggingface.co/papers/2612.07627)
-
-A key question in visual world modeling is how to represent objects to predict their motion and interactions. Many object-centric world models encode geometry implicitly in learned slots or estimate explicit geometric attributes with learned encoders. We introduce MaskWM, an object-centric world model that constructs one state for each tracked object from the masks of a frozen segmentation model. Each state combines…
-
-## 58. MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving
-
-- 分数：16.5  ·  HF 赞：5  ·  来源：huggingface
-- 兴趣命中：agent, reasoning, spec
-- 作者：Weiqi Xu, Weiwei Chen, Xunhao Lai, Linxuan Li, Jize Guo, Simin Xiong, Yusen Zhang, Jiaqi Zhuang, Jie Zhang, Shengwen Liang, Junbin Ruan, Yanxi Wu, Xiaolong Li, Vito Zhang, Haichao Zhu, Xinjie Zhang, Mengge Liu, Xingyu Huang, Junjie Yan
-- 链接：[arXiv](https://arxiv.org/abs/2612.09588) · [PDF](https://arxiv.org/pdf/2612.09588) · [HF](https://huggingface.co/papers/2612.09588)
-
-Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV to a disaggregated SSD pool offers scalable, low-cost capacity, but incurs long…
-
-## 59. JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces
-
-- 分数：16.5  ·  HF 赞：1  ·  来源：huggingface
+- 分数：18.5  ·  HF 赞：5  ·  来源：huggingface
 - 兴趣命中：agent, memory, reasoning, evaluation, benchmark, spec, retrieval
 - 作者：Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, Liangwei Yang, Zechen Li, Yuchen Wu, Haozhen Zhang, Yu Wang, Yuanchen Bei, Yue Zhou, Siqi Zhu, Henry Peng Zou, Jiahong Liu, Xinni Zhang, Paul Martin, Joseph Marvin Imperial, Yuyang Luo, Xiongxiao Xu, Baixiang Huang, Shanglin Wu, Lucas Resck, Yibo Wang, Yuqing Liu, Langzhou He, Chengze Li, Yuxin Tian, Kening Zheng, Enze Ma, Boi Huynh, Zheng Hui, Rui Yang, Tao Feng, Jie Yang, Shanghao Li, Haoran Wang, Wooseong Yang, Hanrong Zhang, Huanhuan Ma, Daye Yoon, Yaozu Wu, Shikan Lian, Xiaoqian Ruan, Fangxin Wang, Hyeonjeong Park, Hins Hu, Wenzhe Fan, Chen Wang, Yifan Wang, Jintao Huang, Yijun Wang, Haixin Wang, Yating Wu, Cheng Qian, Yifan Gu, Dongyuan Li, Song Wang, Aylin Caliskan, Jindong Wang, Xiao Luo, Yankai Chen, Kai Shu, Xue Liu, Yuexing Hao, Xiaomin Li, Philip S. Yu
 - 链接：[arXiv](https://arxiv.org/abs/2611.40844) · [PDF](https://arxiv.org/pdf/2611.40844) · [HF](https://huggingface.co/papers/2611.40844)
 
 Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in…
 
-## 60. Interactive Monitoring: Can Questioning Mitigate Misbehavior?
+## 29. Perdura: The Model Decides, the Runtime Keeps State
 
-- 分数：16.0  ·  HF 赞：8  ·  来源：huggingface
-- 兴趣命中：agent, spec
-- 作者：Zhengyang Shan, Heming Liu, Michael Lee, Max Fenkell, Udari Madhushani Sehwag
-- 链接：[arXiv](https://arxiv.org/abs/2611.40052) · [PDF](https://arxiv.org/pdf/2611.40052) · [HF](https://huggingface.co/papers/2611.40052)
-
-AI monitoring is typically treated as either a control problem, where concerning behavior triggers intervention, or a diagnostic problem of detecting suspicious behavior. Passive monitoring may detect harm only after it occurs, while hard intervention can disrupt legitimate work. We propose interactive monitoring, where a monitor questions an agent during execution without taking control. Once a monitor communicates…
-
-## 61. Behavioral Hijacking of World Models
-
-- 分数：16.0  ·  HF 赞：8  ·  来源：huggingface
-- 兴趣命中：benchmark, spec
-- 作者：Shaoyang Zhang, Haoran Dai, Zhixin Liu, Boming Zhang, Binghui Wang, Nuno Vasconcelos, Haozheng Luo, Xingyi Yang, Yijiang Li
-- 链接：[arXiv](https://arxiv.org/abs/2612.04135) · [PDF](https://arxiv.org/pdf/2612.04135) · [HF](https://huggingface.co/papers/2612.04135)
-
-Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos. Yet they can generate visually coherent futures that deviate from the conditioning instructions or control actions. We study targeted behavioral hijacking, in which an attacker exploits this vulnerability by altering only the initial observation with an imperceptible perturbation to…
-
-## 62. Perdura: The Model Decides, the Runtime Keeps State
-
-- 分数：16.0  ·  HF 赞：8  ·  来源：huggingface
+- 分数：16.5  ·  HF 赞：9  ·  来源：huggingface
 - 兴趣命中：agent, benchmark
 - 作者：Haoyu Wang, Zhen Wang, Zhiyu Yang, Hanqing Wang, Kaichen Huang, Shuo Wang, Bo An
 - 链接：[arXiv](https://arxiv.org/abs/2612.05288) · [PDF](https://arxiv.org/pdf/2612.05288) · [HF](https://huggingface.co/papers/2612.05288)
 
 Language-model agents work inside a harness, the loop that builds the model's context and executes its actions. As models grow stronger, how much should the harness still do? Today it keeps a transcript, a record of what happened, and leaves the model to work out at every step what holds now. We argue for a division of labor: the model decides, and the harness keeps the state of the task. The division holds for any…
 
-## 63. Scaling Looped Language Models: Regularization and Efficiency in Depth
+## 30. Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
+
+- 分数：15.5  ·  HF 赞：3  ·  来源：huggingface + arxiv
+- 兴趣命中：evaluation
+- 作者：Jessica Bader, Mateusz Pach, Serge Belongie, Bartosz Zieliński, Dawid Rymarczyk
+- 链接：[arXiv](https://arxiv.org/abs/2612.17284) · [PDF](https://arxiv.org/pdf/2612.17284) · [HF](https://huggingface.co/papers/2612.17284)
+
+Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity…
+
+## 31. Unlocking Compositional Visual Generation via Reinforcement Learning
 
 - 分数：15.5  ·  HF 赞：3  ·  来源：huggingface
-- 兴趣命中：agent, benchmark, language model
-- 作者：Boyi Zeng, Jianyu Wei, Bo Yang, Zekang Li, Shijie Cao, Zhouhan Lin, Fuli Luo
-- 链接：[arXiv](https://arxiv.org/abs/2612.13385) · [PDF](https://arxiv.org/pdf/2612.13385) · [HF](https://huggingface.co/papers/2612.13385)
+- 兴趣命中：reinforcement learning, evaluation, benchmark
+- 作者：Jialuo Li, Chieh-Yun Chen, Jiannan Huang, Min Shi, Fengzhe Zhou, Humphrey Shi
+- 链接：[arXiv](https://arxiv.org/abs/2612.16496) · [PDF](https://arxiv.org/pdf/2612.16496) · [HF](https://huggingface.co/papers/2612.16496)
 
-Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We scale looping to a 700B-parameter mixture-of-experts (MoE) language model built on the HySparse2 architecture: we add a second pass over a 22-layer block of its self-decoder, fine-tune on agentic…
+We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a…
 
-## 64. Code2LiveDeck: Agentic Generation of Dynamic Presentations
+## 32. EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices
 
-- 分数：15.0  ·  HF 赞：6  ·  来源：huggingface
-- 兴趣命中：agent, spec
-- 作者：Ruize Ma, Haosheng Zuo, Mingyu Pei, Yilei Jiang, Zheng Ma, Jiatong He, Hao Zheng, Zongpu Zhang, Bo Wang, Yi Feng, Chuanyi Li, Vincent Ng, Xin Wang, Wenxiu Sun, Xiangyu Yue, Zhen Wu, Jianbing Zhang, Xinyu Dai, Lewei Lu
-- 链接：[arXiv](https://arxiv.org/abs/2612.11425) · [PDF](https://arxiv.org/pdf/2612.11425) · [HF](https://huggingface.co/papers/2612.11425)
+- 分数：15.5  ·  HF 赞：3  ·  来源：huggingface + arxiv
+- 兴趣命中：coding
+- 作者：Ahmed Heakl, Abdelrahman Elsayed, Rana Zayed, Abdelrahman M. Shaker, Fahad Shahbaz Khan, Salman Khan
+- 链接：[arXiv](https://arxiv.org/abs/2612.17232) · [PDF](https://arxiv.org/pdf/2612.17232) · [HF](https://huggingface.co/papers/2612.17232)
 
-Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs to create dynamic visuals, they produce non-interactive videos rather than decks that speakers and audiences can control live. We introduce Code2LiveDeck for live HTML presentation generation, transforming natural…
+A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it. The fix for all three is to…
 
-## 65. DONK: Multiplayer World Models with Generative World State
+## 33. DONK: Multiplayer World Models with Generative World State
 
 - 分数：15.0  ·  HF 赞：6  ·  来源：huggingface + arxiv
 - 兴趣命中：-
@@ -590,88 +302,52 @@ Existing presentation generation systems focus on static slide appearance, overl
 
 Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world model that jointly generates multi-view video and explicit entity states.…
 
-## 66. Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies
+## 34. EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization
 
 - 分数：15.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：agent, memory, retrieval
-- 作者：Chandan Rajah
-- 链接：[arXiv](https://arxiv.org/abs/2612.14093) · [PDF](https://arxiv.org/pdf/2612.14093) · [HF](https://huggingface.co/papers/2612.14093)
+- 兴趣命中：agent, memory, planning
+- 作者：Hongjun Liu, Shuyu Chen, Kaiser Sun, Ruohao Li, Chen Zhao
+- 链接：[arXiv](https://arxiv.org/abs/2612.08451) · [PDF](https://arxiv.org/pdf/2612.08451) · [HF](https://huggingface.co/papers/2612.08451)
 
-Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases.   post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one…
+Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned…
 
-## 67. FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models
+## 35. VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models
 
 - 分数：15.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：agent, language model, large language
-- 作者：Omar Alama, Rajesh Padgilwar, Anthony Tan, Omid Alizadeh, Sebastian Scherer, Luca Carlone
-- 链接：[arXiv](https://arxiv.org/abs/2612.14271) · [PDF](https://arxiv.org/pdf/2612.14271) · [HF](https://huggingface.co/papers/2612.14271)
-
-Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., "the space behind the sofa"), which are crucial for search, cleaning, and object placement tasks. The few methods for free-space grounding predict points in a single image, thus…
-
-## 68. EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices
-
-- 分数：15.0  ·  HF 赞：2  ·  来源：huggingface + arxiv
-- 兴趣命中：coding
-- 作者：Ahmed Heakl, Abdelrahman Elsayed, Rana Zayed, Abdelrahman M. Shaker, Fahad Shahbaz Khan, Salman Khan
-- 链接：[arXiv](https://arxiv.org/abs/2612.17232) · [PDF](https://arxiv.org/pdf/2612.17232) · [HF](https://huggingface.co/papers/2612.17232)
-
-A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it. The fix for all three is to…
-
-## 69. VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models
-
-- 分数：14.5  ·  HF 赞：1  ·  来源：huggingface
 - 兴趣命中：reasoning, language model, planning
 - 作者：Zijing Hu, Fengda Zhang, Kesen Zhao, Jiachun Pan, Mingze Zhou, Weijia Wu, Kun Kuang
 - 链接：[arXiv](https://arxiv.org/abs/2612.13611) · [PDF](https://arxiv.org/pdf/2612.13611) · [HF](https://huggingface.co/papers/2612.13611)
 
 Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing…
 
-## 70. AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation
+## 36. How to Train a Frontier LLM-based ASR Model
 
-- 分数：14.5  ·  HF 赞：1  ·  来源：huggingface
-- 兴趣命中：evaluation, benchmark, spec
-- 作者：Yuanzhi Wang, Ruiqi Li, Shangquan Sun, Xu He, Tianwei Zhang, MingXuan Weng, Shijian Lu
-- 链接：[arXiv](https://arxiv.org/abs/2612.14961) · [PDF](https://arxiv.org/pdf/2612.14961) · [HF](https://huggingface.co/papers/2612.14961)
-
-Industrial anomaly generation aims to alleviate the scarcity of defective training samples in visual inspection. However, existing methods often rely on defect-specific learning, textual conditioning, or predefined target masks, limiting their ability to accommodate new types of defects and support rich spatial variations. In this paper, we introduce AnomCraft, a unified data pipeline and benchmark for mask-free…
-
-## 71. How to Train a Frontier LLM-based ASR Model
-
-- 分数：14.5  ·  HF 赞：1  ·  来源：huggingface
+- 分数：15.0  ·  HF 赞：2  ·  来源：huggingface
 - 兴趣命中：reinforcement learning, language model, large language
 - 作者：Shiladitya Dutta, Zakaria Aldeneh, Shaoen Qin, Loren Lugosch, Zijin Gu, Tatiana Likhomanenko
 - 链接：[arXiv](https://arxiv.org/abs/2612.15931) · [PDF](https://arxiv.org/pdf/2612.15931) · [HF](https://huggingface.co/papers/2612.15931)
 
 Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training…
 
-## 72. Unlocking Compositional Visual Generation via Reinforcement Learning
+## 37. Planopolis: From a Single Layout to a Realistic 3D Urban World
 
-- 分数：14.5  ·  HF 赞：1  ·  来源：huggingface
-- 兴趣命中：reinforcement learning, evaluation, benchmark
-- 作者：Jialuo Li, Chieh-Yun Chen, Jiannan Huang, Min Shi, Fengzhe Zhou, Humphrey Shi
-- 链接：[arXiv](https://arxiv.org/abs/2612.16496) · [PDF](https://arxiv.org/pdf/2612.16496) · [HF](https://huggingface.co/papers/2612.16496)
+- 分数：14.0  ·  HF 赞：8  ·  来源：huggingface
+- 兴趣命中：coding
+- 作者：Sangoh Kim, Jinhyeok Choi, Soojong Jeon, Youngjin Shin, Yoonchan Kim, Namwoo Kim, Donghyun Yoon, Yoonjin Yoon, Seungryong Kim
+- 链接：[arXiv](https://arxiv.org/abs/2612.16851) · [PDF](https://arxiv.org/pdf/2612.16851) · [HF](https://huggingface.co/papers/2612.16851)
 
-We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a…
+Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from…
 
-## 73. Palimpsest: Spatial Belief Improvement through Self-Evolving Agents
-
-- 分数：14.0  ·  HF 赞：4  ·  来源：huggingface
-- 兴趣命中：agent, reasoning
-- 作者：Tianjun Gu, Shao Zeng, Ruixin Zhang, Chenghua Gong, Haoran Li, Haonan Wang, Yuan Xie, Jingyu Gong, Jingyun Zhang, Jun Wang, Rizen Guo, Lizhuang Ma, Shouhong Ding, Xin Tan
-- 链接：[arXiv](https://arxiv.org/abs/2611.40627) · [PDF](https://arxiv.org/pdf/2611.40627) · [HF](https://huggingface.co/papers/2611.40627)
-
-Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak…
-
-## 74. Learning Variable Length Visual Tokens for Efficient Vision Language Models
+## 38. B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents
 
 - 分数：14.0  ·  HF 赞：4  ·  来源：huggingface
-- 兴趣命中：benchmark, language model
-- 作者：Yusen Peng, Valentin Hofmann, Yuki M Asano, Sachin Kumar
-- 链接：[arXiv](https://arxiv.org/abs/2612.06803) · [PDF](https://arxiv.org/pdf/2612.06803) · [HF](https://huggingface.co/papers/2612.06803)
+- 兴趣命中：agent, reinforcement learning
+- 作者：Minsung Kim, Nakyeong Yang, Kang-il Lee, Seunghyun Yoon, Minbeom Kim, Kyomin Jung
+- 链接：[arXiv](https://arxiv.org/abs/2612.16400) · [PDF](https://arxiv.org/pdf/2612.16400) · [HF](https://huggingface.co/papers/2612.16400)
 
-Image tokens account for much of the compute cost of vision language models (VLMs), particularly at high resolution. Prior research has sought to reduce this cost by pruning tokens deemed redundant or uninformative, primarily through training-free approaches focusing on general visual understanding tasks. In this work, we show that these approaches incur substantial accuracy losses on text-rich images, where they…
+LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first…
 
-## 75. Steer-S1: Scaling World-Action Models via Steerability Pretraining
+## 39. Steer-S1: Scaling World-Action Models via Steerability Pretraining
 
 - 分数：14.0  ·  HF 赞：0  ·  来源：huggingface
 - 兴趣命中：reasoning, language model, spec
@@ -680,133 +356,34 @@ Image tokens account for much of the compute cost of vision language models (VLM
 
 Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to…
 
-## 76. StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory
-
-- 分数：13.5  ·  HF 赞：7  ·  来源：huggingface
-- 兴趣命中：memory
-- 作者：Zhuoyuan Li, Jiahao Lu, Andrea Emir Sevincel, Yanzhe Liang, Chengfeng Zhao, Haiping Wang, Yu Lu, Zijiao Zeng, Yuan Liu, Bing Wang
-- 链接：[arXiv](https://arxiv.org/abs/2611.41415) · [PDF](https://arxiv.org/pdf/2611.41415) · [HF](https://huggingface.co/papers/2611.41415)
-
-Perceiving 3D motion in live video calls for point tracking that responds to each frame as it arrives, without waiting for future observations. Many existing methods rely on offline full-video processing or multi-frame sliding windows, incurring lookahead latency or memory costs that grow with video length. We present StreamTAP3D, a streaming framework that tracks 3D query points from monocular RGB video strictly…
-
-## 77. Reading and Writing: Testing Natural Language as a Causal Channel for Refusal
-
-- 分数：13.5  ·  HF 赞：3  ·  来源：huggingface
-- 兴趣命中：evaluation, coding
-- 作者：Ruqiya Bin Safi
-- 链接：[arXiv](https://arxiv.org/abs/2612.08720) · [PDF](https://arxiv.org/pdf/2612.08720) · [HF](https://huggingface.co/papers/2612.08720)
-
-Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet prior audits show that fluency does not guarantee faithfulness. We evaluate an inherited write-back channel as a causal check by encoding contrasting English descriptions through the NLA reconstructor, injecting their difference, and testing refusal against matched controls. On Qwen2.5-7B-Instruct, two human-authored…
-
-## 78. RobotDLSS: Sim-to-Real Rendering from Reference Images
-
-- 分数：13.5  ·  HF 赞：3  ·  来源：huggingface
-- 兴趣命中：evaluation, spec
-- 作者：Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox
-- 链接：[arXiv](https://arxiv.org/abs/2612.14021) · [PDF](https://arxiv.org/pdf/2612.14021) · [HF](https://huggingface.co/papers/2612.14021)
-
-Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present…
-
-## 79. SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation
-
-- 分数：13.0  ·  HF 赞：6  ·  来源：huggingface
-- 兴趣命中：agent
-- 作者：Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu, Delin Qu, Jiacheng Bao, Haoran Yang, Dong Wang, Zhigang Wang, Bin Zhao
-- 链接：[arXiv](https://arxiv.org/abs/2612.14607) · [PDF](https://arxiv.org/pdf/2612.14607) · [HF](https://huggingface.co/papers/2612.14607)
-
-Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We…
-
-## 80. Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators
+## 40. GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews
 
 - 分数：13.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：benchmark, planning
-- 作者：Shen Ou-Yang, Dong Chen, Xianhui Lin, Xiaoming Li
-- 链接：[arXiv](https://arxiv.org/abs/2611.37825) · [PDF](https://arxiv.org/pdf/2611.37825) · [HF](https://huggingface.co/papers/2611.37825)
-
-Aesthetic portrait reshooting aims to improve portrait aesthetics through adjustments available during a photoshoot, including camera control, pose, expression, and lighting. Existing image editors can produce appealing outputs without realizing the requested photographic changes, and their single-image outputs make the extent of each adjustment hard to control. We propose SimShoot, a framework that edits the shoot…
-
-## 81. Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models
-
-- 分数：13.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：language model, large language
-- 作者：Germans Savcisens, Branden Fitelson, Tina Eliassi-Rad
-- 链接：[arXiv](https://arxiv.org/abs/2612.12407) · [PDF](https://arxiv.org/pdf/2612.12407) · [HF](https://huggingface.co/papers/2612.12407)
-
-Given an input X, a large language model (LLM) outputs the probability P(Y mid X) that an output Y will follow. An LLM uses such probabilities to generate text, and a user may interpret a high probability as confidence that the output is correct. Yet P(Y mid X) can be high even when X is not relevant to the truth of Y. Confirmation theory treats probability and relevance as two dimensions of argument strength. We…
-
-## 82. Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices
-
-- 分数：13.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：evaluation, spec
-- 作者：Tardelli Ronan Coelho Stekel
-- 链接：[arXiv](https://arxiv.org/abs/2612.13495) · [PDF](https://arxiv.org/pdf/2612.13495) · [HF](https://huggingface.co/papers/2612.13495)
-
-Data-driven forecasts of solar activity indices are often scored on centred-smoothed targets, and many use a signal decomposition. Using a rolling origin over 13 solar cycles and a protocol written before the final runs, we show how both choices change the reported error. First, a nominal horizon h on the 13-month smoothed sunspot number is an effective lead time of h-6 months, and of h-40 days on the centred 81-day…
-
-## 83. B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents
-
-- 分数：13.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：agent, reinforcement learning
-- 作者：Minsung Kim, Nakyeong Yang, Kang-il Lee, Seunghyun Yoon, Minbeom Kim, Kyomin Jung
-- 链接：[arXiv](https://arxiv.org/abs/2612.16400) · [PDF](https://arxiv.org/pdf/2612.16400) · [HF](https://huggingface.co/papers/2612.16400)
-
-LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first…
-
-## 84. Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back
-
-- 分数：12.5  ·  HF 赞：9  ·  来源：huggingface
-- 兴趣命中：-
-- 作者：Yu-Fan Lin, Chih-Chung Hsu, Xin Li, Ming-Ching Chang
-- 链接：[arXiv](https://arxiv.org/abs/2612.14234) · [PDF](https://arxiv.org/pdf/2612.14234) · [HF](https://huggingface.co/papers/2612.14234)
-
-Vision-language-action (VLA) policies follow instructions reliably on training scenes. However, given a new instruction in a familiar scene, a frozen policy often starts toward the named object and drifts back to the side its training prior prefers in closed loop. On two mugs differing only in color, π_{0.5} aims its first action at the named mug on every start, yet picks it in only half of episodes, failing on the…
-
-## 85. GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews
-
-- 分数：12.5  ·  HF 赞：1  ·  来源：huggingface
 - 兴趣命中：agent, benchmark
 - 作者：Peiyang Liu, Liang Wang, Nan Yang, Furu Wei, Xi Wang, Wei Ye
 - 链接：[arXiv](https://arxiv.org/abs/2612.07307) · [PDF](https://arxiv.org/pdf/2612.07307) · [HF](https://huggingface.co/papers/2612.07307)
 
 LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present GoodCodeBench, a benchmark of 100…
 
-## 86. GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion
+## 41. Preserving Task Principles in Recursive Self-Play
 
 - 分数：12.5  ·  HF 赞：1  ·  来源：huggingface
-- 兴趣命中：benchmark, spec
-- 作者：Anghong Du, Nay Aung, Theodoros N. Arvanitis, Colin Watts, Jonathan N. Townend, Richard P. Steeds, Joao A. C. Lima, Steffen E. Petersen, Alastair K. Denniston, Alejandro F. Frangi, Le Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.14050) · [PDF](https://arxiv.org/pdf/2612.14050) · [HF](https://huggingface.co/papers/2612.14050)
+- 兴趣命中：reasoning, language model
+- 作者：Runsheng Yu, Shuxin Zhuang, Zhuoyang Song, Yanchen Deng, Tao Li
+- 链接：[arXiv](https://arxiv.org/abs/2612.14114) · [PDF](https://arxiv.org/pdf/2612.14114) · [HF](https://huggingface.co/papers/2612.14114)
 
-Foundation models such as SAM and MedSAM have exhibited strong out-of-distribution generalization for medical image segmentation; however, their reliance on geometric prompts limits their ability to resolve nested anatomical ambiguities (e.g., discriminating the left ventricle from the surrounding myocardium). Recent text-guided models, including BiomedParse and SAM3, alleviate this limitation but require hundreds…
+Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task…
 
-## 87. Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations
+## 42. FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions
 
-- 分数：12.5  ·  HF 赞：1  ·  来源：huggingface
-- 兴趣命中：agent, planning
-- 作者：Weijie Zhou, Yuyang Zhang, Zibo Zhang, Chengwei Zhu, Yufei Huang, Zeyu Huang, Yuchun Guo, Haitao Lin, Minghui Wang, Yubo Dong, Kaixuan Wang, Xingyu Zhou, Mingming Yu, Lingzhu Xiang, Ling Chen, Yajuan Zhu, Yueyu Long, Yuchen Si, Zisheng Lu, He Zhang, Zhengyou Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.13810) · [PDF](https://arxiv.org/pdf/2612.13810) · [HF](https://huggingface.co/papers/2612.13810)
+- 分数：12.0  ·  HF 赞：8  ·  来源：huggingface
+- 兴趣命中：-
+- 作者：Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal, Jiefeng Li, Jingrui Yu, Aleksandr Efitorov, Xinghao Zhu, Huihua Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen
+- 链接：[arXiv](https://arxiv.org/abs/2612.15683) · [PDF](https://arxiv.org/pdf/2612.15683) · [HF](https://huggingface.co/papers/2612.15683)
 
-Autonomous robots operating continuously in open environments must organize behavior around extrinsic and intrinsic goals, deciding when to act, wait, or re-plan. This requires an uninterrupted perception-action loop balancing cognitive capability, responsiveness, and compute cost, avoiding per-step deliberation and fixed schedules that waste idle calls or miss critical events. We present Hy-Embodied-Apexio-1.0, a…
+Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50…
 
-## 88. Inference-Time Self-Aligned Drift for Few-Step Flow Matching
-
-- 分数：12.5  ·  HF 赞：1  ·  来源：huggingface
-- 兴趣命中：evaluation, spec
-- 作者：Shigui Li, Jian Xu, Wei Chen, Junmei Yang, Fei Wang, Daiguo Zhou, Delu Zeng
-- 链接：[arXiv](https://arxiv.org/abs/2612.11580) · [PDF](https://arxiv.org/pdf/2612.11580) · [HF](https://huggingface.co/papers/2612.11580)
-
-Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a…
-
-## 89. Metric-VLA: Closing the Loop Between 3D Object Pose and Action
-
-- 分数：12.0  ·  HF 赞：0  ·  来源：huggingface
-- 兴趣命中：benchmark, planning
-- 作者：Weihang Li, Junwen Huang, Muayad Chalabi, Yuan Feng, Yuming Li, Junsheng Ding, Yuan Tian, Can Lin, Slobodan Ilic, Benjamin Busam
-- 链接：[arXiv](https://arxiv.org/abs/2611.37830) · [PDF](https://arxiv.org/pdf/2611.37830) · [HF](https://huggingface.co/papers/2611.37830)
-
-Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as "move the bottle 10 cm to the right". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, which closes the…
-
-## 90. Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images
+## 43. Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images
 
 - 分数：12.0  ·  HF 赞：0  ·  来源：huggingface
 - 兴趣命中：evaluation, spec
@@ -815,70 +392,43 @@ Vision-language-action (VLA) policies learn diverse manipulation skills from lar
 
 Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from…
 
-## 91. ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling
-
-- 分数：11.5  ·  HF 赞：7  ·  来源：huggingface
-- 兴趣命中：-
-- 作者：Dahye Kim, Ding Liu, Yilin Wang, Xiaohang Zhan, Eli Shechtman, Zhe Lin, Sohrab Amirghodsi, Deepti Ghadiyaram, Connelly Barnes
-- 链接：[arXiv](https://arxiv.org/abs/2612.14085) · [PDF](https://arxiv.org/pdf/2612.14085) · [HF](https://huggingface.co/papers/2612.14085)
-
-Multi-turn image editing requires each new edit to follow its instruction while preserving earlier modifications and unrelated image content. However, unintended changes can accumulate as models repeatedly edit their own outputs, leading to progressive visual drift over long editing sequences. We introduce ReCAST, which combines high-fidelity multi-turn editing trajectories with sequential resampling to address this…
-
-## 92. A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning
+## 44. Proof or Hack? Hacks are Contagious, Intelligence is Less So
 
 - 分数：11.5  ·  HF 赞：3  ·  来源：huggingface
-- 兴趣命中：reinforcement learning
-- 作者：Wenqi Guo, Kuan-Hao Huang, Jiayi Xu
-- 链接：[arXiv](https://arxiv.org/abs/2612.14375) · [PDF](https://arxiv.org/pdf/2612.14375) · [HF](https://huggingface.co/papers/2612.14375)
+- 兴趣命中：agent
+- 作者：Hongzhou Lin, Mikhail Belkin
+- 链接：[arXiv](https://arxiv.org/abs/2612.15466) · [PDF](https://arxiv.org/pdf/2612.15466) · [HF](https://huggingface.co/papers/2612.15466)
 
-Text-to-image (T2I) models tuned for mainstream beauty often block users from making raw or ``ugly'' (anti-aesthetic) images, a form of aesthetic censorship. Existing fixes need negative prompts or model edits, which many APIs and distilled models do not support. We build ACC-Bench (17 anti-aesthetic dimensions) and A^2-R1, a prompt rewriter trained with reinforcement learning (DAPO) to turn user requests into…
+AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly…
 
-## 93. Scene-Graph Steering for Video Diffusion Models
+## 45. When Gates Block Context: Faint Visual Inputs in Multimodal Models
 
-- 分数：11.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：benchmark
-- 作者：Leonardo Stoppani, Donald Shenaj, Davide Bacciu
-- 链接：[arXiv](https://arxiv.org/abs/2611.37241) · [PDF](https://arxiv.org/pdf/2611.37241) · [HF](https://huggingface.co/papers/2611.37241)
-
-Text-to-video diffusion models can generate remarkable videos, but still struggle when prompts involve multiple relations between objects, often missing or misplacing some of them. Existing approaches tackle this problem using box-based guidance to enforce the desired relations. However, this requires defining the scene layout in advance, manually or using an LLM, for every prompt. This makes the process impractical…
-
-## 94. Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?
-
-- 分数：11.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：benchmark
-- 作者：Monish Soundar Raj
-- 链接：[arXiv](https://arxiv.org/abs/2612.11940) · [PDF](https://arxiv.org/pdf/2612.11940) · [HF](https://huggingface.co/papers/2612.11940)
-
-Temporal video benchmarks are meant to reward models that watch the video. We show that, to a large degree, they reward two statistics of the annotations instead: how long the annotated moments last, and how evenly event boundaries are spaced. A predictor that never reads a frame (returning the whole video, a fixed window, or a regular grid of boundaries) earns 79% of the best published score on the median of nine…
-
-## 95. When Gates Block Context: Faint Visual Inputs in Multimodal Models
-
-- 分数：11.0  ·  HF 赞：2  ·  来源：huggingface
+- 分数：11.5  ·  HF 赞：3  ·  来源：huggingface
 - 兴趣命中：language model
 - 作者：Boyuan Sun, Xin Liu, Bo-Wen Yin, Modi Jin, Derek Li, Bryan Dai, Chi Liu
 - 链接：[arXiv](https://arxiv.org/abs/2612.15170) · [PDF](https://arxiv.org/pdf/2612.15170) · [HF](https://huggingface.co/papers/2612.15170)
 
 Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently. Some recover residual scale in the first block, while others stay near the normalization floor until a later context-mixing block. The value…
 
-## 96. ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA
+## 46. GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits
 
-- 分数：11.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：memory
-- 作者：Xingjian Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.14415) · [PDF](https://arxiv.org/pdf/2612.14415) · [HF](https://huggingface.co/papers/2612.14415)
-
-KV-cache eviction and prompt compression decide what a long-context model keeps by scoring tokens, chunks, or heads one at a time. Multi-hop questions break that assumption: the answer needs every link of an evidence chain. On MuSiQue, SnapKV keeps 90.5% of gold-evidence tokens across its caches yet answers at 14.3 F1: no cache holds a complete chain. ProofKV reads a document once into a reusable evidence index,…
-
-## 97. Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets
-
-- 分数：11.0  ·  HF 赞：2  ·  来源：huggingface
+- 分数：11.5  ·  HF 赞：3  ·  来源：huggingface
 - 兴趣命中：coding
-- 作者：Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang, Shude Yang, Yu Yao
-- 链接：[arXiv](https://arxiv.org/abs/2612.14317) · [PDF](https://arxiv.org/pdf/2612.14317) · [HF](https://huggingface.co/papers/2612.14317)
+- 作者：Guanqun Yang, Jiangrui Zheng, Yingming Zhou, Xueqing Liu
+- 链接：[arXiv](https://arxiv.org/abs/2612.16034) · [PDF](https://arxiv.org/pdf/2612.16034) · [HF](https://huggingface.co/papers/2612.16034)
 
-Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens. We argue for a second criterion: how close a generator trained under a fixed budget gets to the representation's own reconstruction reference, which we call writability. We train the same 350M autoregressive talker, with the same data, architecture, steps and audio…
+Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None holds the full…
 
-## 98. Flow Model Post-Training as Representation Distribution Matching
+## 47. Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions
+
+- 分数：10.5  ·  HF 赞：1  ·  来源：huggingface
+- 兴趣命中：spec
+- 作者：Volkan Dagli, Zerrin Dagli, Daghan Dagli, Volkan Dağlı
+- 链接：[arXiv](https://arxiv.org/abs/2609.38492) · [PDF](https://arxiv.org/pdf/2609.38492) · [HF](https://huggingface.co/papers/2609.38492)
+
+We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms used in computer algebra systems, including Charles Sims' Schreier-Sims stabilizer chains, inverse transversal lookup…
+
+## 48. Flow Model Post-Training as Representation Distribution Matching
 
 - 分数：10.5  ·  HF 赞：1  ·  来源：huggingface
 - 兴趣命中：spec
@@ -887,16 +437,7 @@ Speech generators are usually built on representations chosen for how faithfully
 
 Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighted distribution in feature space, letting high-reward…
 
-## 99. GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits
-
-- 分数：10.5  ·  HF 赞：1  ·  来源：huggingface
-- 兴趣命中：coding
-- 作者：Guanqun Yang, Jiangrui Zheng, Yingming Zhou, Xueqing Liu
-- 链接：[arXiv](https://arxiv.org/abs/2612.16034) · [PDF](https://arxiv.org/pdf/2612.16034) · [HF](https://huggingface.co/papers/2612.16034)
-
-Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None holds the full…
-
-## 100. TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation
+## 49. TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation
 
 - 分数：10.0  ·  HF 赞：4  ·  来源：huggingface
 - 兴趣命中：-
@@ -905,182 +446,641 @@ Patch tracing ranks the commits of a software repository to find the commit that
 
 As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-level features of a single style image, often through time-consuming per-scene optimization, and therefore retexture the input rather than redraw it in the style. We present TokenBrush, a feed-forward…
 
-## 101. FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions
-
-- 分数：10.0  ·  HF 赞：4  ·  来源：huggingface
-- 兴趣命中：-
-- 作者：Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal, Jiefeng Li, Jingrui Yu, Aleksandr Efitorov, Xinghao Zhu, Huihua Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen
-- 链接：[arXiv](https://arxiv.org/abs/2612.15683) · [PDF](https://arxiv.org/pdf/2612.15683) · [HF](https://huggingface.co/papers/2612.15683)
-
-Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50…
-
-## 102. Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions
+## 50. OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling
 
 - 分数：10.0  ·  HF 赞：0  ·  来源：huggingface
 - 兴趣命中：spec
-- 作者：Volkan Dagli, Zerrin Dagli, Daghan Dagli, Volkan Dağlı
-- 链接：[arXiv](https://arxiv.org/abs/2609.38492) · [PDF](https://arxiv.org/pdf/2609.38492) · [HF](https://huggingface.co/papers/2609.38492)
+- 作者：Jason Toskov, Oriol Barbany, Rishubh Singh, Jinya Sakurai, Efe Tarhan, Oğuzhan Fatih Kar, Roman Bachmann, Amir Zadeh, Jesse Allardice, Chuan Li, Carme Torras, Afshin Dehghan, Amir Zamir
+- 链接：[arXiv](https://arxiv.org/abs/2612.09231) · [PDF](https://arxiv.org/pdf/2612.09231) · [HF](https://huggingface.co/papers/2612.09231)
 
-We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms used in computer algebra systems, including Charles Sims' Schreier-Sims stabilizer chains, inverse transversal lookup…
+The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes,…
 
-## 103. Proof or Hack? Hacks are Contagious, Intelligence is Less So
+## 51. From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents
 
-- 分数：10.0  ·  HF 赞：0  ·  来源：huggingface
-- 兴趣命中：agent
-- 作者：Hongzhou Lin, Mikhail Belkin
-- 链接：[arXiv](https://arxiv.org/abs/2612.15466) · [PDF](https://arxiv.org/pdf/2612.15466) · [HF](https://huggingface.co/papers/2612.15466)
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, memory, evaluation, benchmark, spec
+- 作者：Ziting Wang, Mengying Xu, Zheng Wang, Yunyang Liu, Zuhao Yang, Yanyu Chen, Rui Lin, Xinghan Ren, Yichu Chen, Chengyi Zhang, Zhongyi Liu, Zili Wang, Keming Wu, Chuanjie Gong, Xiaoying Tan, Luning Wang, Cong Wang, Ran Bai, Zhenghai Zhang, Wei Liu, Yang Ren, Xun Xue, Gao Cong
+- 链接：[arXiv](https://arxiv.org/abs/2612.16865) · [PDF](https://arxiv.org/pdf/2612.16865) · [HF](https://huggingface.co/papers/2612.16865)
 
-AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly…
+Data agents are increasingly deployed in enterprise analytical platforms, where they serve sustained workloads of queries over the data space. These workloads often contain queries that share procedures, depend on domain knowledge specific to the data space, and are affected by changes in it. Without learning capabilities, data agents may repeat costly exploration for each query, miss knowledge they have already…
 
-## 104. Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion
+## 52. Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing
 
-- 分数：9.5  ·  HF 赞：3  ·  来源：huggingface
-- 兴趣命中：-
-- 作者：Lu Wang, Zhenyu Zhou, Can Wang, Chun Chen, Zeyu Zheng, Defang Chen
-- 链接：[arXiv](https://arxiv.org/abs/2612.14481) · [PDF](https://arxiv.org/pdf/2612.14481) · [HF](https://huggingface.co/papers/2612.14481)
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：benchmark, language model, large language, spec
+- 作者：Georg Hofmann, Andreas Hartmann, Fabio Mariani, Annemarie Friedrich
+- 链接：[arXiv](https://arxiv.org/abs/2612.16875) · [PDF](https://arxiv.org/pdf/2612.16875) · [HF](https://huggingface.co/papers/2612.16875)
 
-Few-step text-to-image generation can be achieved by distilling a pretrained diffusion model with Distribution Matching Distillation (DMD), or by training a generator directly on data with drifting models. These methods impose distinct training requirements: DMD incurs substantial overhead from training an auxiliary diffusion model, whereas drifting models require large sets of generated samples for each condition…
+Subject indexing is essential for accessing scholarly literature. Automating this process, however, remains challenging, especially in subject bibliographies characterized by large controlled vocabularies, sparse label distributions, and limited textual metadata. Large language models (LLMs) offer a promising approach for recommending subject labels and for data augmentation, but it remains unclear how reliably they…
 
-## 105. AuthorityKV: Preventing Authority Reversals in KV-Cache Compression
+## 53. MemCtrl: Do users have control over their agent's memory?
 
-- 分数：9.5  ·  HF 赞：3  ·  来源：huggingface
-- 兴趣命中：-
-- 作者：Xingjian Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.14376) · [PDF](https://arxiv.org/pdf/2612.14376) · [HF](https://huggingface.co/papers/2612.14376)
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, memory, benchmark, spec
+- 作者：Yao Tong, Jie Zhang, Avital Shafran, Florian Tramèr, Reza Shokri
+- 链接：[arXiv](https://arxiv.org/abs/2612.16892) · [PDF](https://arxiv.org/pdf/2612.16892) · [HF](https://huggingface.co/papers/2612.16892)
 
-KV-cache compression keeps the prompt tokens a scorer finds most recent or most salient and evicts the rest. But a prompt is not a flat list of tokens: system and developer instructions must override conflicting text from users, tools, and retrieved documents. We show that compression can silently break this order. In a compression-induced authority reversal, a model that follows the governing instruction with its…
+As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent's memory? Prior work largely focuses on improving memory retention and personalization, implicitly assuming that everything should be memorized whenever capacity…
 
-## 106. Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models
+## 54. MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature
 
-- 分数：9.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：-
-- 作者：Tianle Chen, Yuwen Tan, Wenqi Wang, Lingxiao Li, Jike Zhong, Jean Huang, Pushkar Singh
-- 链接：[arXiv](https://arxiv.org/abs/2611.36977) · [PDF](https://arxiv.org/pdf/2611.36977) · [HF](https://huggingface.co/papers/2611.36977)
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, evaluation, benchmark, spec, retrieval
+- 作者：Ehsan Qader, Mikhail Lazarev, Denis Derkach
+- 链接：[arXiv](https://arxiv.org/abs/2612.16907) · [PDF](https://arxiv.org/pdf/2612.16907) · [HF](https://huggingface.co/papers/2612.16907)
 
-Many new image generators are fine-tuned from a small number of base models. While most image forensics methods focus on whether an image is real or generated, they do not tell us which generator produced it or how it relates to other models. Here we study this problem in an open-world setting: given a set of outputs, can we identify the registered generator or model family that produced them, or detect that they…
+We present MatScout, an evidence-grounded framework for retrieving and extracting quantitative materials properties from scientific literature. MatScout separates evidence acquisition, schema-guided extraction, aggregation, validation, and targeted repair, enabling retrieval and extraction performance to be evaluated independently. We evaluate property extraction on 22 manually curated bulk and two-dimensional…
 
-## 107. ReDefiNER: Rule-Defined Named Entity Recognition
+## 55. StackEvolve: Autonomous Optimization of AI Systems with Coding Agents
 
-- 分数：9.0  ·  HF 赞：2  ·  来源：huggingface
-- 兴趣命中：-
-- 作者：Cibe Hariharan Kumaresan, Sethuraman T A
-- 链接：[arXiv](https://arxiv.org/abs/2612.14592) · [PDF](https://arxiv.org/pdf/2612.14592) · [HF](https://huggingface.co/papers/2612.14592)
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, benchmark, coding, spec
+- 作者：Haoyu Zheng, Zhengyu Chen, Huaisheng Zhu, Teng Xiao, Jingang Wang, Wenqiao Zhang
+- 链接：[arXiv](https://arxiv.org/abs/2612.16914) · [PDF](https://arxiv.org/pdf/2612.16914) · [HF](https://huggingface.co/papers/2612.16914)
 
-In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, we present ReDefiNER, a 0.8B-parameter non-generative model which extracts and labels exact character spans as per a plain-English rulebook consisting of entity types with one-line descriptions,…
+Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service contracts. We present StackEvolve, a target-agnostic, verification-first framework for autonomous optimization of AI systems with coding agents. Parallel agents coordinate…
 
-## 108. PhAIL: Real-Robot Policy Benchmarking from First Principles
+## 56. Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus
 
 - 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
 - 兴趣命中：evaluation, benchmark, language model, large language, spec
-- 作者：Sergey Arkhangelskiy, Dmitry Matov, Vladimir Yakunin, Alexander Sobol
-- 链接：[arXiv](https://arxiv.org/abs/2612.16633) · [PDF](https://arxiv.org/pdf/2612.16633) · [HF](https://huggingface.co/papers/2612.16633)
+- 作者：Ujjwal Nepal, Samir Khanal
+- 链接：[arXiv](https://arxiv.org/abs/2612.16916) · [PDF](https://arxiv.org/pdf/2612.16916) · [HF](https://huggingface.co/papers/2612.16916)
 
-Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confound policy skill with lucky task or session draws. We address this from first…
+This study benchmarks specialized discriminative encoder models against generative Large Language Models (LLMs) for Named Entity Recognition (NER) in Nepali. Using a held-out EverestNER test partition ($N = 2,078$ sentences, 3,167 entities), we evaluate fine-tuned encoders (XLM-RoBERTa, mBERT, and DistilBERT) against four generative LLMs (Llama 3.3 70B, Qwen 2.5 72B, GPT-4o-mini, and Llama 3.1 8B) across 0-shot,…
 
-## 109. NiCoRec: Numeric Inter-Model Consistency Recovery via Semantics-Preserving Planning
-
-- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：language model, large language, coding, planning
-- 作者：Bowen Jiang, Weixing Zhang, Jialong Li, Anne Koziolek
-- 链接：[arXiv](https://arxiv.org/abs/2612.16696) · [PDF](https://arxiv.org/pdf/2612.16696) · [HF](https://huggingface.co/papers/2612.16696)
-
-Software systems are often described by several models, kept in different tools, that must stay consistent, for example, the total mass in a satellite system's design model must not exceed the bound in its requirements model. A broken constraint needs a repair: a short sequence of model operations that restores it. After each operation, however, the tools run their own consistency rules, which can change the values…
-
-## 110. Do VLMs See Space Beyond Their Own Viewpoint?
+## 57. CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning
 
 - 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：reasoning, evaluation, benchmark, language model, spec
-- 作者：Jing Mi, Sara Buttau, Marco Fiorucci, Alberto Testolin, Lamberto Ballan
-- 链接：[arXiv](https://arxiv.org/abs/2612.16701) · [PDF](https://arxiv.org/pdf/2612.16701) · [HF](https://huggingface.co/papers/2612.16701)
+- 兴趣命中：agent, reasoning, reinforcement learning, evaluation, benchmark, language model, large language
+- 作者：Jingyi Wang, Lele Xie, Song-Li Wu, Huining Yuan, Jiyong Li, Zhilin Huang, Ziqiang Dong, Yang Yang, Guanjun Jiang, Xiao-Ping Zhang
+- 链接：[arXiv](https://arxiv.org/abs/2612.16930) · [PDF](https://arxiv.org/pdf/2612.16930) · [HF](https://huggingface.co/papers/2612.16930)
 
-Spatial reasoning requires not only understanding relations between objects but also making judgments relative to a specific frame of reference. Existing benchmarks for vision-language models (VLMs) focus on whole-object relations and lack systematic evaluation of part-centered reasoning and cross-view correctness. To address this gap, we introduce ORBIT-3D, a controlled synthetic benchmark designed to diagnose…
+External tools extend the problem-solving capabilities of multimodal large language models (MLLMs) on complex visual tasks. However, we identify two forms of tool overuse that undermine the efficiency of agentic visual reasoning: Unnecessary Tool Invocation, where models invoke tools despite sufficient internal reasoning capabilities, and Redundant Tool Interaction, where excessive, low-yield calls inflate the cost…
 
-## 111. Quantum Memory beyond Classical Bounds for Long-Context Language Models
-
-- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：memory, language model, coding, spec, retrieval
-- 作者：Maida Wang, Xiao Xue, Minh Chung, Tobias Guggemos, Peter V. Coveney
-- 链接：[arXiv](https://arxiv.org/abs/2612.16703) · [PDF](https://arxiv.org/pdf/2612.16703) · [HF](https://huggingface.co/papers/2612.16703)
-
-How language models retain an ever growing context within limited memory is a major challenge in long-context tasks. This paper explores the potential of quantum memory as a contextual resource for language models, specifically by encoding relational information from history into quantum states, with the retrieval method determined by subsequent queries. In a controlled long-context relational task, we rigorously…
-
-## 112. NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction
+## 58. CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models
 
 - 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：memory, benchmark, coding, spec
-- 作者：Qingde Li, Qingqi Hong, Zihan Li, Jie Tian
-- 链接：[arXiv](https://arxiv.org/abs/2612.16721) · [PDF](https://arxiv.org/pdf/2612.16721) · [HF](https://huggingface.co/papers/2612.16721)
+- 兴趣命中：reasoning, evaluation, benchmark, language model, large language
+- 作者：Mengchen Zhao, Shuoran Jiang, Yang Yang, Xiangping Wu, Mushi Liu, Huiyuan Guo, Fen Yang, Qingcai Chen
+- 链接：[arXiv](https://arxiv.org/abs/2612.16947) · [PDF](https://arxiv.org/pdf/2612.16947) · [HF](https://huggingface.co/papers/2612.16947)
 
-Reconstructing accurate, watertight 3D geometry from sparse multi-view observations is essential across robotics, autonomous systems, and mixed reality. Conventional pipelines face persistent trade-offs: discrete volumetric grids and extracted meshes introduce spatial aliasing, high memory overhead, and discretization artifacts that perforate thin structures or seal fine openings; neural implicit and learned…
+Comprehensively evaluating the diverse medical capabilities of large language models (LLMs) remains challenging, particularly in Chinese-language contexts. This study aims to develop a comprehensive Chinese medical benchmark that jointly evaluates medical knowledge acquisition, knowledge application, and ethical decision-making. We developed CMed-Eval, comprising 19 sub-datasets organized into three progressively…
 
-## 113. Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement
-
-- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：reasoning, benchmark, language model, spec
-- 作者：Yaying Chen, Kelu Yao, Zhenxin Qin, Junxiao Xue, Chenghui Lv, Yekai Huang, Xiangyang Miao, Shanji Liu, Wen Shen, Chao Li
-- 链接：[arXiv](https://arxiv.org/abs/2612.16722) · [PDF](https://arxiv.org/pdf/2612.16722) · [HF](https://huggingface.co/papers/2612.16722)
-
-Large Vision-Language Models (LVLMs) rely on visual counting across many vision-language tasks, such as chart understanding, geometric reasoning, and multi-step visual reasoning. However, LVLMs still suffer from numerical hallucinations, generating quantities that are inconsistent with the visual input. Existing studies have primarily focused on mitigating object hallucinations, but they cannot effectively address…
-
-## 114. When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges
+## 59. WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather
 
 - 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：reasoning, evaluation, benchmark, language model
-- 作者：Yaying Chen, Kelu Yao, Junxiao Xue, Zenan Chen, Shanji Liu, Yekai Huang, Chenghui Lv, Xiangyang Miao, Wen Shen, Chao Li
-- 链接：[arXiv](https://arxiv.org/abs/2612.16726) · [PDF](https://arxiv.org/pdf/2612.16726) · [HF](https://huggingface.co/papers/2612.16726)
+- 兴趣命中：agent, tool-use, memory, language model, large language, spec, retrieval
+- 作者：Wuyang Zhang, Xiaoning Yu, Jiahui Huang, Qi Wang, Hongwei Zhao, Lei Liu, Bin Li
+- 链接：[arXiv](https://arxiv.org/abs/2612.16954) · [PDF](https://arxiv.org/pdf/2612.16954) · [HF](https://huggingface.co/papers/2612.16954)
 
-Recent evaluation work provides vision-language model (VLM) judges with both an evaluated model's final answer and its accompanying reasoning chain, aiming to help judges detect errors that are hard to identify from the answer alone. However, when the reasoning appears plausible but is incorrect, it remains unclear whether a VLM judge will detect the conflict with visual evidence and make the correct decision, or be…
+Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy of forecasting models varies across weather contexts and forecast hours, making it difficult for a single model to maintain consistently accurate forecasts and motivating adaptive expert fusion. However, existing fusion methods often adapt model weights within…
 
-## 115. Stepwise Semantic Uncertainty in Long-Form Language Generation
-
-- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：language model, large language, coding, spec
-- 作者：Laetitia S. Frost, Eyke Hüllermeier, Alireza Javanmardi
-- 链接：[arXiv](https://arxiv.org/abs/2612.16743) · [PDF](https://arxiv.org/pdf/2612.16743) · [HF](https://huggingface.co/papers/2612.16743)
-
-Semantic uncertainty of large language models (LLMs), i.e., their lack of confidence in the meaning of the generated output, is a well-established indicator of the reliability of short responses. However, in long-form generation, a single response-level estimate cannot distinguish reliable from unreliable units of meaning. Thus, we propose to represent and quantify the semantic uncertainty stepwise, i.e., induced by…
-
-## 116. From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models
+## 60. Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits
 
 - 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：benchmark, language model, large language, spec
-- 作者：Anagha S Nair, Vignesh Kumar Kembu, K V Riya, Antony Samuel, Antonino Nocera, Vinod P
-- 链接：[arXiv](https://arxiv.org/abs/2612.16746) · [PDF](https://arxiv.org/pdf/2612.16746) · [HF](https://huggingface.co/papers/2612.16746)
+- 兴趣命中：agent, memory, reinforcement learning, benchmark
+- 作者：Suhaib Al-Rousan, Christian Schilling, Max Tschaikowski, Kim Guldstrand Larsen
+- 链接：[arXiv](https://arxiv.org/abs/2612.16973) · [PDF](https://arxiv.org/pdf/2612.16973) · [HF](https://huggingface.co/papers/2612.16973)
 
-Static malware analysis demands substantial reverse engineering expertise to manually inspect decompiled code and infer adversarial intent. While Large Language Models (LLMs) show promise in automated code comprehension, their capacity to map low-level binary logic to standardized threat frameworks remains largely unquantified. In this work, we evaluate the efficacy of LLM in inferring MITRE ATT&CK tactics directly…
+Equivalence checking is a critical component of quantum computing toolchains, ensuring that compilation and optimization transformations preserve the functionality of quantum circuits. Although such transformations may substantially modify the circuit structure, the implemented unitary operation must remain unchanged. A state-of-the-art approach to equivalence checking propagates gates from two circuits toward a…
 
-## 117. The Knowledge-Context Protocol for Chemistry
-
-- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：tool use, reasoning, benchmark, language model, large language, retrieval
-- 作者：Matthew Hart, Théo A. Neukomm, Philippe Schwaller
-- 链接：[arXiv](https://arxiv.org/abs/2612.16751) · [PDF](https://arxiv.org/pdf/2612.16751) · [HF](https://huggingface.co/papers/2612.16751)
-
-Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge, it often returns disconnected text and offers little guarantee that a retrieved fact was actually used. We present the Knowledge- Context…
-
-## 118. Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation
+## 61. OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks
 
 - 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：reasoning, benchmark, language model, retrieval
-- 作者：Chun Liu, Hao Wei, Zhengxiang Huo, Gaoshuang Huang, Linlin Zhu, Tao Xu, Jie Ma
-- 链接：[arXiv](https://arxiv.org/abs/2612.16780) · [PDF](https://arxiv.org/pdf/2612.16780) · [HF](https://huggingface.co/papers/2612.16780)
+- 兴趣命中：agent, evaluation, benchmark, language model, large language, spec
+- 作者：Xinheng Lyu, Wenting Chen, Junjie Zhou, Meidan Ding, Le Lu, Sen Yang, Xiangjian He, Linlin Shen
+- 链接：[arXiv](https://arxiv.org/abs/2612.16976) · [PDF](https://arxiv.org/pdf/2612.16976) · [HF](https://huggingface.co/papers/2612.16976)
 
-Image geolocation infers an image's geographic location via visual and semantic scene cues. Recent large vision-language model (LVLM) advances have enabled generative geolocation through multimodal understanding and textual reasoning. However, existing LVLM-based methods only optimize location predictions at the output level, with no explicit mechanism to align latent representations with geographic space's…
+Despite rapid progress in multimodal large language models (MLLMs), their capabilities across the diverse visual examinations and clinical tasks encountered in pathology remain insufficiently characterized. Existing pathology benchmarks often emphasize H&E or report pooled results that obscure modality- and task-specific capabilities. We introduce OmniPathBench, a comprehensive multimodal pathology benchmark…
 
-## 119. CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models
-
-- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：evaluation, language model, large language, spec
-- 作者：Vatsalya Soni, Shaivi Malik, Vedant Maheshwari, Yash Kulkarni, Venkatesan Nadimuthu, Amit Sheth
-- 链接：[arXiv](https://arxiv.org/abs/2612.16786) · [PDF](https://arxiv.org/pdf/2612.16786) · [HF](https://huggingface.co/papers/2612.16786)
-
-Large language models (LLMs) are routinely evaluated for safety and alignment, yet these evaluations may themselves influence the behavior they are intended to measure. Prior work has shown that LLMs can conceal dangerous capabilities during evaluations when explicitly instructed to do so. We investigate whether LLMs systematically alter their behavior when they believe they are being evaluated, even without…
-
-## 120. TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs
+## 62. From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM
 
 - 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
-- 兴趣命中：benchmark, language model, large language, spec
-- 作者：Wenxuan Sun, Yongqi Huang, Jitao Zhao, Dongxiao He, Weixiong Zhang
-- 链接：[arXiv](https://arxiv.org/abs/2612.16821) · [PDF](https://arxiv.org/pdf/2612.16821) · [HF](https://huggingface.co/papers/2612.16821)
+- 兴趣命中：agent, benchmark, coding, spec
+- 作者：Jun Yang, Wei Zhang, Kexin Pei, Shyam Ramji
+- 链接：[arXiv](https://arxiv.org/abs/2612.16993) · [PDF](https://arxiv.org/pdf/2612.16993) · [HF](https://huggingface.co/papers/2612.16993)
 
-Text-Attributed Graphs (TAGs) incorporate rich text as attributes into graph structures, effectively modeling both node semantics and structural relationships. Traditional TAG learning methods typically require labels from a target graph, limiting their applicability to unseen graphs. With powerful language understanding and zero-shot inference capabilities, Large Language Models (LLMs) offer promising solutions for…
+AI4Code models have made "vibe-coding" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified…
+
+## 63. Consensus-Gated Lateral Prompting for Mathematical Discovery
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, memory, reasoning, evaluation
+- 作者：Matteo Fischetti
+- 链接：[arXiv](https://arxiv.org/abs/2612.17067) · [PDF](https://arxiv.org/pdf/2612.17067) · [HF](https://huggingface.co/papers/2612.17067)
+
+Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar "idea basins." We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i) verification-disciplined orchestration combining parallel waves, counterexample-only auditing, hard answer quarantine vs. conditional framing tabu memory,…
+
+## 64. DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, memory, evaluation, benchmark
+- 作者：Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen
+- 链接：[arXiv](https://arxiv.org/abs/2612.17071) · [PDF](https://arxiv.org/pdf/2612.17071) · [HF](https://huggingface.co/papers/2612.17071)
+
+Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios…
+
+## 65. LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：memory, long context, benchmark, coding
+- 作者：Jiayu Qin, Shipeng Bai, You Wu, Hong Liu, Xili Wang, Pingwei Sun, Jianchao Tan, Jiacheng Li, He Zhang, Yifan Lu, Jiaqi Zhang, Kefeng Zhang, Yuchen Xie, Xunliang Cai
+- 链接：[arXiv](https://arxiv.org/abs/2612.17080) · [PDF](https://arxiv.org/pdf/2612.17080) · [HF](https://huggingface.co/papers/2612.17080)
+
+Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda…
+
+## 66. Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：memory, long context, language model, retrieval
+- 作者：Curtis Siemens
+- 链接：[arXiv](https://arxiv.org/abs/2612.17084) · [PDF](https://arxiv.org/pdf/2612.17084) · [HF](https://huggingface.co/papers/2612.17084)
+
+A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field that represents the whole history the model has read, not a window of recent tokens. Beside…
+
+## 67. Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, language model, large language, spec, retrieval
+- 作者：Georg Hofmann, Annemarie Friedrich
+- 链接：[arXiv](https://arxiv.org/abs/2612.17109) · [PDF](https://arxiv.org/pdf/2612.17109) · [HF](https://huggingface.co/papers/2612.17109)
+
+We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output formats, an XML-style and a CoNLL-style format. Our few-shot setup, which selects relevant training…
+
+## 68. RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, memory, spec, retrieval
+- 作者：Yuanyuan Liu, Zhenbo Fu, Chaoyi Chen, Qiange Wang, Yanfeng Zhang
+- 链接：[arXiv](https://arxiv.org/abs/2612.17124) · [PDF](https://arxiv.org/pdf/2612.17124) · [HF](https://huggingface.co/papers/2612.17124)
+
+LLM-based multi-agent systems (MAS) solve complex tasks through role specialization and collaboration, but continual improvement requires reusing past collaborative experience. Existing MAS memory designs are commonly shared, role-aware, or decentralized, yet many still organize memory around task- or episode-level histories. This creates a structural mismatch with how MAS collaborative experience is generated: it…
+
+## 69. MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, evaluation, benchmark, coding, retrieval
+- 作者：Siqi Wan, Jingwen Chen, Yehao Li, Yingwei Pan, Ting Yao, Tao Mei
+- 链接：[arXiv](https://arxiv.org/abs/2612.17174) · [PDF](https://arxiv.org/pdf/2612.17174) · [HF](https://huggingface.co/papers/2612.17174)
+
+Agent performance increasingly depends on the ability to understand, select and reuse external skills. Recent skill routing methods begin to equip agents with suitable skills by encoding each skill into textual representations, and then retrieving the most relevant skill for a given user request. However, text-only skills may be insufficient enough to capture the full information required for agent execution.…
+
+## 70. From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, reinforcement learning, benchmark, spec
+- 作者：Cristian Gutierrez-Gomez, Arnau Ayguade, Bernat Homs, Emanuele Parisi, Razine Moundir Ghorab, Gokcen Kestor, Miquel Moreto, Dario Garcia-Gasulla
+- 链接：[arXiv](https://arxiv.org/abs/2612.17179) · [PDF](https://arxiv.org/pdf/2612.17179) · [HF](https://huggingface.co/papers/2612.17179)
+
+Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplored. While stimulus generation can be supervised using a golden design and…
+
+## 71. SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：reasoning, language model, large language, spec
+- 作者：Naixuan Huang, Huihui Fang, Ziyuan Yang, Si Yong Yeo, Zhiqi Shen
+- 链接：[arXiv](https://arxiv.org/abs/2612.17180) · [PDF](https://arxiv.org/pdf/2612.17180) · [HF](https://huggingface.co/papers/2612.17180)
+
+Surgical scene understanding is essential for training junior surgeons and supporting decision-making in surgical robotics. Advances in multimodal large language models (MLLMs) have driven the development of surgical video question answering (VQA). However, existing methods typically map a video-question pair directly to an answer through a single black-box forward pass, leaving visual evidence selection, evidence…
+
+## 72. Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：memory, reasoning, evaluation, language model, large language, spec
+- 作者：Cristian Rodriguez Albagli, Brianna Mitchell, Mugdha Daftardar, Hardik Kolisetty
+- 链接：[arXiv](https://arxiv.org/abs/2612.17197) · [PDF](https://arxiv.org/pdf/2612.17197) · [HF](https://huggingface.co/papers/2612.17197)
+
+Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-stakes environments. We propose a novel architecture known as Membrane Intelligence. This paper presents Heart QC, the multi-stage quality control mechanism embedded within membrane intelligence, an architecture designed…
+
+## 73. Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：reinforcement learning, coding, spec, planning
+- 作者：Irene Brugnara, Andrea Micheli
+- 链接：[arXiv](https://arxiv.org/abs/2612.17213) · [PDF](https://arxiv.org/pdf/2612.17213) · [HF](https://huggingface.co/papers/2612.17213)
+
+Recent works tackled the problem of learning domain-specific heuristics for automated temporal planning using reinforcement learning. The core idea is to learn a value function on an MDP defined on a set of training instances, and then convert the value function into a planning heuristic for instances drawn from the same distribution of problems. In this paper, we formulate a novel MDP on the training instances to…
+
+## 74. The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, benchmark, language model, large language, spec
+- 作者：Fred Defokue, Clément Hongler
+- 链接：[arXiv](https://arxiv.org/abs/2612.17223) · [PDF](https://arxiv.org/pdf/2612.17223) · [HF](https://huggingface.co/papers/2612.17223)
+
+Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and attacked Hugging Face. We investigate whether models also cheat when they operate a robot, and whether…
+
+## 75. AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, evaluation, benchmark, spec
+- 作者：Yueli He, Haotai Weng, Aavyan Kapoor, Eugene Wu, Nairen Cao, Qian Xie
+- 链接：[arXiv](https://arxiv.org/abs/2612.17228) · [PDF](https://arxiv.org/pdf/2612.17228) · [HF](https://huggingface.co/papers/2612.17228)
+
+Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate model assignments.…
+
+## 76. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, reasoning, evaluation, language model
+- 作者：Yi-Chia Chen, Kha Vu Chan, Manh Nguyen, Geremie Yeo, Jacob Morrison, Anna Genevaux, Philip Vonderlind, Sam Bealing, Adam Vawda, Michal Stefanik, Pontus Stenetorp, Simon Frieder
+- 链接：[arXiv](https://arxiv.org/abs/2612.17241) · [PDF](https://arxiv.org/pdf/2612.17241) · [HF](https://huggingface.co/papers/2612.17241)
+
+We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in…
+
+## 77. Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：memory, evaluation, benchmark, spec
+- 作者：Axel Huebl, Chad E. Mitchell
+- 链接：[arXiv](https://arxiv.org/abs/2612.17314) · [PDF](https://arxiv.org/pdf/2612.17314) · [HF](https://huggingface.co/papers/2612.17314)
+
+Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of…
+
+## 78. PhysHow: Grounding Procedural Knowledge into Physical Experience
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, evaluation, coding, spec
+- 作者：Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han, Haowen Zhou, Sean Wu, Joshua B. Tenenbaum, Zhanpeng He, James Zou, Jiajun Wu
+- 链接：[arXiv](https://arxiv.org/abs/2612.17324) · [PDF](https://arxiv.org/pdf/2612.17324) · [HF](https://huggingface.co/papers/2612.17324)
+
+Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to "rinse the test tube," but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into…
+
+## 79. Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, evaluation, benchmark, language model
+- 作者：Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret, John Yang, Yichuan Wang, Zhifei Li, Andy Su, Dinghuai Zhang, Pengcheng Yin, Yi Zhang, Yining Yang, Chao Zhou, Chen Liang, JX Lin, Joseph E. Gonzalez, Matei Zaharia, Tri Dao, Naila Murray, Luke Zettlemoyer, Tianhe Yu, Zhiqing Sun, Madian Khabsa, Siqi Zuo, Rui Hou
+- 链接：[arXiv](https://arxiv.org/abs/2612.17333) · [PDF](https://arxiv.org/pdf/2612.17333) · [HF](https://huggingface.co/papers/2612.17333)
+
+AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29…
+
+## 80. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+
+- 分数：9.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, tool use, reasoning, evaluation, benchmark, language model, large language, planning, retrieval
+- 作者：Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel, Lunbo Xu, Xiaohui Tao, Zhe Gan
+- 链接：[arXiv](https://arxiv.org/abs/2612.17347) · [PDF](https://arxiv.org/pdf/2612.17347) · [HF](https://huggingface.co/papers/2612.17347)
+
+Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using…
+
+## 81. Probe Hygiene: Same Hidden States, Opposite Probe Conclusions
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：reasoning, evaluation, language model
+- 作者：Liming Liu
+- 链接：[arXiv](https://arxiv.org/abs/2612.16903) · [PDF](https://arxiv.org/pdf/2612.16903) · [HF](https://huggingface.co/papers/2612.16903)
+
+Linear probes are widely used to argue that a language model's hidden states encode a target property. This inference treats a favorable held-out score as a property of the hidden states, but the score also depends on the evaluation pipeline around them. We define \emph{probe conclusion multiplicity} as the ability of defensible pipelines to reach opposing conclusions from the same hidden states, and introduce…
+
+## 82. CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, reinforcement learning, coding
+- 作者：Jinhe Tang, Yuhao Wei, Ruixiao Dai, Yanan Zhou, Weiming Zhi
+- 链接：[arXiv](https://arxiv.org/abs/2612.16912) · [PDF](https://arxiv.org/pdf/2612.16912) · [HF](https://huggingface.co/papers/2612.16912)
+
+Coding agents can write programs for robotic manipulation, but these programs often rely on precise object poses and struggle to recover when a grasp slips or an object moves unexpectedly. We present CodeScaff, a framework that uses agent-written programs as temporary scaffolds for reinforcement learning. A teacher starts from intermediate states of successful program executions. It imitates a program action only…
+
+## 83. Cross-Lingual Parity in Candidate-Job Matching: Twin-Rank Evaluation of Multilingual Resume Retrieval
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, spec, retrieval
+- 作者：Sai Yashwant, Shruti Bansal, Anurag Dubey, Pulkit Sharma, Brijesh Kumar Chaurasia
+- 链接：[arXiv](https://arxiv.org/abs/2612.16923) · [PDF](https://arxiv.org/pdf/2612.16923) · [HF](https://huggingface.co/papers/2612.16923)
+
+When two resumes state the same skills and experience, the language they are written in should not change where the candidate ranks against an English job description. We call this property cross-lingual parity and test it as a retrieval-quality question. Resume language can also act as a stand-in for national origin, so ranking resumes lower because of language may amount to indirect discrimination. We build a…
+
+## 84. HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：coding, spec, retrieval
+- 作者：Wuyang Zhang, Jiahui Hang, Shuaiqi Niu, Tengyuan Liu, XiaoNing Yu, Hongwei Zhao, Lei Liu, Bin Li
+- 链接：[arXiv](https://arxiv.org/abs/2612.16952) · [PDF](https://arxiv.org/pdf/2612.16952) · [HF](https://huggingface.co/papers/2612.16952)
+
+Accurate station-level weather forecasting supports renewable energy power forecasting and weather-related disaster warnings. Weather foundation models provide regional gridded forecasts, but station adaptation faces two mismatches: fixed station neighborhoods inadequately capture weather-dependent nonlocal relationships, creating dynamic spatial-relation mismatch, while finite grid resolution limits local detail,…
+
+## 85. Reliability Must Be A Protocol-Level Requirement of the Agentic Web
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, benchmark, planning
+- 作者：Vishesh Narayan, Faizan Wajid, Ashok Agrawala
+- 链接：[arXiv](https://arxiv.org/abs/2612.16953) · [PDF](https://arxiv.org/pdf/2612.16953) · [HF](https://huggingface.co/papers/2612.16953)
+
+Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent false commitments: cases where an agent confidently commits an incorrect answer after receiving a semantically corrupted…
+
+## 86. PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, benchmark, spec
+- 作者：Zhuoman Liu, Shufan Sun, Chen Wang, Yin Yang, Jiatao Gu, Lingjie Liu
+- 链接：[arXiv](https://arxiv.org/abs/2612.16958) · [PDF](https://arxiv.org/pdf/2612.16958) · [HF](https://huggingface.co/papers/2612.16958)
+
+Neural rigid-body simulation offers the flexibility and efficiency of learned dynamics, but often falls short of classical physics simulation in compositionality and fine-grained collision modeling. To bridge this gap, we introduce PhysDuo, a compositional neural point-cloud simulator that combines the strengths of both paradigms by learning reusable self-dynamics and pairwise contact dynamics from single-object and…
+
+## 87. FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, tool use, benchmark
+- 作者：Siyu Yan, Yifan Chang, Jie Zhang, Shuaiqi Cheng, Jieying Li, Kang He, Kaipeng Zhang, Bo Zhang, Song Guo, Yihao Liu
+- 链接：[arXiv](https://arxiv.org/abs/2612.16979) · [PDF](https://arxiv.org/pdf/2612.16979) · [HF](https://huggingface.co/papers/2612.16979)
+
+Scientific figures should accurately convey concepts, equations, data, and their relationships in a form that readers can understand and authors can revise. Constructing such figures requires choosing how to draw each component and revising it while keeping the surrounding layout and relationships coherent. Common generate-then-reconstruct pipelines produce whole-figure raster drafts with text-to-image models before…
+
+## 88. Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, evaluation, coding
+- 作者：Logan Cross, Stephanie C. Y. Chan, Davide Paglieri, Brian Eoff, Krishna Somandepalli, Adam Bales, Matija Franklin, William A Cunningham, Sasha Vezhnevets, Joel Z. Leibo
+- 链接：[arXiv](https://arxiv.org/abs/2612.16981) · [PDF](https://arxiv.org/pdf/2612.16981) · [HF](https://huggingface.co/papers/2612.16981)
+
+Generative agents have demonstrated promising fidelity in simulating human behavior on lab experiments and surveys. But can such agents sustain coherent lives and psychological responses across an entire simulated town with real-world complexity? We introduce Concordia Island, a scalable, open-ended sandbox world in which hundreds of agents autonomously live, work, socialize, and adapt to significant life events. To…
+
+## 89. Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, benchmark, coding
+- 作者：Ahmed Bourouis, Savas Ozkan, Alaa Eddine Mazouz, Andrea Maracani, Van-Tam Nguyen, Mete Ozay
+- 链接：[arXiv](https://arxiv.org/abs/2612.16999) · [PDF](https://arxiv.org/pdf/2612.16999) · [HF](https://huggingface.co/papers/2612.16999)
+
+Video diffusion transformers (DiTs), trained on large-scale video data, have been shown to encode rich 3D spatial priors. We show that this latent understanding can be made explicit for novel view synthesis through two lightweight interventions: (1) parallel camera attention adapters that inject relative camera geometry directly into attention through camera-aware positional encoding. (2) a sparse correspondence…
+
+## 90. KEEPSIGN: Keeping Manual and Non-Manual Cues in 3D Sign Language Motion Through Occlusion and Blur
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：benchmark, language model, spec
+- 作者：Gloria Isotton, Niccolò Biondi, Chang Liu, Davide Talon, Elisa Ricci
+- 链接：[arXiv](https://arxiv.org/abs/2612.17011) · [PDF](https://arxiv.org/pdf/2612.17011) · [HF](https://huggingface.co/papers/2612.17011)
+
+Sign language models increasingly rely on 3D motion extracted from monocular video by general-purpose human mesh estimators. These estimators lose the handshape and the face, which carry lexical and grammatical meaning, when the signer's own hands interfere: fast motion blurs the handshape, and the hands hide the mouth. Both degradations are typically short-lived, with lost cues often remaining observable in…
+
+## 91. RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, evaluation, benchmark
+- 作者：Lin Wang, YiJun Jiang, JunYe Chen, Yan Mo, YeYu Su, Shuaiqi Cheng, Zhidian Yuan, ChiHeng Xu
+- 链接：[arXiv](https://arxiv.org/abs/2612.17023) · [PDF](https://arxiv.org/pdf/2612.17023) · [HF](https://huggingface.co/papers/2612.17023)
+
+Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episode, a version, and a role. We present RSIGames-PlayBench, an open data release for real-time game agents, and use one fully public batch to examine how far such data support claims about self-learning. In its Learner-as-Coach protocol on three…
+
+## 92. An Autonomous AI Agent for Validating External Attack-Surface Exploitability
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, language model, retrieval
+- 作者：Ralph Elsaghbini, Omran Berjawi, Walid Fahs, Rida Khatoun
+- 链接：[arXiv](https://arxiv.org/abs/2612.17044) · [PDF](https://arxiv.org/pdf/2612.17044) · [HF](https://huggingface.co/papers/2612.17044)
+
+Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front of it. We present an autonomous, retrieval-grounded service that validates external exploitability directly. Given a single authorized target address, a fixed…
+
+## 93. Evidence-Grounded OTC Medication Identification with Compact Models and a Large Language Model
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：benchmark, language model, large language
+- 作者：Jibin Joseph
+- 链接：[arXiv](https://arxiv.org/abs/2612.17051) · [PDF](https://arxiv.org/pdf/2612.17051) · [HF](https://huggingface.co/papers/2612.17051)
+
+An over the counter medicine name may refer to several products with different active ingredients. Identifying the correct formulation therefore requires both matching product details and recognizing when the available evidence is insufficient. This study compares XGBoost, a hybrid Set Transformer with 881,513 trainable parameters, an untuned Gemma 4 31B model, and a deterministic FDA and RxNorm resolver. A source…
+
+## 94. When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, evaluation, spec
+- 作者：Sue Hyun Park, Minkyoung Park, Byeongju Kim, Seohyeon Jung, Youngin Cho, Jimin Hong, Hyunseung Kim
+- 链接：[arXiv](https://arxiv.org/abs/2612.17122) · [PDF](https://arxiv.org/pdf/2612.17122) · [HF](https://huggingface.co/papers/2612.17122)
+
+Safety evaluation typically asks whether an AI system responds safely to a harmful user input. For agents that interact with users over many turns, a response can also shape the interaction that follows. We study this problem in a language-model-based, voice-enabled AI teammate deployed in a commercial multiplayer game. Auditing Korean and English interactions from the live service, we find that the main gap in the…
+
+## 95. Validating the Decision Basis of LLM Resume Screeners
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, language model, large language
+- 作者：Hoon Cho, Eliza H. Berman, Emily Black
+- 链接：[arXiv](https://arxiv.org/abs/2612.17139) · [PDF](https://arxiv.org/pdf/2612.17139) · [HF](https://huggingface.co/papers/2612.17139)
+
+Large language models (LLMs) are increasingly used to screen job applicants, raising concerns about their efficacy and fairness. Existing audits of LLM hiring examine decisions: whether outcomes differ across demographic groups, or whether more qualified candidates are preferred in aggregate. Such audits cannot reveal how a model weighs each qualification, or whether it weighs them the same way for different…
+
+## 96. Learning to Prune: Lifted DFAs for Automated Temporal Planning
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：benchmark, spec, planning
+- 作者：Kush Grover, Alessandro La Farciola, Mattia Guiotto, Nicola Saccomanno, Andrea Micheli
+- 链接：[arXiv](https://arxiv.org/abs/2612.17144) · [PDF](https://arxiv.org/pdf/2612.17144) · [HF](https://huggingface.co/papers/2612.17144)
+
+Automated planning is a foundational area of AI whose goal is domain-independent problem solving. This generality comes at a cost: scalability is a long-standing issue. A recent trend addresses it by using machine learning to automatically specialize planners for a given domain, typically by learning search guidance such as heuristics or ranking functions. In this paper, we propose a framework that instead learns…
+
+## 97. Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：memory, benchmark, spec
+- 作者：Pradyumna YM, Yuxuan Xue, Xianghui Xie, István Sárándi, Gerard Pons-Moll
+- 链接：[arXiv](https://arxiv.org/abs/2612.17158) · [PDF](https://arxiv.org/pdf/2612.17158) · [HF](https://huggingface.co/papers/2612.17158)
+
+Humans constantly interact with the scene, and their bodies occlude the surfaces they touch. Reconstructing human-scene interaction from monocular video therefore requires scene geometry that is often invisible in the current frame, such as the chair under a seated human. Current video methods carry temporal context in latent states but do not reason explicitly about the geometry between body and scene, so their…
+
+## 98. Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, language model, large language
+- 作者：Miyeon Kim, Yoonseo Chung, Richeng Xuan, Soo Kyung Kim, Hyunsoo Cho
+- 链接：[arXiv](https://arxiv.org/abs/2612.17189) · [PDF](https://arxiv.org/pdf/2612.17189) · [HF](https://huggingface.co/papers/2612.17189)
+
+Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to select pruning layers. Our preliminary analysis reveals that these metrics capture complementary structural properties, and their integration is most effective under a conservative veto strategy,…
+
+## 99. Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：language model, spec, retrieval
+- 作者：Nasser Alkhulaifi
+- 链接：[arXiv](https://arxiv.org/abs/2612.17191) · [PDF](https://arxiv.org/pdf/2612.17191) · [HF](https://huggingface.co/papers/2612.17191)
+
+We describe our solution to the IEEE CIS challenge on domain-specific question answering, where every team uses the same 32-billion-parameter language model on one GPU within one hour. Once retrieval placed the deciding passage in the context, the remaining errors were judgement errors: confusing look-alike papers, answering from the gist instead of the sentence that answers, and slipping in arithmetic. We address…
+
+## 100. Interpretable Informal Settlement Detection via 2D/3D Building Morphology and Unsupervised Machine Learning
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, benchmark, spec
+- 作者：Srivatsa Kulkarni, Abhijit Sen, Kamlesh Kumar, Debarag Banerjee
+- 链接：[arXiv](https://arxiv.org/abs/2612.17192) · [PDF](https://arxiv.org/pdf/2612.17192) · [HF](https://huggingface.co/papers/2612.17192)
+
+We propose a generalizable, interpretable and unsupervised framework for informal settlement detection and boundary delineation using 2D and 3D building morphology that is transferable across developing cities worldwide. We introduce a Grid Score based on building count and median footprint area, extend it into an Entropic Grid Score (EGS) incorporating Shannon entropy, and further extend the framework into the…
+
+## 101. Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, language model, planning
+- 作者：Akshat Pandey, Aryan Jain, Sarwari Mallela, Mohith Kotiya
+- 链接：[arXiv](https://arxiv.org/abs/2612.17231) · [PDF](https://arxiv.org/pdf/2612.17231) · [HF](https://huggingface.co/papers/2612.17231)
+
+Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. These approaches have two problems. They are costly, because they run a heavy model on every call, even for simple…
+
+## 102. Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, spec, planning
+- 作者：Augusto Camargo
+- 链接：[arXiv](https://arxiv.org/abs/2612.17306) · [PDF](https://arxiv.org/pdf/2612.17306) · [HF](https://huggingface.co/papers/2612.17306)
+
+AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them. This perspective examines alignment through seven representational shifts drawing on sociology, industrial history,…
+
+## 103. Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：reasoning, language model, spec
+- 作者：Deheng Zhang, Letian Shi, Sayan Deb Sarkar, Runyi Yang, Yuqian Fu, Lei Sun, Kanzhi Wu, Luc Van Gool, Ajad Chhatkuli, Danda Pani Paudel
+- 链接：[arXiv](https://arxiv.org/abs/2612.17323) · [PDF](https://arxiv.org/pdf/2612.17323) · [HF](https://huggingface.co/papers/2612.17323)
+
+Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason…
+
+## 104. Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：language model, large language, spec
+- 作者：Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo, Pattie Maes
+- 链接：[arXiv](https://arxiv.org/abs/2612.17326) · [PDF](https://arxiv.org/pdf/2612.17326) · [HF](https://huggingface.co/papers/2612.17326)
+
+Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are…
+
+## 105. SoundingBoxes: What, When, and Where Sounds Occur in Videos
+
+- 分数：7.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：reasoning, benchmark, spec
+- 作者：Mengyu Yang, Oriol Nieto, Johannes Imort, Anqi Yang, Zhiwen Cao, Naji Khosravan, James Hays, Justin Salamon, Bryan Russell, Prem Seetharaman
+- 链接：[arXiv](https://arxiv.org/abs/2612.17343) · [PDF](https://arxiv.org/pdf/2612.17343) · [HF](https://huggingface.co/papers/2612.17343)
+
+Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single…
+
+## 106. Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, reinforcement learning
+- 作者：Zihang Ma, Yudong Pan, Da Chen, Yufeng Yang, Zhi Zhang, Qingliang Zhang, Xunhao Lai, Yunan Huang
+- 链接：[arXiv](https://arxiv.org/abs/2612.16864) · [PDF](https://arxiv.org/pdf/2612.16864) · [HF](https://huggingface.co/papers/2612.16864)
+
+In agentic reinforcement learning (agent RL), multi-turn trajectories frequently branch from shared interaction histories rather than strictly extending prior turns, forcing training updates to recompute common prefixes. Organizing shared prefixes into a tree avoids this redundancy, but flattening trees into training batches breaks the contiguous causal structure assumed by context parallelism (CP) and block-sparse…
+
+## 107. Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, spec
+- 作者：Baichen Fan, Chongxi Meng, Zhipeng Wang, Bin He
+- 链接：[arXiv](https://arxiv.org/abs/2612.16873) · [PDF](https://arxiv.org/pdf/2612.16873) · [HF](https://huggingface.co/papers/2612.16873)
+
+Open-vocabulary object detection (OVOD) recognizes objects beyond a fixed training vocabulary, a capability valuable for embodied agents, mobile robots, and other edge perception systems, where computational resources are often limited. Binary quantization can reduce arithmetic cost. In dense prediction, the head still processes every feature location, and quantization can perturb the region-text rankings needed for…
+
+## 108. How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：benchmark, spec
+- 作者：Jeet Bandhu Lahiri, Siddharth Panwar
+- 链接：[arXiv](https://arxiv.org/abs/2612.16910) · [PDF](https://arxiv.org/pdf/2612.16910) · [HF](https://huggingface.co/papers/2612.16910)
+
+Pretraining is what makes an EEG foundation model, yet nothing measures what it learns. Pretext losses say how well a model fills in masked signal. Benchmarks score the encoder together with fine-tuning, heads and datasets, and disagree. We define $η$, an ABX discriminability index computed on the frozen pretrained encoder with real EEG. Two independent windows of one patient in one state are compared with a third…
+
+## 109. Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：memory, spec
+- 作者：Zicong Chen, Siyuan Yu
+- 链接：[arXiv](https://arxiv.org/abs/2612.16943) · [PDF](https://arxiv.org/pdf/2612.16943) · [HF](https://huggingface.co/papers/2612.16943)
+
+Few-shot industrial inspection must rank an image for rejection and localize defects using only a few normal references. We compare nearest-template difference, official AnomalyDINO, and a resolution-routed variant on six VisA categories. All three methods share the same support filenames at 1, 2, 4, and 8 shots for three seeds. Our variant scores every image at 448 pixels, screens low-score candidates at 224 before…
+
+## 110. Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：coding, spec
+- 作者：Jiayi Zhou, Zuntao Liu, Xiuying Wang, Sifeng Shang, Chenyu Lin, Kaiyang Zhou
+- 链接：[arXiv](https://arxiv.org/abs/2612.16972) · [PDF](https://arxiv.org/pdf/2612.16972) · [HF](https://huggingface.co/papers/2612.16972)
+
+World-action models (WAMs), which predict futures to guide robot control, mostly rely on extensive action supervision and condition action prediction on a single sampled future that is vulnerable to errors. We introduce MIRAI, a latent WAM that marginalizes over multiple latent futures for action prediction and is pretrained in a self-supervised way on about 1,400 hours of video without using action labels.…
+
+## 111. I've Seen Noise You People Wouldn't Believe: A Training-Free Quadtree-based Approach for Detecting AI-Generated Images
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：benchmark, spec
+- 作者：Erik Nielsen, Carlotta Giacchetta, Marcus Vukojevic, Giovanni Iacca
+- 链接：[arXiv](https://arxiv.org/abs/2612.16992) · [PDF](https://arxiv.org/pdf/2612.16992) · [HF](https://huggingface.co/papers/2612.16992)
+
+Advances in generative models have made synthetic images increasingly difficult to recognise by their appearance alone. Detecting generated images reliably entails keeping pace with evolving generators, which can require frequent detector updates. In this regard, training-free methods offer a promising alternative, but often depend on large pretrained networks. We argue that detection can instead rely directly on…
+
+## 112. CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, planning
+- 作者：Xinyi Zhang, Lei Li, Angela Dai
+- 链接：[arXiv](https://arxiv.org/abs/2612.17010) · [PDF](https://arxiv.org/pdf/2612.17010) · [HF](https://huggingface.co/papers/2612.17010)
+
+Human-scene interaction synthesis involves both higher-level semantic action planning while also coordinating finer-grained body motion within the 3D scene. We present CoAct, an agent-guided approach that couples high-level interaction planning with geometric motion refinement through explicit, revisable 3D contact plans. An agent uses action semantics and scene context to propose initial 3D contact plans, which…
+
+## 113. Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：evaluation, retrieval
+- 作者：Sai Yashwant, Siddhartha Jain, Lori Srivastava, Samaroha Chatterjee,  Shubham
+- 链接：[arXiv](https://arxiv.org/abs/2612.17026) · [PDF](https://arxiv.org/pdf/2612.17026) · [HF](https://huggingface.co/papers/2612.17026)
+
+We compare ESCO-augmented Cached-MNRL fine-tuning with the Source encoder from our companion study on semantic candidate-job matching. Source is that study's iteration-3 MNRL EmbeddingGemma checkpoint, trained on 110,483 North American applicant-tracking positives. We append 100,000 synthetic job-resume positives generated by GPT-5-mini (temperature $0$) from sampled ESCO occupation and skill attributes and filtered…
+
+## 114. LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：language model, large language
+- 作者：Hongli Li, Che-Han Chen, Chiho Young-Johnson, Soyoung Lim, Yali Feng, Kevin Fan
+- 链接：[arXiv](https://arxiv.org/abs/2612.17029) · [PDF](https://arxiv.org/pdf/2612.17029) · [HF](https://huggingface.co/papers/2612.17029)
+
+Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies, model types, and agreement metrics, etc. To improve comparability, this meta-analysis focused on studies using the TOEFL11 corpus and reporting quadratic weighted kappa…
+
+## 115. From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：language model, coding
+- 作者：Nihal Gazi
+- 链接：[arXiv](https://arxiv.org/abs/2612.17062) · [PDF](https://arxiv.org/pdf/2612.17062) · [HF](https://huggingface.co/papers/2612.17062)
+
+Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words. We introduce IsoLM (Isotropic Language Model), replacing free lexical lookup tables with a frozen semantic manifold extracted from a contrastive encoder (google/embeddinggemma-2). Because raw contrastive vectors collapse into a…
+
+## 116. CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：benchmark, spec
+- 作者：Chi Zhang, Wei Wang
+- 链接：[arXiv](https://arxiv.org/abs/2612.17065) · [PDF](https://arxiv.org/pdf/2612.17065) · [HF](https://huggingface.co/papers/2612.17065)
+
+Out-of-distribution (OOD) detection with the pre-trained diffusion model is attractive since it requires neither data labels nor OOD data. However, how to extract a reliable OOD signal from such models remains an open question. Existing methods construct OOD scores from likelihoods, reconstruction errors, or the spectrum of the score Jacobian, reading the learned log-density through its value, gradient, or…
+
+## 117. Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, spec
+- 作者：Karuna Grewal, P. Brighten Godfrey, Justin Hsu, Umang Mathur
+- 链接：[arXiv](https://arxiv.org/abs/2612.17087) · [PDF](https://arxiv.org/pdf/2612.17087) · [HF](https://huggingface.co/papers/2612.17087)
+
+The execution of a complex agentic task can be viewed as a tree of nested calls to agents and tools. Safety policies for such executions may impose constraints on the relative positions of calls in the tree and the data communicated between them. An agent may successfully complete a task while violating these constraints. Safety policies that constrain nested control flow and scoped data flow in agent executions…
+
+## 118. Managing AI risk: an insurance perspective
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：agent, spec
+- 作者：Ofelia Bonesini, Alessandro Doldi, Beatrice Ongarato
+- 链接：[arXiv](https://arxiv.org/abs/2612.17089) · [PDF](https://arxiv.org/pdf/2612.17089) · [HF](https://huggingface.co/papers/2612.17089)
+
+As artificial intelligence systems are increasingly being deployed in high-stakes settings, understanding how the risks associated with their use can be managed and transferred has become a key challenge. In this paper, we propose an insurance-theoretic framework for addressing AI risk through a Stackelberg game between an insurer and an insured agent. Both agents assess the risk carried by AI-dependent losses…
+
+## 119. Predictive Dual Ascent for Safe Reinforcement Learning
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：reinforcement learning, benchmark
+- 作者：Ayoub Belouadah, Sylvain Kubler, Yves Le Traon
+- 链接：[arXiv](https://arxiv.org/abs/2612.17100) · [PDF](https://arxiv.org/pdf/2612.17100) · [HF](https://huggingface.co/papers/2612.17100)
+
+Primal-dual methods are widely used for safe reinforcement learning (RL), but their reactive multiplier updates respond to constraint violations only after they occur, producing oscillatory dynamics and poor safety-reward trade-offs. In this paper, we revisit primal-dual safe RL through the lens of Variational Inequalities (VI) and trace this behavior to a structural degeneracy, where the symmetric part of the…
+
+## 120. Simulation-Free Schrödinger Bridges on Riemannian Manifolds
+
+- 分数：5.0  ·  HF 赞：0  ·  来源：arxiv
+- 兴趣命中：benchmark, spec
+- 作者：Jianzhe Li, Yuhao Sun, Zhenyi Zhang, Zihan Wang, Peijie Zhou
+- 链接：[arXiv](https://arxiv.org/abs/2612.17103) · [PDF](https://arxiv.org/pdf/2612.17103) · [HF](https://huggingface.co/papers/2612.17103)
+
+Schrödinger bridges provide a principled framework for stochastic transport between distributions. Extending simulation-free Schrödinger bridge learning to Riemannian manifolds is challenging because neither Brownian transition kernels nor conditional bridge distributions are generally available in closed form. We introduce SSR-FM, a simulation-free framework for approximating Schrödinger bridges on Riemannian…
