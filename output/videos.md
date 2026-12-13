@@ -1,6 +1,6 @@
 # 每日 Agent 视频
 
-生成时间：2026-12-12 15:04 UTC  ·  共 25 条（近 7 天，已去 Shorts、按视频 ID 去重）
+生成时间：2026-12-13 13:51 UTC  ·  共 24 条（近 7 天，已去 Shorts、按视频 ID 去重）
 
 专注频道全收，泛 AI 频道只留标题或简介命中关键词的。关键词在 `videos.config.json`。
 
@@ -81,68 +81,68 @@ Divya Santhanam, an education engineer at LangChain, takes ten agent eval questi
 
 Usman Javaid, Group Chief AI Officer at Orange, one of the world's leading telecommunications operators, talks with Harrison Chase, Co-Founder and CEO of LangChain, about how Orange, which he says has more than 400 AI use cases in production, is approaching agents with an…
 
-## 12. How to Freelance in Tech Without Quitting Your 9-5
-
-- 频道：Dave Ebbelaar  ·  分数：5  ·  命中：agent, agents, coding agent
-- 链接：https://www.youtube.com/watch?v=Vh-PYa86ZBA
-
-Build your freelance career with me: https://go.datalumina.com/txFFXr4 🎙️ Get one free month of Glaido Pro: https://get.glaido.com/dave ⏱️ Timestamps 00:00 Intro 00:55 Am I allowed to freelance next to my job? 03:05 Stay in the dark 05:35 Two types of freelance work 07:11 How to…
-
-## 13. AI News: 5 Things That Blew My Mind This Week
+## 12. AI News: 5 Things That Blew My Mind This Week
 
 - 频道：Matt Wolfe  ·  分数：4  ·  命中：agent, agents, claude, skill
 - 链接：https://www.youtube.com/watch?v=4jnAd8OTUCg
 
 Hire your own team of agents with Hyperagent for free here: https://hyperagent.com/login?utm_source=youtube&utm_medium=influencer&utm_campaign=MATT Google's NanoBanana 3 and Midjourney V9 are here, and I'm putting both new AI image generators to the test! In this week's AI news,…
 
-## 14. How coding agents like Codex are expanding Netlify’s audience
+## 13. How coding agents like Codex are expanding Netlify’s audience
 
 - 频道：OpenAI  ·  分数：4  ·  命中：agent, agents, codex, coding agent
 - 链接：https://www.youtube.com/watch?v=q3b7xJ_6svY
 
 Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential…
 
-## 15. Adapting Web Applications for AI Agents
+## 14. Adapting Web Applications for AI Agents
 
 - 频道：DeepLearningAI  ·  分数：4  ·  命中：agent, agents, mcp, skill
 - 链接：https://www.youtube.com/watch?v=P63uTynf5kA
 
 Learn More: https://bit.ly/4jsDwqp AI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate. In our new short course, Adapting Web Applications for AI Agents, taught by Assaf Elovic and Liad…
 
-## 16. Audio and Video Understanding in GPT-6.3 Astra
+## 15. Audio and Video Understanding in GPT-6.3 Astra
 
 - 频道：OpenAI  ·  分数：3  ·  命中：agent, agents, codex
 - 链接：https://www.youtube.com/watch?v=DGDYHz6j2-8
 
 What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time.…
 
-## 17. GPT‑6.3 Astra Might be The Most Powerful Model Ever Released
+## 16. GPT‑6.3 Astra Might be The Most Powerful Model Ever Released
 
 - 频道：Nick Saraev  ·  分数：3  ·  命中：claude, codex, workflow
 - 链接：https://www.youtube.com/watch?v=DmQOx8Hm9FA
 
 🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about 💎 Get all course resources 100% free: https://skool.com/maker-zero/about ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands…
 
-## 18. The World's Shortest Course on Surviving the AI Economy
+## 17. The World's Shortest Course on Surviving the AI Economy
 
 - 频道：Nick Saraev  ·  分数：3  ·  命中：claude, workflow, skill
 - 链接：https://www.youtube.com/watch?v=-CpzxgwgSQg
 
 🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/worlds-shortest-course 💎 Get all course resources 100% free: https://go.nicksaraev.com/worlds-shortest-course-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth…
 
-## 19. How Sierra used Codex to test 100+ pull requests
+## 18. How Sierra used Codex to test 100+ pull requests
 
 - 频道：OpenAI  ·  分数：3  ·  命中：agent, agents, codex
 - 链接：https://www.youtube.com/watch?v=xs5EmF0Wg_g
 
 Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel…
 
-## 20. How FurtherAI builds AI agents for insurance with GPT-6
+## 19. How FurtherAI builds AI agents for insurance with GPT-6
 
 - 频道：OpenAI  ·  分数：3  ·  命中：agent, agents, workflow
 - 链接：https://www.youtube.com/watch?v=rS0mS78XcGY
 
 FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep…
+
+## 20. GPT-6.3 Astra Should Have Been Called GPT-7
+
+- 频道：Nick Saraev  ·  分数：2  ·  命中：claude, workflow
+- 链接：https://www.youtube.com/watch?v=C0xtVzL2gpw
+
+🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/gpt-6-3-2 💎 Original tweet w game:https://x.com/Dimillian/status/2131676819099361417 ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large…
 
 ## 21. 9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)
 
@@ -151,28 +151,21 @@ FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance.
 
 🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/people-using-nano 💎 Get all course resources 100% free: https://go.nicksaraev.com/people-using-nano-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've…
 
-## 22. AI Video Editing 1 Hour Course (+ how to make money with it)
-
-- 频道：Nick Saraev  ·  分数：2  ·  命中：claude, workflow
-- 链接：https://www.youtube.com/watch?v=5C_l4yBFeq8
-
-🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing 💎 Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've…
-
-## 23. GPT-6.3 Astra made this entire video
+## 22. GPT-6.3 Astra made this entire video
 
 - 频道：OpenAI  ·  分数：1  ·  命中：codex
 - 链接：https://www.youtube.com/watch?v=i-dwTuumiPA
 
 GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an…
 
-## 24. Build decision workflows with Decisions API
+## 23. Build decision workflows with Decisions API
 
 - 频道：OpenAI  ·  分数：1  ·  命中：workflow
 - 链接：https://www.youtube.com/watch?v=8Goad9DKtM0
 
 OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions…
 
-## 25. Now available: ChatGPT for Real Estate
+## 24. Now available: ChatGPT for Real Estate
 
 - 频道：OpenAI  ·  分数：1  ·  命中：agent
 - 链接：https://www.youtube.com/watch?v=5dsbNngehvs
