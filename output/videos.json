@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-13T13:51:40.338468+00:00",
-  "count": 24,
+  "generated_at": "2026-12-14T14:53:25.046726+00:00",
+  "count": 22,
   "videos": [
+    {
+      "id": "rOdwPZjrRAQ",
+      "title": "Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide",
+      "summary": "Engineers... Anthropic and OpenAI just cracked the fabric of modern software security. They won't tell us what their models found, but every major tech company unanimously issued one urgent warning: migrate to post quantum cryptography immediately. 🔥 Attackers are already harvesting your encrypted traffic right now to decrypt it later. The timeline didn't stay at 2029. Frontier AI models are finding flaws in classical encryption today, and what frontier models can do today, cheap workhorse model",
+      "published": "2026-12-14T14:00:19+00:00",
+      "channel": "IndyDevDan",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "agentic",
+        "claude code",
+        "claude",
+        "skill",
+        "harness",
+        "coding agent"
+      ],
+      "url": "https://www.youtube.com/watch?v=rOdwPZjrRAQ",
+      "score": 6
+    },
     {
       "id": "pswPMk4qqr4",
       "title": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
@@ -87,43 +107,6 @@
       "score": 6
     },
     {
-      "id": "NiFJ-ooQJIo",
-      "title": "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP",
-      "summary": "I spent $26,000 on an M5 Ultra 512GB Mac Studio and the token math says I'm COOKED. 28 years to pay it back with one agent. So why am I buying ANOTHER one? Because ZDR is a promise. It is not ownership. 🔥 Every prompt you send to a model provider ships your business IP, your proprietary algos, your home lab, and your private life to someone else's server. Local AI ends that. This is the beginning of owning your intelligence. ✅ LEVEL UP YOUR ENGINEERING • Infinite Agentic Engineering: https://age",
-      "published": "2026-12-07T14:00:35+00:00",
-      "channel": "IndyDevDan",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "agentic",
-        "claude",
-        "coding agent"
-      ],
-      "url": "https://www.youtube.com/watch?v=NiFJ-ooQJIo",
-      "score": 6
-    },
-    {
-      "id": "ZMCwOIqCli8",
-      "title": "How to Use Claude Code (Complete Beginner's Guide)",
-      "summary": "Learn Claude Code in only 30 Minutes with this Crash Course. Clone your own voice and power your voice agents with AssemblyAI's Text-to-Speech. New accounts get $50 in free credits, applied automatically: https://www.assemblyai.com/dashboard/signup?utm_source=youtube&utm_medium=influencer&utm_campaign=leonvanzyl&utm_content=tts_voice_agent This Claude Code tutorial for beginners is a full crash course: what Claude Code is (and how it differs from the Claude models), installing it in the terminal",
-      "published": "2026-12-07T12:00:37+00:00",
-      "channel": "Leon van Zyl",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "agentic",
-        "claude code",
-        "claude",
-        "mcp",
-        "skill",
-        "coding agent"
-      ],
-      "url": "https://www.youtube.com/watch?v=ZMCwOIqCli8",
-      "score": 6
-    },
-    {
       "id": "TNUPV_hMCo0",
       "title": "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)",
       "summary": "Get started with Claude Code on the Max plan: https://clau.de/ColeMedin I built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I've shared a lot of ideas for building one, but I've never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new piece built live that keeps running even when my computer is off! This video is sponsored by Anthropic! ",
@@ -166,21 +149,6 @@
         "langchain"
       ],
       "url": "https://www.youtube.com/watch?v=ft1asCiFVGM",
-      "score": 5
-    },
-    {
-      "id": "eCgau90RSq0",
-      "title": "Orange's Agent Stack: Trusted Foundations, Evals, and Governance | Interrupt London",
-      "summary": "Usman Javaid, Group Chief AI Officer at Orange, one of the world's leading telecommunications operators, talks with Harrison Chase, Co-Founder and CEO of LangChain, about how Orange, which he says has more than 400 AI use cases in production, is approaching agents with an AI-first mindset, aiming to reinvent business processes end to end rather than build agents on top of legacy processes. He shares examples from customer support and network operations, explains why Orange separates employee age",
-      "published": "2026-12-07T13:59:03+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=eCgau90RSq0",
       "score": 5
     },
     {
@@ -308,7 +276,7 @@
     },
     {
       "id": "C0xtVzL2gpw",
-      "title": "GPT-6.3 Astra Should Have Been Called GPT-7",
+      "title": "you need to check this out (3d world building with astra)",
       "summary": "🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/gpt-6-3-2 💎 Original tweet w game:https://x.com/Dimillian/status/2131676819099361417 ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models like Cla",
       "published": "2026-12-12T16:58:38+00:00",
       "channel": "Nick Saraev",
