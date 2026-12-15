@@ -1,50 +1,50 @@
 # 每日 Agent 视频
 
-生成时间：2026-12-14 14:53 UTC  ·  共 22 条（近 7 天，已去 Shorts、按视频 ID 去重）
+生成时间：2026-12-15 19:50 UTC  ·  共 19 条（近 7 天，已去 Shorts、按视频 ID 去重）
 
 专注频道全收，泛 AI 频道只留标题或简介命中关键词的。关键词在 `videos.config.json`。
 
-## 1. Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide
+## 1. How to Build a QA Testing Agent with LangSmith Managed Agents
+
+- 频道：LangChain  ·  分数：6  ·  命中：agent, agents, skill, langchain, harness
+- 链接：https://www.youtube.com/watch?v=jqRJYfaDUGs
+
+Ishaan Lal, Education Engineer at LangChain, built Quinn, a QA engineer agent, with Managed Agents in about ten minutes. His team's homemade Tetris game gets a preview link on every pull request, but nobody clicks it, so bugs turn up after they ship. When he tags Quinn in Slack…
+
+## 2. Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide
 
 - 频道：IndyDevDan  ·  分数：6  ·  命中：agent, agents, agentic, claude code, claude, skill, harness, coding agent
 - 链接：https://www.youtube.com/watch?v=rOdwPZjrRAQ
 
 Engineers... Anthropic and OpenAI just cracked the fabric of modern software security. They won't tell us what their models found, but every major tech company unanimously issued one urgent warning: migrate to post quantum cryptography immediately. 🔥 Attackers are already…
 
-## 2. Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)
+## 3. Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)
 
 - 频道：Cole Medin  ·  分数：6  ·  命中：agent, agents, skill, coding agent
 - 链接：https://www.youtube.com/watch?v=pswPMk4qqr4
 
 Anthropic plants fake keys to catch its own AI agents, and it's one of the easiest security wins you can add to your coding agent right now. Your guardrails are still worth having, but a good prompt injection or a really determined agent is going to find a way around them. A…
 
-## 3. What If Adding a Teammate Was As Easy As Writing a Job Description?
+## 4. What If Adding a Teammate Was As Easy As Writing a Job Description?
 
 - 频道：LangChain  ·  分数：6  ·  命中：agent, agents, langchain, harness
 - 链接：https://www.youtube.com/watch?v=-wBg-FJt6VM
 
 The Crew is a set of four agents that live in a team's Slack, built with LangSmith Managed Agents. Scout, the marketing agent, posts a weekly competitor roundup, and Pip, the product agent, tidies the backlog and suggests priorities for the sprint. Both run on a weekly schedule…
 
-## 4. LangSmith Managed Agents: Build and Deploy Persistent Agents
+## 5. LangSmith Managed Agents: Build and Deploy Persistent Agents
 
 - 频道：LangChain  ·  分数：6  ·  命中：agent, agents, langchain, harness
 - 链接：https://www.youtube.com/watch?v=-sltx43yKww
 
 LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents without spending months on the harness and runtime infrastructure. In this demo, a product manager describes a customer discovery agent in plain language and LangSmith Studio drafts…
 
-## 5. Claude Has Outgrown Your Claude Code Setup (Fix This Now)
+## 6. Ask LangSmith Engine: Investigate and Fix Your Agent in One Chat
 
-- 频道：Cole Medin  ·  分数：6  ·  命中：agent, claude code, claude, skill, harness
-- 链接：https://www.youtube.com/watch?v=-K91f75tYjU
+- 频道：LangChain  ·  分数：5  ·  命中：agent, agents, langchain
+- 链接：https://www.youtube.com/watch?v=ViBiAM9XSzo
 
-With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it's so important and how it works!…
-
-## 6. How to Build a Coding Agent with LangSmith Managed Agents
-
-- 频道：LangChain  ·  分数：6  ·  命中：agent, agents, claude, mcp, langchain, harness, coding agent
-- 链接：https://www.youtube.com/watch?v=iMHmJ11AUNA
-
-Patch is a coding agent built with Managed Deep Agents. When someone tags it in a Slack thread and describes a feature, it opens a GitHub pull request with the code change and a description. In this demo it adds a share button to a homemade Tetris game and then turns the…
+You can now chat with LangSmith Engine in LangSmith and in Slack. Kick off long-running investigations and turn findings into improvements from wherever your team works. LangSmith Engine is a persistent agent for improving your agents. It works toward the goals you give it by…
 
 ## 7. My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)
 
@@ -60,100 +60,79 @@ Get started with Claude Code on the Max plan: https://clau.de/ColeMedin I built 
 
 Learn how to run Qwen 4 locally with Ollama, for free and fully private. This Ollama tutorial for beginners covers the hardware you need, setup, and speed tips like the context length, a custom Modelfile and reasoning effort. Then Qwen 4 does real work: a lease review, invoice…
 
-## 9. Can You Really Trust an LLM Judge? Agent Eval Questions, Answered
-
-- 频道：LangChain  ·  分数：5  ·  命中：agent, agents, langchain
-- 链接：https://www.youtube.com/watch?v=ft1asCiFVGM
-
-Divya Santhanam, an education engineer at LangChain, takes ten agent eval questions from developers and answers each one in under a minute. Start here if you're building your first eval suite or deciding whether a check belongs in code or with an LLM judge. Everything she covers…
-
-## 10. AI News: 5 Things That Blew My Mind This Week
+## 9. AI News: 5 Things That Blew My Mind This Week
 
 - 频道：Matt Wolfe  ·  分数：4  ·  命中：agent, agents, claude, skill
 - 链接：https://www.youtube.com/watch?v=4jnAd8OTUCg
 
 Hire your own team of agents with Hyperagent for free here: https://hyperagent.com/login?utm_source=youtube&utm_medium=influencer&utm_campaign=MATT Google's NanoBanana 3 and Midjourney V9 are here, and I'm putting both new AI image generators to the test! In this week's AI news,…
 
-## 11. How coding agents like Codex are expanding Netlify’s audience
-
-- 频道：OpenAI  ·  分数：4  ·  命中：agent, agents, codex, coding agent
-- 链接：https://www.youtube.com/watch?v=q3b7xJ_6svY
-
-Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential…
-
-## 12. Adapting Web Applications for AI Agents
+## 10. Adapting Web Applications for AI Agents
 
 - 频道：DeepLearningAI  ·  分数：4  ·  命中：agent, agents, mcp, skill
 - 链接：https://www.youtube.com/watch?v=P63uTynf5kA
 
 Learn More: https://bit.ly/4jsDwqp AI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate. In our new short course, Adapting Web Applications for AI Agents, taught by Assaf Elovic and Liad…
 
-## 13. Audio and Video Understanding in GPT-6.3 Astra
-
-- 频道：OpenAI  ·  分数：3  ·  命中：agent, agents, codex
-- 链接：https://www.youtube.com/watch?v=DGDYHz6j2-8
-
-What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time.…
-
-## 14. GPT‑6.3 Astra Might be The Most Powerful Model Ever Released
+## 11. GPT‑6.3 Astra Might be The Most Powerful Model Ever Released
 
 - 频道：Nick Saraev  ·  分数：3  ·  命中：claude, codex, workflow
 - 链接：https://www.youtube.com/watch?v=DmQOx8Hm9FA
 
 🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about 💎 Get all course resources 100% free: https://skool.com/maker-zero/about ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands…
 
-## 15. The World's Shortest Course on Surviving the AI Economy
+## 12. The World's Shortest Course on Surviving the AI Economy
 
 - 频道：Nick Saraev  ·  分数：3  ·  命中：claude, workflow, skill
 - 链接：https://www.youtube.com/watch?v=-CpzxgwgSQg
 
 🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/worlds-shortest-course 💎 Get all course resources 100% free: https://go.nicksaraev.com/worlds-shortest-course-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth…
 
-## 16. How Sierra used Codex to test 100+ pull requests
-
-- 频道：OpenAI  ·  分数：3  ·  命中：agent, agents, codex
-- 链接：https://www.youtube.com/watch?v=xs5EmF0Wg_g
-
-Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel…
-
-## 17. How FurtherAI builds AI agents for insurance with GPT-6
-
-- 频道：OpenAI  ·  分数：3  ·  命中：agent, agents, workflow
-- 链接：https://www.youtube.com/watch?v=rS0mS78XcGY
-
-FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep…
-
-## 18. you need to check this out (3d world building with astra)
+## 13. you need to check this out (3d world building with astra)
 
 - 频道：Nick Saraev  ·  分数：2  ·  命中：claude, workflow
 - 链接：https://www.youtube.com/watch?v=C0xtVzL2gpw
 
 🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/gpt-6-3-2 💎 Original tweet w game:https://x.com/Dimillian/status/2131676819099361417 ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large…
 
-## 19. 9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)
+## 14. 9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)
 
 - 频道：Nick Saraev  ·  分数：2  ·  命中：claude, workflow
 - 链接：https://www.youtube.com/watch?v=8ng0vpfJ1YU
 
 🔥 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/people-using-nano 💎 Get all course resources 100% free: https://go.nicksaraev.com/people-using-nano-maker-zero ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've…
 
-## 20. GPT-6.3 Astra made this entire video
+## 15. How a CodeRabbit designer used Codex to ship on day one
 
 - 频道：OpenAI  ·  分数：1  ·  命中：codex
-- 链接：https://www.youtube.com/watch?v=i-dwTuumiPA
+- 链接：https://www.youtube.com/watch?v=FL5Gp-2FZyk
 
-GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an…
+On her first day at CodeRabbit, product designer Isabella Wang asked Codex, “Hi, how do I make a PR?” By the end of the day, her first change was live. Now Isabella uses Codex to turn designs into working previews and ship them herself. Watch how she built CodeRabbit’s loading…
 
-## 21. Build decision workflows with Decisions API
+## 16. Designing a Drone from Scratch with Codex
 
-- 频道：OpenAI  ·  分数：1  ·  命中：workflow
-- 链接：https://www.youtube.com/watch?v=8Goad9DKtM0
+- 频道：OpenAI  ·  分数：1  ·  命中：codex
+- 链接：https://www.youtube.com/watch?v=lmYbIq5JTno
 
-OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions…
+All four mounting holes line up. So why does the flight controller still hit the drone frame in eight places? Tony Loehr uses Codex and the Physical Engineering plugin to design Lantern 65, a 65 mm indoor quadcopter. See how he models the frame in CAD, routes a custom flight…
 
-## 22. Now available: ChatGPT for Real Estate
+## 17. Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey
 
-- 频道：OpenAI  ·  分数：1  ·  命中：agent
-- 链接：https://www.youtube.com/watch?v=5dsbNngehvs
+- 频道：OpenAI  ·  分数：1  ·  命中：codex
+- 链接：https://www.youtube.com/watch?v=kqCv05HrLrU
 
-Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build…
+You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up…
+
+## 18. GPT-6.3 Astra is WAY Better Than I Expected!
+
+- 频道：Matt Wolfe  ·  分数：1  ·  命中：claude
+- 链接：https://www.youtube.com/watch?v=SNiOGPa752Q
+
+OpenAI released GPT-6.3 Astra and it's really good! (NOT Sponsored) Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵…
+
+## 19. LVMH and OpenAI | Bringing AI to every Maison
+
+- 频道：OpenAI  ·  分数：1  ·  命中：codex
+- 链接：https://www.youtube.com/watch?v=dl9dNV0OlAs
+
+How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT & Technology Director at LVMH, and Emmanuel Marill, Managing Director EMEA at OpenAI, announce our partnership and explore what…
