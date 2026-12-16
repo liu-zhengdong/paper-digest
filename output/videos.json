@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-15T19:50:13.924987+00:00",
-  "count": 19,
+  "generated_at": "2026-12-16T11:55:42.997433+00:00",
+  "count": 21,
   "videos": [
+    {
+      "id": "doT2Ngir3KA",
+      "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+      "summary": "Evals are just unit tests for your agents. That's the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing. (Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face being blurry every once and a while for a split second!) The real signal is what happens in production, sometimes weeks later: did the PR actually get merged, did the ticket actually get resolved? We get into when you real",
+      "published": "2026-12-15T22:23:26+00:00",
+      "channel": "Cole Medin",
+      "mode": "all",
+      "hits": [
+        "agent",
+        "agents",
+        "subagent",
+        "skill"
+      ],
+      "url": "https://www.youtube.com/watch?v=doT2Ngir3KA",
+      "score": 6
+    },
     {
       "id": "jqRJYfaDUGs",
       "title": "How to Build a QA Testing Agent with LangSmith Managed Agents",
@@ -149,22 +165,6 @@
       "score": 4
     },
     {
-      "id": "P63uTynf5kA",
-      "title": "Adapting Web Applications for AI Agents",
-      "summary": "Learn More: https://bit.ly/4jsDwqp AI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate. In our new short course, Adapting Web Applications for AI Agents, taught by Assaf Elovic and Liad Yosef, co-founders of Ora, you'll learn how to score a website's agent readiness, address the areas that cause problems, and rerun the evaluation to measure improvement. In this course, you'll: - See how to score a website's",
-      "published": "2026-12-09T10:00:19+00:00",
-      "channel": "DeepLearningAI",
-      "mode": "keyword",
-      "hits": [
-        "agent",
-        "agents",
-        "mcp",
-        "skill"
-      ],
-      "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
-      "score": 4
-    },
-    {
       "id": "DmQOx8Hm9FA",
       "title": "GPT‑6.3 Astra Might be The Most Powerful Model Ever Released",
       "summary": "🔥 Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about 💎 Get all course resources 100% free: https://skool.com/maker-zero/about ➡️ If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models like Claud",
@@ -223,6 +223,58 @@
       "score": 2
     },
     {
+      "id": "8wvDmeVVdVY",
+      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+      "summary": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deutsche Telekom’s Magenta AI Assistant, explains the technical challenges behind real-time translation, from understanding different accents and interruptions to balancing speed and accuracy. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "published": "2026-12-16T09:30:27+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "agent"
+      ],
+      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
+      "score": 1
+    },
+    {
+      "id": "AcJdHN6pkE8",
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "summary": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood without the need for a separate app. Part of Intelligence at Work, a series exploring how businesses are putting AI to work. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "published": "2026-12-16T09:30:25+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "codex"
+      ],
+      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+      "score": 1
+    },
+    {
+      "id": "JGBJpRMZ7iQ",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "summary": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "published": "2026-12-16T09:30:10+00:00",
+      "channel": "OpenAI",
+      "mode": "keyword",
+      "hits": [
+        "codex"
+      ],
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "score": 1
+    },
+    {
+      "id": "vyxYLmHUIj0",
+      "title": "Adapting Teamwork for AI-Assisted Software Development",
+      "summary": "Learn More: https://bit.ly/3YhYZtP AI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to coordinate better; and decisions about what to build next need to be made more quickly. In Adapting Teamwork for AI-Assisted Software Development, our new course built in partnership with Microsoft, you'll learn a framework to determine team composition, workflow",
+      "published": "2026-12-16T09:00:15+00:00",
+      "channel": "DeepLearningAI",
+      "mode": "keyword",
+      "hits": [
+        "workflow"
+      ],
+      "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
+      "score": 1
+    },
+    {
       "id": "FL5Gp-2FZyk",
       "title": "How a CodeRabbit designer used Codex to ship on day one",
       "summary": "On her first day at CodeRabbit, product designer Isabella Wang asked Codex, “Hi, how do I make a PR?” By the end of the day, her first change was live. Now Isabella uses Codex to turn designs into working previews and ship them herself. Watch how she built CodeRabbit’s loading animation out of parentheses, dots, and underscores, and why the rabbit needed a different set of characters to hop back the other way. Read Isabella’s story: https://openai.com/business/customer-stories/coderabbit-design-",
@@ -249,19 +301,6 @@
       "score": 1
     },
     {
-      "id": "kqCv05HrLrU",
-      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
-      "summary": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up a few bars later. We asked GPT-6.3 Astra in Codex to follow that melody as it passes between the two musicians, choosing when to cut between camera angles and when to show them together. Jonah Kim — Cello https://www.you",
-      "published": "2026-12-15T00:13:44+00:00",
-      "channel": "OpenAI",
-      "mode": "keyword",
-      "hits": [
-        "codex"
-      ],
-      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
-      "score": 1
-    },
-    {
       "id": "SNiOGPa752Q",
       "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
       "summary": "OpenAI released GPT-6.3 Astra and it's really good! (NOT Sponsored) Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ 👍 Facebook: https://www.facebook.com/mattrwolfe Resources From Today's Video: Too many to list in description: https",
@@ -272,19 +311,6 @@
         "claude"
       ],
       "url": "https://www.youtube.com/watch?v=SNiOGPa752Q",
-      "score": 1
-    },
-    {
-      "id": "dl9dNV0OlAs",
-      "title": "LVMH and OpenAI | Bringing AI to every Maison",
-      "summary": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT & Technology Director at LVMH, and Emmanuel Marill, Managing Director EMEA at OpenAI, announce our partnership and explore what we can achieve together. With direct access to OpenAI’s latest models and engineers, LVMH is exploring how AI can support the distinct expertise of each Maison, from craftsmanship and client service to technology and opera",
-      "published": "2026-12-14T16:01:46+00:00",
-      "channel": "OpenAI",
-      "mode": "keyword",
-      "hits": [
-        "codex"
-      ],
-      "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
       "score": 1
     }
   ]
