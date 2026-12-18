@@ -5,6 +5,167 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:35:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:53:43 +0000</lastBuildDate>
+    <item>
+      <title>Mining Agent Traces (Claude Code, Codex) with Raven-1</title>
+      <link>https://www.youtube.com/watch?v=WROpppUJ_Hc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=WROpppUJ_Hc</guid>
+      <pubDate>Thu, 17 Dec 2026 17:17:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, claude code, claude, codex, skill, langchain&lt;/p&gt;&lt;p&gt;LangChain launched Raven-1, a first of its kind trajectory model. What are trajectories? They are the steps an agent took to accomplish its goal What can you do by looking at trajectories? You can tell places it messed up, where you steered it with feedback (it can remember that for other threads), where you corrected a skill (it can update skill), where it ran into issues (it can remember how to get around those issues for future) Raven-1 lets you analyze traces cheaply and accurately. It is 90&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The best AI agents are more horizontal than you think</title>
+      <link>https://www.youtube.com/watch?v=e5QtW7PJ9cY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=e5QtW7PJ9cY</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, claude code, claude, codex, mcp, skill, langchain, harness, coding agent&lt;/p&gt;&lt;p&gt;Jean-Denis Greze is co-founder and CEO of Town, the AI assistant built for teamwork, which recently raised $108M at a $1B valuation. He previously spent four years at Dropbox as the Director of Engineering, then became the CTO at Plaid. In this conversation, Jean-Denis walks through how Town&amp;#x27;s agents work with each other and with other companies&amp;#x27; agents, where Town spends its tokens and where it doesn&amp;#x27;t, and how companies should think about the ROI of agents. We also discuss: • How Town keeps ea&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>If We Can Code &quot;100x&quot; Faster With AI, Why Don’t We Ship 100x Faster?</title>
+      <link>https://www.youtube.com/watch?v=PZLC3WKuvK8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=PZLC3WKuvK8</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, claude, skill, coding agent&lt;/p&gt;&lt;p&gt;Get started with Eney: https://bit.ly/Eney_ColeMedin3 Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ If coding agents are so powerful, why is it still so hard to actually finish an application? You can spend a weekend building something you’re excited to launch, spend another month adding features, and somehow be further away from getting it out t&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>raven-1: A Model for Evaluating Agent Trajectories</title>
+      <link>https://www.youtube.com/watch?v=65RiSOu0ZX0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=65RiSOu0ZX0</guid>
+      <pubDate>Wed, 16 Dec 2026 17:35:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, claude, langchain&lt;/p&gt;&lt;p&gt;raven-1 is a Trajectory Model from LangChain, a new type of model designed specifically to evaluate agent trajectories. It pushes the Pareto frontier on accuracy and cost, so it&amp;#x27;s cheap enough to use on every agent run, and it can analyze trajectories spanning millions of tokens. In this video, Ankush Gola, co-founder and CTO of LangChain, explains why we built raven-1 and how it works. Long-running agents produce trajectories that often exceed hundreds of thousands of tokens. At that size, eval&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why AI Agents Break in Production (And How to Make Them Unbreakable)</title>
+      <link>https://www.youtube.com/watch?v=doT2Ngir3KA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=doT2Ngir3KA</guid>
+      <pubDate>Tue, 15 Dec 2026 22:23:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 6 · hits agent, agents, subagent, skill&lt;/p&gt;&lt;p&gt;Evals are just unit tests for your agents. That&amp;#x27;s the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing. (Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face being blurry every once and a while for a split second!) The real signal is what happens in production, sometimes weeks later: did the PR actually get merged, did the ticket actually get resolved? We get into when you real&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An Agent That Tests Every Pull Request&#x27;s Preview Link from Slack</title>
+      <link>https://www.youtube.com/watch?v=jqRJYfaDUGs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=jqRJYfaDUGs</guid>
+      <pubDate>Mon, 14 Dec 2026 23:15:51 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, skill, langchain, harness&lt;/p&gt;&lt;p&gt;Ishaan Lal, Education Engineer at LangChain, built Quinn, a QA engineer agent, with Managed Agents in about ten minutes. His team&amp;#x27;s homemade Tetris game gets a preview link on every pull request, but nobody clicks it, so bugs turn up after they ship. When he tags Quinn in Slack on a PR that adds a share button for high scores, Quinn reads the PR and opens the preview in a browser, where it plays until it gets a score and checks that the share link works. It reports back in the thread with what p&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My Post Quantum Cryptography Guide</title>
+      <link>https://www.youtube.com/watch?v=rOdwPZjrRAQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rOdwPZjrRAQ</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;IndyDevDan&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Engineers... Anthropic and OpenAI just cracked the fabric of modern software security. They won&amp;#x27;t tell us what their models found, but every major tech company unanimously issued one urgent warning: migrate to post quantum cryptography immediately. 🔥 Attackers are already harvesting your encrypted traffic right now to decrypt it later. The timeline didn&amp;#x27;t stay at 2029. Frontier AI models are finding flaws in classical encryption today, and what frontier models can do today, cheap workhorse model&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask LangSmith Engine: Investigate and Fix Your Agent in One Chat</title>
+      <link>https://www.youtube.com/watch?v=ViBiAM9XSzo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ViBiAM9XSzo</guid>
+      <pubDate>Mon, 14 Dec 2026 19:36:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;You can now chat with LangSmith Engine in LangSmith and in Slack. Kick off long-running investigations and turn findings into improvements from wherever your team works. LangSmith Engine is a persistent agent for improving your agents. It works toward the goals you give it by scanning your production traces and recommending corresponding changes. Open it from the Engine icon on any page, or connect LangSmith to your Slack and mention @LangSmith Engine in any Slack channel. Chapters: 0:00 Ask Eng&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)</title>
+      <link>https://www.youtube.com/watch?v=TNUPV_hMCo0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=TNUPV_hMCo0</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:07 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Cole Medin&lt;/b&gt; · score 5 · hits claude code, claude, skill&lt;/p&gt;&lt;p&gt;Get started with Claude Code on the Max plan: https://clau.de/ColeMedin I built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I&amp;#x27;ve shared a lot of ideas for building one, but I&amp;#x27;ve never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new piece built live that keeps running even when my computer is off! This video is sponsored by Anthropic! &lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI News: 5 Things That Blew My Mind This Week</title>
+      <link>https://www.youtube.com/watch?v=4jnAd8OTUCg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4jnAd8OTUCg</guid>
+      <pubDate>Fri, 11 Dec 2026 20:15:34 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Matt Wolfe&lt;/b&gt; · score 4 · hits agent, agents, claude, skill&lt;/p&gt;&lt;p&gt;Hire your own team of agents with Hyperagent for free here: https://hyperagent.com/login?utm_source=youtube&amp;amp;utm_medium=influencer&amp;amp;utm_campaign=MATT Google&amp;#x27;s NanoBanana 3 and Midjourney V9 are here, and I&amp;#x27;m putting both new AI image generators to the test! In this week&amp;#x27;s AI news, I compare Google&amp;#x27;s latest image editing features with Midjourney&amp;#x27;s new model, test Canva&amp;#x27;s free Cora AI agent, and experience Rivian&amp;#x27;s self-driving technology firsthand in Palo Alto. We also look at Rivian&amp;#x27;s upcoming rob&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What’s new for ChatGPT plugin developers</title>
+      <link>https://www.youtube.com/watch?v=bu_S9DR5cjs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bu_S9DR5cjs</guid>
+      <pubDate>Fri, 18 Dec 2026 01:18:17 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 3 · hits codex, mcp, skill&lt;/p&gt;&lt;p&gt;Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to understand where users drop off, what keeps them coming back, and which tools and skills they use most.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT‑6.3 Astra Might be The Most Powerful Model Ever Released</title>
+      <link>https://www.youtube.com/watch?v=DmQOx8Hm9FA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=DmQOx8Hm9FA</guid>
+      <pubDate>Fri, 11 Dec 2026 20:16:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 3 · hits claude, codex, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://skool.com/makerschool/about 💎 Get all course resources 100% free: https://skool.com/maker-zero/about ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models like Claud&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex</title>
+      <link>https://www.youtube.com/watch?v=orzfno7-BBo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=orzfno7-BBo</guid>
+      <pubDate>Thu, 17 Dec 2026 09:09:39 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 2 · hits codex, skill&lt;/p&gt;&lt;p&gt;Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further. Read the full story: https://openai.com/business/customer-stories/perfectted/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra Should Have Been Called GPT-7</title>
+      <link>https://www.youtube.com/watch?v=C0xtVzL2gpw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=C0xtVzL2gpw</guid>
+      <pubDate>Sat, 12 Dec 2026 16:58:38 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 2 · hits claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/gpt-6-3-2 💎 Original tweet w game:https://x.com/Dimillian/status/2131676819099361417 ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly using new AI models like Cla&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)</title>
+      <link>https://www.youtube.com/watch?v=8ng0vpfJ1YU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=8ng0vpfJ1YU</guid>
+      <pubDate>Fri, 11 Dec 2026 17:55:42 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Nick Saraev&lt;/b&gt; · score 2 · hits claude, workflow&lt;/p&gt;&lt;p&gt;🔥 Join Maker School &amp;amp; get customer #1 guaranteed: https://go.nicksaraev.com/people-using-nano 💎 Get all course resources 100% free: https://go.nicksaraev.com/people-using-nano-maker-zero ➡️ If this is your first video: I&amp;#x27;m Nick Saraev. I run LeftClick, an AI growth agency. We&amp;#x27;ve done work for large brands you&amp;#x27;re likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others. In plain English: I help people build systems that generate leads, close deals, and scale businesses, mostly us&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The latest from our biology team</title>
+      <link>https://www.youtube.com/watch?v=mY9lemOtqmU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=mY9lemOtqmU</guid>
+      <pubDate>Thu, 17 Dec 2026 17:24:23 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Anthropic&lt;/b&gt; · score 1 · hits claude&lt;/p&gt;&lt;p&gt;Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introducing Claude Conjectures</title>
+      <link>https://www.youtube.com/watch?v=1tyywaRhWck</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1tyywaRhWck</guid>
+      <pubDate>Thu, 17 Dec 2026 17:12:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Anthropic&lt;/b&gt; · score 1 · hits claude&lt;/p&gt;&lt;p&gt;Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them. The conjectures are supported by strong evidence, but they haven’t been confirmed by experiment. Some won’t hold up and others may already be known to scientists, but many would be important if confirmed. We can’t test this many ideas a&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How MIXI uses Codex to test games and help employees build software</title>
+      <link>https://www.youtube.com/watch?v=UOM938uBhm0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=UOM938uBhm0</guid>
+      <pubDate>Thu, 17 Dec 2026 04:55:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek</title>
+      <link>https://www.youtube.com/watch?v=8wvDmeVVdVY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=8wvDmeVVdVY</guid>
+      <pubDate>Wed, 16 Dec 2026 09:30:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits agent&lt;/p&gt;&lt;p&gt;Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deutsche Telekom’s Magenta AI Assistant, explains the technical challenges behind real-time translation, from understanding different accents and interruptions to balancing speed and accuracy. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Deutsche Telekom is transforming telecommunications with OpenAI</title>
+      <link>https://www.youtube.com/watch?v=AcJdHN6pkE8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=AcJdHN6pkE8</guid>
+      <pubDate>Wed, 16 Dec 2026 09:30:25 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood without the need for a separate app. Part of Intelligence at Work, a series exploring how businesses are putting AI to work. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane</title>
+      <link>https://www.youtube.com/watch?v=JGBJpRMZ7iQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=JGBJpRMZ7iQ</guid>
+      <pubDate>Wed, 16 Dec 2026 09:30:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Adapting Teamwork for AI-Assisted Software Development</title>
+      <link>https://www.youtube.com/watch?v=vyxYLmHUIj0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=vyxYLmHUIj0</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;DeepLearningAI&lt;/b&gt; · score 1 · hits workflow&lt;/p&gt;&lt;p&gt;Learn More: https://bit.ly/3YhYZtP AI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to coordinate better; and decisions about what to build next need to be made more quickly. In Adapting Teamwork for AI-Assisted Software Development, our new course built in partnership with Microsoft, you&amp;#x27;ll learn a framework to determine team composition, workflow&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is WAY Better Than I Expected!</title>
+      <link>https://www.youtube.com/watch?v=SNiOGPa752Q</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=SNiOGPa752Q</guid>
+      <pubDate>Tue, 15 Dec 2026 00:08:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Matt Wolfe&lt;/b&gt; · score 1 · hits claude&lt;/p&gt;&lt;p&gt;OpenAI released GPT-6.3 Astra and it&amp;#x27;s really good! (NOT Sponsored) Discover More: 🛠️ Explore AI Tools &amp;amp; News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ 👍 Facebook: https://www.facebook.com/mattrwolfe Resources From Today&amp;#x27;s Video: Too many to list in description: https&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
