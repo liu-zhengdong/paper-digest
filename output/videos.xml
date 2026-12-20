@@ -5,6 +5,125 @@
     <link>https://raw.githubusercontent.com/liu-zhengdong/paper-digest/main/output/videos.xml</link>
     <description>Agent 用法向 YouTube 频道的每日去重列表，已去掉 Shorts</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:42:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:38:20 +0000</lastBuildDate>
+    <item>
+      <title>What Is An Agent Benchmark?</title>
+      <link>https://www.youtube.com/watch?v=uAgMfRIM4Wg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=uAgMfRIM4Wg</guid>
+      <pubDate>Fri, 18 Dec 2026 18:10:25 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, langchain, harness&lt;/p&gt;&lt;p&gt;An agent benchmark is a fixed set of tasks you run your agent on, and because the tasks stay the same, its score lets you compare models or versions of your agent. Divya Santhanam, Education Engineer at LangChain, uses a travel assistant that rebooks a canceled flight to show how a task is built in Harbor, the open source harness behind Terminal-Bench, and how its test checks the final state of the environment. She then shows how to turn failed runs in your traces into a benchmark of your own, a&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mining Agent Traces (Claude Code, Codex) with Raven-1</title>
+      <link>https://www.youtube.com/watch?v=WROpppUJ_Hc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=WROpppUJ_Hc</guid>
+      <pubDate>Thu, 17 Dec 2026 17:17:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, claude code, claude, codex, skill, langchain&lt;/p&gt;&lt;p&gt;LangChain launched Raven-1, a first of its kind trajectory model. What are trajectories? They are the steps an agent took to accomplish its goal What can you do by looking at trajectories? You can tell places it messed up, where you steered it with feedback (it can remember that for other threads), where you corrected a skill (it can update skill), where it ran into issues (it can remember how to get around those issues for future) Raven-1 lets you analyze traces cheaply and accurately. It is 90&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The best AI agents are more horizontal than you think</title>
+      <link>https://www.youtube.com/watch?v=e5QtW7PJ9cY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=e5QtW7PJ9cY</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, claude code, claude, codex, mcp, skill, langchain, harness, coding agent&lt;/p&gt;&lt;p&gt;Jean-Denis Greze is co-founder and CEO of Town, the AI assistant built for teamwork, which recently raised $108M at a $1B valuation. He previously spent four years at Dropbox as the Director of Engineering, then became the CTO at Plaid. In this conversation, Jean-Denis walks through how Town&amp;#x27;s agents work with each other and with other companies&amp;#x27; agents, where Town spends its tokens and where it doesn&amp;#x27;t, and how companies should think about the ROI of agents. We also discuss: • How Town keeps ea&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>raven-1: A Model for Evaluating Agent Trajectories</title>
+      <link>https://www.youtube.com/watch?v=65RiSOu0ZX0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=65RiSOu0ZX0</guid>
+      <pubDate>Wed, 16 Dec 2026 17:35:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, claude, langchain&lt;/p&gt;&lt;p&gt;raven-1 is a Trajectory Model from LangChain, a new type of model designed specifically to evaluate agent trajectories. It pushes the Pareto frontier on accuracy and cost, so it&amp;#x27;s cheap enough to use on every agent run, and it can analyze trajectories spanning millions of tokens. In this video, Ankush Gola, co-founder and CTO of LangChain, explains why we built raven-1 and how it works. Long-running agents produce trajectories that often exceed hundreds of thousands of tokens. At that size, eval&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An Agent That Tests Every Pull Request&#x27;s Preview Link from Slack</title>
+      <link>https://www.youtube.com/watch?v=jqRJYfaDUGs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=jqRJYfaDUGs</guid>
+      <pubDate>Mon, 14 Dec 2026 23:15:51 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 6 · hits agent, agents, skill, langchain, harness&lt;/p&gt;&lt;p&gt;Ishaan Lal, Education Engineer at LangChain, built Quinn, a QA engineer agent, with Managed Agents in about ten minutes. His team&amp;#x27;s homemade Tetris game gets a preview link on every pull request, but nobody clicks it, so bugs turn up after they ship. When he tags Quinn in Slack on a PR that adds a share button for high scores, Quinn reads the PR and opens the preview in a browser, where it plays until it gets a score and checks that the share link works. It reports back in the thread with what p&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My Post Quantum Cryptography Guide</title>
+      <link>https://www.youtube.com/watch?v=rOdwPZjrRAQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rOdwPZjrRAQ</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;IndyDevDan&lt;/b&gt; · score 6 · hits agent, agents, agentic, claude code, claude, skill, harness, coding agent&lt;/p&gt;&lt;p&gt;Engineers... Anthropic and OpenAI just cracked the fabric of modern software security. They won&amp;#x27;t tell us what their models found, but every major tech company unanimously issued one urgent warning: migrate to post quantum cryptography immediately. 🔥 Attackers are already harvesting your encrypted traffic right now to decrypt it later. The timeline didn&amp;#x27;t stay at 2029. Frontier AI models are finding flaws in classical encryption today, and what frontier models can do today, cheap workhorse model&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask LangSmith Engine: Investigate and Fix Your Agent in One Chat</title>
+      <link>https://www.youtube.com/watch?v=ViBiAM9XSzo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ViBiAM9XSzo</guid>
+      <pubDate>Mon, 14 Dec 2026 19:36:56 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;LangChain&lt;/b&gt; · score 5 · hits agent, agents, langchain&lt;/p&gt;&lt;p&gt;You can now chat with LangSmith Engine in LangSmith and in Slack. Kick off long-running investigations and turn findings into improvements from wherever your team works. LangSmith Engine is a persistent agent for improving your agents. It works toward the goals you give it by scanning your production traces and recommending corresponding changes. Open it from the Engine icon on any page, or connect LangSmith to your Slack and mention @LangSmith Engine in any Slack channel. Chapters: 0:00 Ask Eng&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT-Live 1.2 is here</title>
+      <link>https://www.youtube.com/watch?v=gTyzGrtjL8Y</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=gTyzGrtjL8Y</guid>
+      <pubDate>Fri, 18 Dec 2026 16:24:05 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 3 · hits agent, agents, codex&lt;/p&gt;&lt;p&gt;The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What’s new for ChatGPT plugin developers</title>
+      <link>https://www.youtube.com/watch?v=bu_S9DR5cjs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bu_S9DR5cjs</guid>
+      <pubDate>Fri, 18 Dec 2026 01:18:17 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 3 · hits codex, mcp, skill&lt;/p&gt;&lt;p&gt;Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to understand where users drop off, what keeps them coming back, and which tools and skills they use most.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex</title>
+      <link>https://www.youtube.com/watch?v=orzfno7-BBo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=orzfno7-BBo</guid>
+      <pubDate>Thu, 17 Dec 2026 09:09:39 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 2 · hits codex, skill&lt;/p&gt;&lt;p&gt;Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further. Read the full story: https://openai.com/business/customer-stories/perfectted/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra for Developers</title>
+      <link>https://www.youtube.com/watch?v=rULRmRt6UT0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rULRmRt6UT0</guid>
+      <pubDate>Sat, 19 Dec 2026 17:04:35 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s native audio and video understanding to the test! Chapters 0:00 Introduction 1:09 Coding with GPT-6.3&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What’s new with GPT-6.3 Astra?</title>
+      <link>https://www.youtube.com/watch?v=2Lx_Bgd7ILo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2Lx_Bgd7ILo</guid>
+      <pubDate>Fri, 18 Dec 2026 23:37:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video. On Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on t&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>5 ChatGPT plugins from OpenAI’s one-day hackathon</title>
+      <link>https://www.youtube.com/watch?v=QPYTYjiotXQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=QPYTYjiotXQ</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:27 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they created 👇 🏆 AskMRI — Xiya Tang of Moya Health took first place with a plugin that turns MRI scans into interactive 3D models of the brain to help doctors and medical students plan for surgery. 🏠 SpatialOS — Kyle Bimm built a &lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The latest from our biology team</title>
+      <link>https://www.youtube.com/watch?v=mY9lemOtqmU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=mY9lemOtqmU</guid>
+      <pubDate>Thu, 17 Dec 2026 17:24:23 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Anthropic&lt;/b&gt; · score 1 · hits claude&lt;/p&gt;&lt;p&gt;Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introducing Claude Conjectures</title>
+      <link>https://www.youtube.com/watch?v=1tyywaRhWck</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1tyywaRhWck</guid>
+      <pubDate>Thu, 17 Dec 2026 17:12:59 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Anthropic&lt;/b&gt; · score 1 · hits claude&lt;/p&gt;&lt;p&gt;Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them. The conjectures are supported by strong evidence, but they haven’t been confirmed by experiment. Some won’t hold up and others may already be known to scientists, but many would be important if confirmed. We can’t test this many ideas a&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How MIXI uses Codex to test games and help employees build software</title>
+      <link>https://www.youtube.com/watch?v=UOM938uBhm0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=UOM938uBhm0</guid>
+      <pubDate>Thu, 17 Dec 2026 04:55:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;OpenAI&lt;/b&gt; · score 1 · hits codex&lt;/p&gt;&lt;p&gt;MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Adapting Teamwork for AI-Assisted Software Development</title>
+      <link>https://www.youtube.com/watch?v=vyxYLmHUIj0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=vyxYLmHUIj0</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:15 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;DeepLearningAI&lt;/b&gt; · score 1 · hits workflow&lt;/p&gt;&lt;p&gt;Learn More: https://bit.ly/3YhYZtP AI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to coordinate better; and decisions about what to build next need to be made more quickly. In Adapting Teamwork for AI-Assisted Software Development, our new course built in partnership with Microsoft, you&amp;#x27;ll learn a framework to determine team composition, workflow&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
