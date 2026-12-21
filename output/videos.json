@@ -1,131 +1,7 @@
 {
-  "generated_at": "2026-12-20T05:38:20.496687+00:00",
-  "count": 17,
+  "generated_at": "2026-12-21T06:17:50.285568+00:00",
+  "count": 11,
   "videos": [
-    {
-      "id": "uAgMfRIM4Wg",
-      "title": "What Is An Agent Benchmark?",
-      "summary": "An agent benchmark is a fixed set of tasks you run your agent on, and because the tasks stay the same, its score lets you compare models or versions of your agent. Divya Santhanam, Education Engineer at LangChain, uses a travel assistant that rebooks a canceled flight to show how a task is built in Harbor, the open source harness behind Terminal-Bench, and how its test checks the final state of the environment. She then shows how to turn failed runs in your traces into a benchmark of your own, a",
-      "published": "2026-12-18T18:10:25+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "langchain",
-        "harness"
-      ],
-      "url": "https://www.youtube.com/watch?v=uAgMfRIM4Wg",
-      "score": 6
-    },
-    {
-      "id": "WROpppUJ_Hc",
-      "title": "Mining Agent Traces (Claude Code, Codex) with Raven-1",
-      "summary": "LangChain launched Raven-1, a first of its kind trajectory model. What are trajectories? They are the steps an agent took to accomplish its goal What can you do by looking at trajectories? You can tell places it messed up, where you steered it with feedback (it can remember that for other threads), where you corrected a skill (it can update skill), where it ran into issues (it can remember how to get around those issues for future) Raven-1 lets you analyze traces cheaply and accurately. It is 90",
-      "published": "2026-12-17T17:17:12+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "claude code",
-        "claude",
-        "codex",
-        "skill",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=WROpppUJ_Hc",
-      "score": 6
-    },
-    {
-      "id": "e5QtW7PJ9cY",
-      "title": "The best AI agents are more horizontal than you think",
-      "summary": "Jean-Denis Greze is co-founder and CEO of Town, the AI assistant built for teamwork, which recently raised $108M at a $1B valuation. He previously spent four years at Dropbox as the Director of Engineering, then became the CTO at Plaid. In this conversation, Jean-Denis walks through how Town's agents work with each other and with other companies' agents, where Town spends its tokens and where it doesn't, and how companies should think about the ROI of agents. We also discuss: • How Town keeps ea",
-      "published": "2026-12-17T15:00:01+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "claude code",
-        "claude",
-        "codex",
-        "mcp",
-        "skill",
-        "langchain",
-        "harness",
-        "coding agent"
-      ],
-      "url": "https://www.youtube.com/watch?v=e5QtW7PJ9cY",
-      "score": 6
-    },
-    {
-      "id": "65RiSOu0ZX0",
-      "title": "raven-1: A Model for Evaluating Agent Trajectories",
-      "summary": "raven-1 is a Trajectory Model from LangChain, a new type of model designed specifically to evaluate agent trajectories. It pushes the Pareto frontier on accuracy and cost, so it's cheap enough to use on every agent run, and it can analyze trajectories spanning millions of tokens. In this video, Ankush Gola, co-founder and CTO of LangChain, explains why we built raven-1 and how it works. Long-running agents produce trajectories that often exceed hundreds of thousands of tokens. At that size, eval",
-      "published": "2026-12-16T17:35:06+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "claude",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=65RiSOu0ZX0",
-      "score": 6
-    },
-    {
-      "id": "jqRJYfaDUGs",
-      "title": "An Agent That Tests Every Pull Request's Preview Link from Slack",
-      "summary": "Ishaan Lal, Education Engineer at LangChain, built Quinn, a QA engineer agent, with Managed Agents in about ten minutes. His team's homemade Tetris game gets a preview link on every pull request, but nobody clicks it, so bugs turn up after they ship. When he tags Quinn in Slack on a PR that adds a share button for high scores, Quinn reads the PR and opens the preview in a browser, where it plays until it gets a score and checks that the share link works. It reports back in the thread with what p",
-      "published": "2026-12-14T23:15:51+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "skill",
-        "langchain",
-        "harness"
-      ],
-      "url": "https://www.youtube.com/watch?v=jqRJYfaDUGs",
-      "score": 6
-    },
-    {
-      "id": "rOdwPZjrRAQ",
-      "title": "My Post Quantum Cryptography Guide",
-      "summary": "Engineers... Anthropic and OpenAI just cracked the fabric of modern software security. They won't tell us what their models found, but every major tech company unanimously issued one urgent warning: migrate to post quantum cryptography immediately. 🔥 Attackers are already harvesting your encrypted traffic right now to decrypt it later. The timeline didn't stay at 2029. Frontier AI models are finding flaws in classical encryption today, and what frontier models can do today, cheap workhorse model",
-      "published": "2026-12-14T14:00:19+00:00",
-      "channel": "IndyDevDan",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "agentic",
-        "claude code",
-        "claude",
-        "skill",
-        "harness",
-        "coding agent"
-      ],
-      "url": "https://www.youtube.com/watch?v=rOdwPZjrRAQ",
-      "score": 6
-    },
-    {
-      "id": "ViBiAM9XSzo",
-      "title": "Ask LangSmith Engine: Investigate and Fix Your Agent in One Chat",
-      "summary": "You can now chat with LangSmith Engine in LangSmith and in Slack. Kick off long-running investigations and turn findings into improvements from wherever your team works. LangSmith Engine is a persistent agent for improving your agents. It works toward the goals you give it by scanning your production traces and recommending corresponding changes. Open it from the Engine icon on any page, or connect LangSmith to your Slack and mention @LangSmith Engine in any Slack channel. Chapters: 0:00 Ask Eng",
-      "published": "2026-12-14T19:36:56+00:00",
-      "channel": "LangChain",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agents",
-        "langchain"
-      ],
-      "url": "https://www.youtube.com/watch?v=ViBiAM9XSzo",
-      "score": 5
-    },
     {
       "id": "gTyzGrtjL8Y",
       "title": "GPT-Live 1.2 is here",
@@ -155,6 +31,20 @@
       ],
       "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
       "score": 3
+    },
+    {
+      "id": "shv234jzvXY",
+      "title": "AI News: We Got A Flood of New AI This Week!",
+      "summary": "Here's the AI News you probably missed this week. Sign up and get free credits to try @GensparkProduct Media Studio here: https://www.genspark.ai/?utm_source=yt&utm_campaign=mattwolfe05 Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712",
+      "published": "2026-12-18T19:09:21+00:00",
+      "channel": "Matt Wolfe",
+      "mode": "keyword",
+      "hits": [
+        "agent",
+        "claude"
+      ],
+      "url": "https://www.youtube.com/watch?v=shv234jzvXY",
+      "score": 2
     },
     {
       "id": "orzfno7-BBo",
@@ -236,19 +126,6 @@
       "score": 1
     },
     {
-      "id": "UOM938uBhm0",
-      "title": "How MIXI uses Codex to test games and help employees build software",
-      "summary": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/",
-      "published": "2026-12-17T04:55:00+00:00",
-      "channel": "OpenAI",
-      "mode": "keyword",
-      "hits": [
-        "codex"
-      ],
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
-      "score": 1
-    },
-    {
       "id": "vyxYLmHUIj0",
       "title": "Adapting Teamwork for AI-Assisted Software Development",
       "summary": "Learn More: https://bit.ly/3YhYZtP AI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to coordinate better; and decisions about what to build next need to be made more quickly. In Adapting Teamwork for AI-Assisted Software Development, our new course built in partnership with Microsoft, you'll learn a framework to determine team composition, workflow",
@@ -259,6 +136,19 @@
         "workflow"
       ],
       "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
+      "score": 1
+    },
+    {
+      "id": "SNiOGPa752Q",
+      "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
+      "summary": "OpenAI released GPT-6.3 Astra and it's really good! (NOT Sponsored) Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ 👍 Facebook: https://www.facebook.com/mattrwolfe Resources From Today's Video: Too many to list in description: https",
+      "published": "2026-12-15T00:08:48+00:00",
+      "channel": "Matt Wolfe",
+      "mode": "keyword",
+      "hits": [
+        "claude"
+      ],
+      "url": "https://www.youtube.com/watch?v=SNiOGPa752Q",
       "score": 1
     }
   ]
