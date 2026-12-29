@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T06:34:27.088568+00:00",
-  "count": 11,
+  "generated_at": "2026-12-29T07:08:15.496393+00:00",
+  "count": 27,
   "papers": [
     {
       "id": "2612.41456",
@@ -17,14 +17,14 @@
         "Dingkang Liang",
         "Xiang Bai"
       ],
-      "upvotes": 34,
+      "upvotes": 90,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.41456",
       "arxiv_url": "https://arxiv.org/abs/2612.41456",
       "pdf_url": "https://arxiv.org/pdf/2612.41456",
-      "score": 31.0,
+      "score": 34.0,
       "hits": [
         "reasoning",
         "language model",
@@ -45,44 +45,17 @@
         "Xiangxiang Chu",
         "Piotr Koniusz"
       ],
-      "upvotes": 35,
+      "upvotes": 56,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.34357",
       "arxiv_url": "https://arxiv.org/abs/2612.34357",
       "pdf_url": "https://arxiv.org/pdf/2612.34357",
-      "score": 29.5,
+      "score": 32.0,
       "hits": [
         "evaluation",
         "language model"
-      ],
-      "blocked": []
-    },
-    {
-      "id": "2612.39241",
-      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-      "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on τ^2-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
-      "published": "2026-12-23T00:00:00.000Z",
-      "authors": [
-        "Debangshu Banerjee",
-        "Hrishi Sunder",
-        "Changming Xu",
-        "Gagandeep Singh"
-      ],
-      "upvotes": 11,
-      "sources": [
-        "huggingface"
-      ],
-      "hf_url": "https://huggingface.co/papers/2612.39241",
-      "arxiv_url": "https://arxiv.org/abs/2612.39241",
-      "pdf_url": "https://arxiv.org/pdf/2612.39241",
-      "score": 21.5,
-      "hits": [
-        "agent",
-        "language model",
-        "large language",
-        "spec"
       ],
       "blocked": []
     },
@@ -101,20 +74,47 @@
         "Peilang Zou",
         "Yansong Tang"
       ],
-      "upvotes": 10,
+      "upvotes": 30,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.37610",
       "arxiv_url": "https://arxiv.org/abs/2612.37610",
       "pdf_url": "https://arxiv.org/pdf/2612.37610",
-      "score": 21.0,
+      "score": 31.0,
       "hits": [
         "agent",
         "memory",
         "benchmark",
         "spec",
         "planning"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.39241",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on τ^2-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+      "published": "2026-12-23T00:00:00.000Z",
+      "authors": [
+        "Debangshu Banerjee",
+        "Hrishi Sunder",
+        "Changming Xu",
+        "Gagandeep Singh"
+      ],
+      "upvotes": 16,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.39241",
+      "arxiv_url": "https://arxiv.org/abs/2612.39241",
+      "pdf_url": "https://arxiv.org/pdf/2612.39241",
+      "score": 24.0,
+      "hits": [
+        "agent",
+        "language model",
+        "large language",
+        "spec"
       ],
       "blocked": []
     },
@@ -138,19 +138,94 @@
         "Bingyi Jing",
         "Benyou Wang"
       ],
-      "upvotes": 9,
+      "upvotes": 15,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.41334",
       "arxiv_url": "https://arxiv.org/abs/2612.41334",
       "pdf_url": "https://arxiv.org/pdf/2612.41334",
-      "score": 20.5,
+      "score": 23.5,
       "hits": [
         "agent",
         "reinforcement learning",
         "language model",
         "large language"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.27098",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors.",
+      "published": "2026-12-21T00:00:00.000Z",
+      "authors": [
+        "Qize Yu",
+        "Ziteng Cui",
+        "Yue Chen",
+        "Hongming Chen",
+        "Haojun Zhang",
+        "Duyu Chen",
+        "Jiarui Lu",
+        "Wenxuan Song",
+        "Yan Qin",
+        "Minghua He",
+        "Zetian Song",
+        "Yuran Wang",
+        "Jade Yang",
+        "Bowen Ping",
+        "Zeyu Zhu",
+        "Xianming Liu",
+        "Haoang Li",
+        "Xiaofan Li",
+        "Ping Luo",
+        "Zijian Wang",
+        "Yi Zou",
+        "Shuchang Zhou"
+      ],
+      "upvotes": 13,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.27098",
+      "arxiv_url": "https://arxiv.org/abs/2612.27098",
+      "pdf_url": "https://arxiv.org/pdf/2612.27098",
+      "score": 22.5,
+      "hits": [
+        "reasoning",
+        "language model",
+        "large language",
+        "spec"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.37545",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.",
+      "published": "2026-12-22T00:00:00.000Z",
+      "authors": [
+        "Andrea Miele",
+        "Riccardo Tripodi",
+        "Robin Faro",
+        "Kimon Protopapas",
+        "Aurelien Lucchi",
+        "Ilija Bogunovic"
+      ],
+      "upvotes": 13,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.37545",
+      "arxiv_url": "https://arxiv.org/abs/2612.37545",
+      "pdf_url": "https://arxiv.org/pdf/2612.37545",
+      "score": 22.5,
+      "hits": [
+        "reasoning",
+        "reinforcement learning",
+        "benchmark",
+        "language model",
+        "spec"
       ],
       "blocked": []
     },
@@ -170,19 +245,51 @@
         "Xingsong Ye",
         "Zhineng Chen"
       ],
-      "upvotes": 6,
+      "upvotes": 11,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.40783",
       "arxiv_url": "https://arxiv.org/abs/2612.40783",
       "pdf_url": "https://arxiv.org/pdf/2612.40783",
-      "score": 19.0,
+      "score": 21.5,
       "hits": [
         "agent",
         "memory",
         "spec",
         "planning"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.32646",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answer pairs. With it, we build EgoDays, a benchmark that follows five profiles for 28 days each and contains 1,000 questions. Experiments show that the best memory method reaches only 43.4% accuracy, versus 77.7% with the evidence frames given. Further analysis reveals that memory methods struggle to identify the right day among many similar ones, even when relevant evidence is retained. We hope EgoSandbox and EgoDays open a path toward assistants that remember not only what happens every day, but also what makes each day different.",
+      "published": "2026-12-19T00:00:00.000Z",
+      "authors": [
+        "Juhyun Park",
+        "Hyunjun Jang",
+        "Seungwon Lim",
+        "Sunghwan Kim",
+        "Junhee Cho",
+        "Dongwook Choi",
+        "Minseok Kang",
+        "Dongha Lee",
+        "Jinyoung Yeo"
+      ],
+      "upvotes": 8,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.32646",
+      "arxiv_url": "https://arxiv.org/abs/2612.32646",
+      "pdf_url": "https://arxiv.org/pdf/2612.32646",
+      "score": 20.0,
+      "hits": [
+        "memory",
+        "benchmark",
+        "language model",
+        "large language"
       ],
       "blocked": []
     },
@@ -198,19 +305,155 @@
         "Bobo Li",
         "Hao Fei"
       ],
-      "upvotes": 2,
+      "upvotes": 7,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.37753",
       "arxiv_url": "https://arxiv.org/abs/2612.37753",
       "pdf_url": "https://arxiv.org/pdf/2612.37753",
-      "score": 17.0,
+      "score": 19.5,
       "hits": [
         "agent",
         "coding",
         "spec",
         "planning"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.40707",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero. BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity. Inspecting solver trajectories on the BenchSage benchmarks further reveals where agents fail. On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing functionality. On Scientific Discovery, scripts run cleanly, yet agents fail silently when they skip data cleaning or state conclusions that contradict their own output. We hope BenchSage makes it practical to build reliable benchmarks on demand and identify where agents fall short as they move into new domains.",
+      "published": "2026-12-24T00:00:00.000Z",
+      "authors": [
+        "Yixuan Tang",
+        "Yi Yang"
+      ],
+      "upvotes": 3,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.40707",
+      "arxiv_url": "https://arxiv.org/abs/2612.40707",
+      "pdf_url": "https://arxiv.org/pdf/2612.40707",
+      "score": 17.5,
+      "hits": [
+        "agent",
+        "benchmark",
+        "coding",
+        "spec"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.41890",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.",
+      "published": "2026-12-25T00:00:00.000Z",
+      "authors": [
+        "Yangzhuo Li",
+        "Yifu Chen",
+        "Shengpeng Ji",
+        "Shangyue Jia",
+        "Hongchen Pan",
+        "Changhao Pan",
+        "Jingyu Lu",
+        "Tianle Liang",
+        "Haorong Ying",
+        "Wenrui Liu",
+        "Fei Liu",
+        "Sitong Cheng",
+        "Liumeng Xue",
+        "Lin Li",
+        "Qingyang Hong"
+      ],
+      "upvotes": 3,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.41890",
+      "arxiv_url": "https://arxiv.org/abs/2612.41890",
+      "pdf_url": "https://arxiv.org/pdf/2612.41890",
+      "score": 17.5,
+      "hits": [
+        "agent",
+        "tool use",
+        "evaluation",
+        "benchmark",
+        "coding",
+        "spec"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.42483",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, and team-agent task. We distinguish the number of human users from the number of software agents and organize the literature around six themes. Second, we compare mechanisms for information sharing, team memory, requirement processing and task planning, collaborative execution, privacy and permission governance, and result verification and feedback reuse. We distinguish evidence from real teams, single-human studies, simulated multi-user settings, and pure-agent benchmarks, and catalog selected code and data resources. Third, we examine how locally successful mechanisms can fail across stages and outline open problems in decision-state tracking, permission continuity, commitment stability under replanning, and joint human--machine cost evaluation. This synthesis provides a basis for designing, governing, and evaluating team agents. All the related resources, including research papers, open-source data, and projects, are collected for the community in https://github.com/hw082/awesome-team-agents.",
+      "published": "2026-12-26T00:00:00.000Z",
+      "authors": [
+        "Jianxing Liu",
+        "Wan Huang",
+        "Siqi Meng",
+        "Yilin Xiao",
+        "Yu Liu",
+        "Lihong Wang",
+        "Xixi Rao",
+        "Xiangkun Wang",
+        "Chaofan Pan",
+        "Xuemei Cao",
+        "Chuang Zhou",
+        "Junnan Dong",
+        "Shengyuan Chen",
+        "Qinggang Zhang",
+        "Xiao Huang",
+        "Xin Yang",
+        "Lingfei Ren"
+      ],
+      "upvotes": 3,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.42483",
+      "arxiv_url": "https://arxiv.org/abs/2612.42483",
+      "pdf_url": "https://arxiv.org/pdf/2612.42483",
+      "score": 17.5,
+      "hits": [
+        "agent",
+        "memory",
+        "evaluation",
+        "benchmark",
+        "language model",
+        "large language",
+        "planning"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.42338",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot's viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM's learned control, so the same policy handles unseen tasks and layouts without new human videos. Across seven unseen RoboTwin 2.0 tasks, the same WAM achieves a mean success rate of 61.6% with twin videos and 54.6% with human videos when fine-tuned on the same robot episodes. On a real robot, Coding-WAM places a previously unseen can at the specified target in 24 of 30 trials across novel layouts.",
+      "published": "2026-12-25T00:00:00.000Z",
+      "authors": [
+        "Wenrui Bao",
+        "Xinxin Liu",
+        "Bin Ren",
+        "Yunhao Ge",
+        "Yuzhang Shang"
+      ],
+      "upvotes": 2,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.42338",
+      "arxiv_url": "https://arxiv.org/abs/2612.42338",
+      "pdf_url": "https://arxiv.org/pdf/2612.42338",
+      "score": 17.0,
+      "hits": [
+        "agent",
+        "reasoning",
+        "coding",
+        "spec"
       ],
       "blocked": []
     },
@@ -224,14 +467,14 @@
         "Beomseok Lee",
         "Yong Suk Choi"
       ],
-      "upvotes": 8,
+      "upvotes": 10,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.40074",
       "arxiv_url": "https://arxiv.org/abs/2612.40074",
       "pdf_url": "https://arxiv.org/pdf/2612.40074",
-      "score": 14.0,
+      "score": 15.0,
       "hits": [
         "language model"
       ],
@@ -249,18 +492,49 @@
         "Ping Yin",
         "Dan Xu"
       ],
-      "upvotes": 0,
+      "upvotes": 2,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.40423",
       "arxiv_url": "https://arxiv.org/abs/2612.40423",
       "pdf_url": "https://arxiv.org/pdf/2612.40423",
-      "score": 14.0,
+      "score": 15.0,
       "hits": [
         "agent",
         "benchmark",
         "coding"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.27322",
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages. We release the training data, intermediate checkpoints, and comprehensive documentation. MinervaE features a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, and a three-stage pretraining strategy that progressively improves data quality. The model achieves strong general performance and leading results on Italian linguistic and cultural benchmarks. MinervaE offers an open, reproducible case study of large-scale multilingual training with dual pivot languages.",
+      "published": "2026-12-16T16:47:52.000Z",
+      "authors": [
+        "Luca Moroni",
+        "Raffaele Pisano",
+        "Bruno Francesco Nocera",
+        "Luca Gioffré",
+        "Marina Iuliana Aur",
+        "Elena Marafatto",
+        "Alberte Fernández-Castro",
+        "Francesco Ortame",
+        "Roberto Navigli"
+      ],
+      "upvotes": 1,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.27322",
+      "arxiv_url": "https://arxiv.org/abs/2612.27322",
+      "pdf_url": "https://arxiv.org/pdf/2612.27322",
+      "score": 14.5,
+      "hits": [
+        "benchmark",
+        "language model",
+        "large language"
       ],
       "blocked": []
     },
@@ -280,18 +554,48 @@
         "Haibin Shen",
         "Yao Yao"
       ],
-      "upvotes": 1,
+      "upvotes": 4,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.35525",
       "arxiv_url": "https://arxiv.org/abs/2612.35525",
       "pdf_url": "https://arxiv.org/pdf/2612.35525",
-      "score": 12.5,
+      "score": 14.0,
       "hits": [
         "memory",
         "spec"
       ],
+      "blocked": []
+    },
+    {
+      "id": "2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: https://ealicesora.github.io/TerraWeld/",
+      "published": "2026-12-25T00:00:00.000Z",
+      "authors": [
+        "Yuning Gong",
+        "Chenjie Cao",
+        "Tengfei Wang",
+        "Yisu Zhang",
+        "Xuhui Zuo",
+        "Junta Wu",
+        "Zhenwei Wang",
+        "Yuanyuan Gao",
+        "Yangfu Li",
+        "Hao Yu",
+        "Yanci Zhang",
+        "Chunchao Guo"
+      ],
+      "upvotes": 11,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.42213",
+      "arxiv_url": "https://arxiv.org/abs/2612.42213",
+      "pdf_url": "https://arxiv.org/pdf/2612.42213",
+      "score": 13.5,
+      "hits": [],
       "blocked": []
     },
     {
@@ -307,18 +611,191 @@
         "Li Yi",
         "Dan Xu"
       ],
-      "upvotes": 0,
+      "upvotes": 2,
       "sources": [
         "huggingface"
       ],
       "hf_url": "https://huggingface.co/papers/2612.40471",
       "arxiv_url": "https://arxiv.org/abs/2612.40471",
       "pdf_url": "https://arxiv.org/pdf/2612.40471",
-      "score": 12.0,
+      "score": 13.0,
       "hits": [
         "reasoning",
         "spec"
       ],
+      "blocked": []
+    },
+    {
+      "id": "2612.27445",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action model π_{0.5} and the world action model Cosmos3 on the out-of-distribution tests of LIBERO-PRO and the 120 tasks of RoboLab in simulation. In real-world evaluations across four fine-grained manipulation tasks, our method improves the performance of five models (π_{0.5}, MolmoAct2, Anchor-Align, Cosmos3-Edge, and Qwen-GR00T) spanning three architectures while incurring minimal inference overhead. We further show, through a detailed analysis, that ContrastFlow shifts action plans toward the target and reduces their variance by about half. Project Page: contrastflow.github.io",
+      "published": "2026-12-22T00:00:00.000Z",
+      "authors": [
+        "Dwip Dalal",
+        "Chahit Jain",
+        "Aditya Potnis",
+        "Paul Pamichev",
+        "Yanlin Chen",
+        "Svetlana Lazebnik",
+        "Unnat Jain"
+      ],
+      "upvotes": 5,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.27445",
+      "arxiv_url": "https://arxiv.org/abs/2612.27445",
+      "pdf_url": "https://arxiv.org/pdf/2612.27445",
+      "score": 12.5,
+      "hits": [
+        "evaluation"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.38166",
+      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+      "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emphasis. AF-JEV improves same-text stress pairs by +5.2 points over matched replay with no detectable penalty to other skills. Extended to 53 tasks, it matches or outperforms AudioJev, Qwen-Audio-Jev, and Optio-Audio-Jev on all directly comparable benchmark configurations. Experiments on Qwen2-Audio further confirm that PCR is model-agnostic. What is replayed, not only how much, decides whether a JEV model keeps listening.",
+      "published": "2026-12-23T00:00:00.000Z",
+      "authors": [
+        "Yang Liu",
+        "Yifeng Fan",
+        "Li Wan",
+        "Yiteng Huang",
+        "Florian Pinel",
+        "Yong Xu",
+        "Jinxi Guo",
+        "Surya Appini",
+        "Ankur Bansal",
+        "Yangyang Shi",
+        "Saurabh Adya",
+        "Ming Sun",
+        "Florian Metze",
+        "Ahmed Aly"
+      ],
+      "upvotes": 1,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.38166",
+      "arxiv_url": "https://arxiv.org/abs/2612.38166",
+      "pdf_url": "https://arxiv.org/pdf/2612.38166",
+      "score": 12.5,
+      "hits": [
+        "benchmark",
+        "coding"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.41448",
+      "title": "Motion World Models for Robot Control",
+      "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
+      "published": "2026-12-24T00:00:00.000Z",
+      "authors": [
+        "Xiang Li",
+        "Yichi Zhang",
+        "Kanchana Ranasinghe",
+        "Ryan Burgert",
+        "Michael S. Ryoo"
+      ],
+      "upvotes": 3,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.41448",
+      "arxiv_url": "https://arxiv.org/abs/2612.41448",
+      "pdf_url": "https://arxiv.org/pdf/2612.41448",
+      "score": 11.5,
+      "hits": [
+        "benchmark"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.40750",
+      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+      "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native compositing.",
+      "published": "2026-12-24T00:00:00.000Z",
+      "authors": [
+        "Zihao He",
+        "Songhua Liu"
+      ],
+      "upvotes": 3,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.40750",
+      "arxiv_url": "https://arxiv.org/abs/2612.40750",
+      "pdf_url": "https://arxiv.org/pdf/2612.40750",
+      "score": 11.5,
+      "hits": [
+        "spec"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.40160",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated during 2025 (a full year of test data), our method enhances both deterministic and probabilistic MRMS skill in the West---reducing hourly mean absolute error by 23.2% while improving probability score by 21.4% compared to established probabilistic models. Our results demonstrate that product error networks enhance the real-world utility of gridded radar rainfall products by correcting systematic biases and generating high-resolution uncertainty estimates, information which is currently unavailable in operations.",
+      "published": "2026-12-24T00:00:00.000Z",
+      "authors": [
+        "Levi Harris",
+        "Danish Mansoor",
+        "Auroop Ganguly"
+      ],
+      "upvotes": 1,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.40160",
+      "arxiv_url": "https://arxiv.org/abs/2612.40160",
+      "pdf_url": "https://arxiv.org/pdf/2612.40160",
+      "score": 10.5,
+      "hits": [
+        "spec"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.40950",
+      "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+      "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training. Guided by a validation-based reward, this policy closes the loop between model performance and data utilization, enabling the transfer process to adapt to the model's evolving learning needs. Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes. The project page is available at https://zhengxunzhi.github.io/sift4d/.",
+      "published": "2026-12-24T00:00:00.000Z",
+      "authors": [
+        "Xunzhi Zheng",
+        "Dan Xu"
+      ],
+      "upvotes": 0,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.40950",
+      "arxiv_url": "https://arxiv.org/abs/2612.40950",
+      "pdf_url": "https://arxiv.org/pdf/2612.40950",
+      "score": 10.0,
+      "hits": [
+        "reinforcement learning"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "2612.38874",
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperforms the existing methods we test. When the ciphertext is segmented and each cipher element stands for just one letter, existing tools can still lead. On a previously undeciphered letter of Cosimo I de' Medici without a surviving key, our method recovers readable Italian that matches historical accounts. We also release a web interface and plan to release an open-source library.",
+      "published": "2026-12-23T00:00:00.000Z",
+      "authors": [
+        "Prabal Gupta"
+      ],
+      "upvotes": 0,
+      "sources": [
+        "huggingface"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.38874",
+      "arxiv_url": "https://arxiv.org/abs/2612.38874",
+      "pdf_url": "https://arxiv.org/pdf/2612.38874",
+      "score": 8.0,
+      "hits": [],
       "blocked": []
     }
   ]
