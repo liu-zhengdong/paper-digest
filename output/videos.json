@@ -1,24 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:39:26.199545+00:00",
-  "count": 1,
-  "videos": [
-    {
-      "id": "sOmt7S5DoSA",
-      "title": "ChatGPT Can Now Use Your Computer For You",
-      "summary": "ChatGPT Skydive is OpenAI's new computer-use mode that controls your PC by voice. In this ChatGPT Skydive walkthrough I set it up on Windows, have it build a 3D dog in Blender and a fetch game in Unreal Engine, and show how to pair it with Claude Code and Codex through the Unreal MCP when a task gets too complex. 🚀 My exclusive AI engineering courses, live Q&As, workshops & deep dives: https://skool.com/agentic-labs 🎁 Free RAMP course + all the resources from my videos: https://skool.com/leonvan",
-      "published": "2026-12-22T13:00:18+00:00",
-      "channel": "Leon van Zyl",
-      "mode": "all",
-      "hits": [
-        "agent",
-        "agentic",
-        "claude code",
-        "claude",
-        "codex",
-        "mcp"
-      ],
-      "url": "https://www.youtube.com/watch?v=sOmt7S5DoSA",
-      "score": 6
-    }
-  ]
+  "generated_at": "2026-12-30T07:14:45.993755+00:00",
+  "count": 0,
+  "videos": []
 }
